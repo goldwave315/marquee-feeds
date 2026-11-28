@@ -1,35 +1,8 @@
 {
- "updated": "2026-11-28T11:39:42+00:00",
+ "updated": "2026-11-28T19:56:42+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 30,
+ "count": 29,
  "events": [
-  {
-   "id": "etix:36423231",
-   "venue": "Revolution Hall",
-   "title": "Neurosis",
-   "support": "Rhododendron, Great Falls",
-   "date": "2026-11-27",
-   "url": "https://www.etix.com/ticket/p/36423231/neurosis-portland-revolution-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-28T11:39:42+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-28T11:39:42+00:00",
-     "sold-out"
-    ]
-   ]
-  },
   {
    "id": "etix:68841618",
    "venue": "Alberta Rose Theatre",
@@ -60,10 +33,10 @@
   {
    "id": "etix:58008973",
    "venue": "Revolution Hall",
-   "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+   "title": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
    "support": "Mary Gauthier",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/58008973/sanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
+   "url": "https://www.etix.com/ticket/p/58008973/sold-outsanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
