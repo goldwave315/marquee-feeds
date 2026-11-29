@@ -1,8 +1,38 @@
 {
- "updated": "2026-11-28T19:56:42+00:00",
+ "updated": "2026-11-29T02:01:57+00:00",
  "window_days": 14,
- "count": 67,
+ "count": 69,
  "events": [
+  {
+   "id": "swandive:6b0b4cff15471c5218ab7520",
+   "venue": "Swan Dive",
+   "title": "HOUSE OF DANGER : VARIETY SHOW",
+   "support": "",
+   "date": "2026-12-01",
+   "url": "https://www.swandivepdx.com/events-2-1/house-of-danger-variety-show-3",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-11-29T02:01:57+00:00",
+   "baseline": false
+  },
+  {
+   "id": "swandive:6b0b4d54ebf3c86bf68c2aaa",
+   "venue": "Swan Dive",
+   "title": "HOUSE OF DANGER : VARIETY SHOW",
+   "support": "",
+   "date": "2026-12-02",
+   "url": "https://www.swandivepdx.com/events-2-1/house-of-danger-variety-show-3-zjepe",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-11-29T02:01:57+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-53/var/ri-3.l-L1",
    "venue": "Laurelthirst Public House",

@@ -1,128 +1,128 @@
 {
- "updated": "2026-11-28T19:56:42+00:00",
+ "updated": "2026-11-29T02:01:57+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 90,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 23,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 32,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 48,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 38,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Edgefield": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "checked": "2026-11-28T19:56:42+00:00"
+   "ok": true,
+   "count": 3,
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Crystal Ballroom": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "checked": "2026-11-28T19:56:42+00:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 30,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 54,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 44,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 19,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 42,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 50,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 55,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 26,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "count": 28,
+   "checked": "2026-11-29T02:01:57+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 67,
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": false,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-11-28T19:56:42+00:00"
+   "checked": "2026-11-29T02:01:57+00:00"
   }
  },
  "events": [
@@ -1022,6 +1022,21 @@
    "baseline": true
   },
   {
+   "id": "swandive:6b0b4cff15471c5218ab7520",
+   "venue": "Swan Dive",
+   "title": "HOUSE OF DANGER : VARIETY SHOW",
+   "support": "",
+   "date": "2026-12-01",
+   "url": "https://www.swandivepdx.com/events-2-1/house-of-danger-variety-show-3",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-11-29T02:01:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14425864",
    "venue": "The Showdown",
    "title": "Two-Step Tuesday with Countryside Ride and Dance Lessons with Robbie",
@@ -1125,6 +1140,21 @@
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "swandive:6b0b4d54ebf3c86bf68c2aaa",
+   "venue": "Swan Dive",
+   "title": "HOUSE OF DANGER : VARIETY SHOW",
+   "support": "",
+   "date": "2026-12-02",
+   "url": "https://www.swandivepdx.com/events-2-1/house-of-danger-variety-show-3-zjepe",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-11-29T02:01:57+00:00",
+   "baseline": false
   },
   {
    "id": "swandive:6ae260e41ba88932b6dc4c23",
