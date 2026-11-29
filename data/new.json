@@ -1,8 +1,38 @@
 {
- "updated": "2026-11-29T02:01:57+00:00",
+ "updated": "2026-11-29T11:50:05+00:00",
  "window_days": 14,
- "count": 69,
+ "count": 68,
  "events": [
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/ural-thomas-the-pain-10/",
+   "venue": "Laurelthirst Public House",
+   "title": "Ural Thomas & the Pain",
+   "support": "",
+   "date": "2026-11-30",
+   "url": "https://laurelthirst.com/events/ural-thomas-the-pain-10/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-11-29T11:50:05+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:14053144",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-11-29T11:50:05+00:00",
+   "baseline": false
+  },
   {
    "id": "swandive:6b0b4cff15471c5218ab7520",
    "venue": "Swan Dive",
@@ -183,21 +213,6 @@
    "source": "opendate",
    "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-11-27T03:37:25+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/reb-the-good-news-barn-party/",
-   "venue": "Laurelthirst Public House",
-   "title": "Reb & the Good News' \"Barn Party\"",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://laurelthirst.com/events/reb-the-good-news-barn-party/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-26T18:58:29+00:00",
    "baseline": false
   },
   {
@@ -588,36 +603,6 @@
    "source": "mcmenamins",
    "source_name": "Mission Theater",
    "first_seen": "2026-11-25T23:36:44+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-bbq-boys-9/",
-   "venue": "Laurelthirst Public House",
-   "title": "The BBQ Boys",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://laurelthirst.com/events/the-bbq-boys-9/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-25T12:45:46+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-14/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "The Electric Stomp",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://laurelthirst.com/events/the-electric-stomp-14/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-25T12:45:46+00:00",
    "baseline": false
   },
   {

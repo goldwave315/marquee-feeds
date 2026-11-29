@@ -1,8 +1,35 @@
 {
- "updated": "2026-11-29T02:01:57+00:00",
+ "updated": "2026-11-29T11:50:05+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 29,
  "events": [
+  {
+   "id": "etix:91554135",
+   "venue": "Revolution Hall",
+   "title": "Neurosis",
+   "support": "Blackwater Holylight, Trigger Object",
+   "date": "2026-11-28",
+   "url": "https://www.etix.com/ticket/p/91554135/neurosis-portland-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-11-29T11:50:05+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-11-29T11:50:05+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:68841618",
    "venue": "Alberta Rose Theatre",
@@ -242,45 +269,6 @@
     ],
     [
      "2026-11-25T12:45:46+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:31011747",
-   "venue": "Alberta Rose Theatre",
-   "title": "The Next Waltz - 50th Anniversary Celebration",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://www.etix.com/ticket/p/31011747/the-next-waltz-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-11-25T02:22:31+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-25T23:36:44+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-11-26T18:58:29+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-28T11:39:42+00:00",
      "sold-out"
     ]
    ]
