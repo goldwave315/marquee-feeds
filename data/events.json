@@ -1,243 +1,131 @@
 {
- "updated": "2026-11-29T11:50:05+00:00",
+ "updated": "2026-11-29T20:26:59+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 123,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "count": 121,
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 90,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "count": 89,
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
-   "count": 78,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "count": 77,
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 34,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 60,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 22,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 31,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 48,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "count": 47,
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 37,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 50,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 29,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 53,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 43,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 18,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 41,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 50,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "count": 49,
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 4,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 53,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 26,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 67,
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": false,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-11-29T11:50:05+00:00"
+   "checked": "2026-11-29T20:26:59+00:00"
   }
  },
  "events": [
-  {
-   "id": "etix:68026462",
-   "venue": "Aladdin Theater",
-   "title": "The Storm Large Holiday Ordeal (Night 2)",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://www.aladdin-theater.com",
-   "status": "not-on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-29T11:50:05+00:00",
-     "not-on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "holocene:52584430",
-   "venue": "Holocene",
-   "title": "VROOM VROOM: A Charli XCX Dance Night ft: DJ sets by Mr. Harry & PLUS",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://www.holocene.org/calendar",
-   "status": "",
-   "announced": "2026-10-05T11:00:00-07:00",
-   "onsale": "2026-10-05T11:00:00-07:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:47269957",
-   "venue": "Mississippi Studios",
-   "title": "Tony Furtado Band 15th Annual Post-Thanksgiving Bash",
-   "support": "David Jacobs-Strain",
-   "date": "2026-11-28",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:90939965",
-   "venue": "Polaris Hall",
-   "title": "Sap",
-   "support": "Sludge Mother , The Jewelry",
-   "date": "2026-11-28",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:91554135",
-   "venue": "Revolution Hall",
-   "title": "Neurosis",
-   "support": "Blackwater Holylight, Trigger Object",
-   "date": "2026-11-28",
-   "url": "https://www.etix.com/ticket/p/91554135/neurosis-portland-revolution-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-29T11:50:05+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-29T11:50:05+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "ticketweb:15031143",
-   "venue": "The Showdown",
-   "title": "FRIENDS IN LOW PLACES ~ 90s Country Night",
-   "support": "",
-   "date": "2026-11-28",
-   "url": "https://www.showdownpdx.com/tm-event/friends-in-low-places-90s-country-night-2/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:63564093",
    "venue": "Aladdin Theater",
