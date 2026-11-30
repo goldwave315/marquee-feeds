@@ -1,8 +1,23 @@
 {
- "updated": "2026-11-29T20:26:59+00:00",
+ "updated": "2026-11-30T02:41:41+00:00",
  "window_days": 14,
- "count": 68,
+ "count": 69,
  "events": [
+  {
+   "id": "opendate:806257",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-11-30T02:41:41+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/ural-thomas-the-pain-10/",
    "venue": "Laurelthirst Public House",
