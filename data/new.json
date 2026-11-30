@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T02:41:41+00:00",
+ "updated": "2026-11-30T13:27:58+00:00",
  "window_days": 14,
- "count": 69,
+ "count": 66,
  "events": [
   {
    "id": "opendate:806257",
@@ -79,36 +79,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-53/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Freak Mountain Ramblers",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/freak-mountain-ramblers-53/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-68/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "OPEN MIC hosted by JOHNNY FRANCO",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-68/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
-  },
-  {
    "id": "swandive:6b0a46347064f67b0f7ab630",
    "venue": "Swan Dive",
    "title": "Ashby Bison + You Loom Angelic + Orange Cat IQ Test + Ultraviolet",
@@ -166,21 +136,6 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-11-28T01:26:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/sleepy-lagoon-11/",
-   "venue": "Laurelthirst Public House",
-   "title": "Sleepy Lagoon",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/sleepy-lagoon-11/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-27T16:34:22+00:00",
    "baseline": false
   },
   {
@@ -957,13 +912,25 @@
    "support": "",
    "date": "2027-04-08",
    "url": "https://www.etix.com/ticket/p/98333044/piss-portland-aladdin-theater",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-23T21:17:13+00:00",
-   "baseline": false
+   "baseline": false,
+   "sold_out_seen": "2026-11-30T13:27:58+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-23T21:17:13+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-11-30T13:27:58+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "etix:88684582",

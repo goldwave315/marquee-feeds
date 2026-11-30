@@ -1,402 +1,131 @@
 {
- "updated": "2026-11-30T02:41:41+00:00",
+ "updated": "2026-11-30T13:27:58+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 121,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 89,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 88,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
-   "count": 77,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 75,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 34,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 33,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 60,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 22,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
-   "count": 31,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 30,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 47,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 46,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 37,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 50,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 29,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 53,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 52,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 43,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 41,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 18,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 41,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 49,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 48,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
-   "count": 4,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 1,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 53,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 51,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 26,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "count": 25,
+   "checked": "2026-11-30T13:27:58+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 67,
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": false,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-11-30T02:41:41+00:00"
+   "checked": "2026-11-30T13:27:58+00:00"
   }
  },
  "events": [
-  {
-   "id": "etix:63564093",
-   "venue": "Aladdin Theater",
-   "title": "SOLD OUT: Marc Maron: Yammering into the Void Tour",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/63564093/sold-outmarc-maronyammering-into-the-void-tour-portland-aladdin-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:38666206",
-   "venue": "Aladdin Theater",
-   "title": "SOLD OUT: Marc Maron: Yammering into the Void Tour (Early Show)",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/38666206/sold-outmarc-maronyammering-into-the-void-tour-early-show-portland-aladdin-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:47724670",
-   "venue": "Alberta Rose Theatre",
-   "title": "The Next Waltz - 50th Anniversary Celebration",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/47724670/the-next-waltz-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-26T08:09:05+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-26T08:09:05+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "asp:6ac3e1c5db68a81fa2098cec",
-   "venue": "Alberta Street Pub",
-   "title": "Soda Jinx // Jay & Hex // Fly! Tanager",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.albertastreetpub.com/music/2026/11/29/soda-jinx-jay-and-hex-gregory-james-mckillop",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "asp:6951f807bd5c89062ec97ed7",
-   "venue": "Alberta Street Pub",
-   "title": "Sunday Sessions featuring Santiago & Friends",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.albertastreetpub.com/music/2023/3/5/soulful-sundays-p3a5l-3wl64-twxnj-wkacn-lc8tr-gphsj-x73af-5meh3-6cspz-9z8kp-wtz8c-47fe8-ekh63-lxhbe-7z8f3-e3gab-abftn",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14230934",
-   "venue": "Dante's",
-   "title": "SINFERNO CABARET",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.danteslive.com/tm-event/sinferno-cabaret-13/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14448034",
-   "venue": "Dante's",
-   "title": "TRISTAN DAMRON followed by Sinferno Cabaret",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.danteslive.com/tm-event/tristan-damron-followed-by-sinferno-cabaret/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "holocene:40974314",
-   "venue": "Holocene",
-   "title": "Chai & Roses: Disco Tea Dance Party for QTBIPOC & Allies",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/40974314/chai-roses-disco-tea-dance-party-for-qtbipoc-allies-21-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-09-29T11:00:00-07:00",
-   "onsale": "2026-09-29T11:00:00-07:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-53/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Freak Mountain Ramblers",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/freak-mountain-ramblers-53/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-68/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "OPEN MIC hosted by JOHNNY FRANCO",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-68/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/sleepy-lagoon-11/",
-   "venue": "Laurelthirst Public House",
-   "title": "Sleepy Lagoon",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://laurelthirst.com/events/sleepy-lagoon-11/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-11-27T16:34:22+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:95614321",
-   "venue": "Revolution Hall",
-   "title": "Pink Martini",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/95614321/pink-martini-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14971943",
-   "venue": "Star Theater",
-   "title": "CHURCH OF HIVE",
-   "support": "HUNTER : PRESENTS",
-   "date": "2026-11-29",
-   "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6aeab43d69a8935b19f7d38e",
-   "venue": "Swan Dive",
-   "title": "Bronco: Queer Line Dancing",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.swandivepdx.com/events-2-1/bronco-queer-line-dancing-1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14314814",
-   "venue": "The Showdown",
-   "title": "Casual Eddie",
-   "support": "TK & Landmark Saloon & Pickathon Present",
-   "date": "2026-11-29",
-   "url": "https://www.showdownpdx.com/tm-event/casual-eddie-6/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:805022",
-   "venue": "Turn! Turn! Turn!",
-   "title": "David Dondero + John Shepski",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://app.opendate.io/e/david-dondero-john-shepski-november-29-2026-805022",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "wonder:jalen-ngonda-doctrine-of-love-tour",
-   "venue": "Wonder Ballroom",
-   "title": "Jalen Ngonda: Doctrine of Love Tour",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://wonderballroom.com/event/jalen-ngonda-doctrine-of-love-tour/wonder-ballroom/portland-oregon/",
-   "status": "",
-   "announced": "2026-06-08T07:00:00-07:00",
-   "onsale": null,
-   "source": "wonder",
-   "source_name": "Wonder Ballroom",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
   {
    "id": "asp:6af654b7223c117aa18c42f0",
    "venue": "Alberta Street Pub",
@@ -1777,10 +1506,10 @@
   {
    "id": "etix:58008973",
    "venue": "Revolution Hall",
-   "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+   "title": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
    "support": "Mary Gauthier",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/58008973/sanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
+   "url": "https://www.etix.com/ticket/p/58008973/sold-outsanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -13756,13 +13485,25 @@
    "support": "",
    "date": "2027-04-08",
    "url": "https://www.etix.com/ticket/p/98333044/piss-portland-aladdin-theater",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-23T21:17:13+00:00",
-   "baseline": false
+   "baseline": false,
+   "sold_out_seen": "2026-11-30T13:27:58+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-23T21:17:13+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-11-30T13:27:58+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "etix:91614562",

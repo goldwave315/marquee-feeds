@@ -1,8 +1,35 @@
 {
- "updated": "2026-11-30T02:41:41+00:00",
+ "updated": "2026-11-30T13:27:58+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 28,
+ "count": 26,
  "events": [
+  {
+   "id": "etix:98333044",
+   "venue": "Aladdin Theater",
+   "title": "PISS",
+   "support": "",
+   "date": "2027-04-08",
+   "url": "https://www.etix.com/ticket/p/98333044/piss-portland-aladdin-theater",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-11-23T21:17:13+00:00",
+   "baseline": false,
+   "sold_out_seen": "2026-11-30T13:27:58+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-23T21:17:13+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-11-30T13:27:58+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:68841618",
    "venue": "Alberta Rose Theatre",
@@ -33,10 +60,10 @@
   {
    "id": "etix:58008973",
    "venue": "Revolution Hall",
-   "title": "Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
+   "title": "SOLD OUT: Sanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
    "support": "Mary Gauthier",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/58008973/sanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
+   "url": "https://www.etix.com/ticket/p/58008973/sold-outsanctuary-park-tourcelebrating-40-years-of-the-jayhawks-portland-revolution-hall",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -134,33 +161,6 @@
     ],
     [
      "2026-11-26T18:58:29+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:47724670",
-   "venue": "Alberta Rose Theatre",
-   "title": "The Next Waltz - 50th Anniversary Celebration",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/47724670/the-next-waltz-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-26T08:09:05+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-26T08:09:05+00:00",
      "sold-out"
     ]
    ]
@@ -329,40 +329,6 @@
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:63564093",
-   "venue": "Aladdin Theater",
-   "title": "SOLD OUT: Marc Maron: Yammering into the Void Tour",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/63564093/sold-outmarc-maronyammering-into-the-void-tour-portland-aladdin-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:38666206",
-   "venue": "Aladdin Theater",
-   "title": "SOLD OUT: Marc Maron: Yammering into the Void Tour (Early Show)",
-   "support": "",
-   "date": "2026-11-29",
-   "url": "https://www.etix.com/ticket/p/38666206/sold-outmarc-maronyammering-into-the-void-tour-early-show-portland-aladdin-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
    "sold_out_baseline": true
   },
   {
