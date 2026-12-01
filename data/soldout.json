@@ -1,15 +1,69 @@
 {
- "updated": "2026-11-30T13:27:58+00:00",
+ "updated": "2026-12-01T05:45:58+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 26,
+ "count": 28,
  "events": [
+  {
+   "id": "etix:71988781",
+   "venue": "Roseland Theater",
+   "title": "FROST CHILDREN",
+   "support": "Kuru",
+   "date": "2026-12-06",
+   "url": "https://www.etix.com/ticket/p/71988781/frost-children-portland-roseland-theater",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Roseland Theater",
+   "first_seen": "2026-11-24T16:14:17+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-01T05:45:58+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-24T16:14:17+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-01T05:45:58+00:00",
+     "sold-out"
+    ]
+   ]
+  },
+  {
+   "id": "etix:93260618",
+   "venue": "Alberta Rose Theatre",
+   "title": "White Album Xmas",
+   "support": "",
+   "date": "2026-12-09",
+   "url": "https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-11-24T16:14:17+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-01T05:45:58+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-24T16:14:17+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-01T05:45:58+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:98333044",
    "venue": "Aladdin Theater",
-   "title": "PISS",
+   "title": "SOLD OUT: PISS",
    "support": "",
    "date": "2027-04-08",
-   "url": "https://www.etix.com/ticket/p/98333044/piss-portland-aladdin-theater",
+   "url": "https://www.etix.com/ticket/p/98333044/sold-outpiss-portland-aladdin-theater",
    "status": "sold-out",
    "announced": null,
    "onsale": null,

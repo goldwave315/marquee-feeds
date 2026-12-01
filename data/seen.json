@@ -4676,8 +4676,14 @@
    [
     "2026-11-24T16:14:17+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-01T05:45:58+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-01T05:45:58+00:00",
+  "sold_out_baseline": false
  },
  "etix:38868000": {
   "first_seen": "2026-11-24T16:14:17+00:00",
@@ -5844,8 +5850,14 @@
    [
     "2026-11-24T16:14:17+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-01T05:45:58+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-01T05:45:58+00:00",
+  "sold_out_baseline": false
  },
  "etix:93577056": {
   "first_seen": "2026-11-24T16:14:17+00:00",
@@ -7377,6 +7389,100 @@
  },
  "opendate:806257": {
   "first_seen": "2026-11-30T02:41:41+00:00",
+  "baseline": false
+ },
+ "etix:56048327": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-01T05:45:58+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:14972273": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/honeybear-216223": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "holocene:60571175": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "holocene:68669551": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "crystal:13548": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "crystal:13543": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "crystal:13540": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "etix:87782316": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-01T05:45:58+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:55965285": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-01T05:45:58+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:76798452": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-01T05:45:58+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:57383480": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-01T05:45:58+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:14912683": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "ticketweb:13972324": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "ticketweb:13972364": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "ticketweb:15073283": {
+  "first_seen": "2026-12-01T05:45:58+00:00",
   "baseline": false
  }
 }
