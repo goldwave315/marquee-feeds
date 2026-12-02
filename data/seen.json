@@ -188,6 +188,10 @@
    [
     "2026-11-25T12:45:46+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-02T02:11:08+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-25T12:45:46+00:00",
@@ -7483,6 +7487,250 @@
  },
  "ticketweb:15073283": {
   "first_seen": "2026-12-01T05:45:58+00:00",
+  "baseline": false
+ },
+ "etix:79718693": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:76985740": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:30903177": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:67958557": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:44145418": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:31536223": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:79543094": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:30181435": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:88596530": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:43948318": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:47437764": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:73062450": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:64552823": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:40045991": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15064363": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "wonder:the-2027-portland-mardi-gras-ball": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "wonder:yoke-lore-kisses-fists-tour": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "holocene:57724622": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "holocene:73111126": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "crystal:13558": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "etix:88781676": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:65724590": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:75926989": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:82633548": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:66786820": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-02T02:11:08+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15082003": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "ticketweb:15073143": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280042": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "ticketweb:14426484": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "ticketweb:15071543": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "ticketweb:14426764": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/dadweed-bluegrass-4/var/ri-1.l-L1": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/queasy-gumbo-29/": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/lewi-longmire-the-left-coast-roasters-64/": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/marley-hale-clark-engine-company/": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-portland-family-band-23/var/ri-2.l-L1": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/sequoia-chamberlain-gonzales-rodeo-wilson/": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43548179": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43549347": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43549351": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43549429": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43549430": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
+  "baseline": false
+ },
+ "songkick:43549956": {
+  "first_seen": "2026-12-02T02:11:08+00:00",
   "baseline": false
  }
 }
