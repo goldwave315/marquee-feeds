@@ -7732,5 +7732,157 @@
  "songkick:43549956": {
   "first_seen": "2026-12-02T02:11:08+00:00",
   "baseline": false
+ },
+ "etix:93703921": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:69253819": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:38241075": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:85703233": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:56197412": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:38078941": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:72339004": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:86241567": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "etix:51765052": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "etix:74031118": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "wonder:spike-and-the-gimme-gimmes": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "holocene:89029941": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "crystal:13563": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "etix:55957609": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:78480083": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-03T02:04:41+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "ticketweb:15067883": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "ticketweb:15085783": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280476": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/blue-pine-8/": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "songkick:43552545": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "songkick:43552547": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "songkick:43550629": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "songkick:43550170": {
+  "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
  }
 }

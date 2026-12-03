@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:11:08+00:00",
+ "updated": "2026-12-03T02:04:41+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 28,
  "events": [
@@ -495,7 +495,7 @@
    "id": "etix:74993592",
    "venue": "Mississippi Studios",
    "title": "SOLD OUT: Swervedriver raise at 35",
-   "support": "Love Battery",
+   "support": "",
    "date": "2026-12-15",
    "url": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
    "status": "sold-out",
