@@ -1,8 +1,188 @@
 {
- "updated": "2026-12-04T14:43:34+00:00",
+ "updated": "2026-12-04T22:28:51+00:00",
  "window_days": 14,
- "count": 155,
+ "count": 165,
  "events": [
+  {
+   "id": "holocene:30707871",
+   "venue": "Holocene",
+   "title": "Tenants // New Body Electric // Good Time Cowboy",
+   "support": "",
+   "date": "2027-01-07",
+   "url": "https://www.etix.com/ticket/p/30707871/tenants-new-body-electric-good-time-cowboy-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-04T11:00:00-08:00",
+   "onsale": "2026-12-04T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:34599930",
+   "venue": "Mississippi Studios",
+   "title": "Low Bar Chorale",
+   "support": "",
+   "date": "2027-01-12",
+   "url": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:70445236",
+   "venue": "Aladdin Theater",
+   "title": "ALPHA B Presents DOC MEETS WORLD",
+   "support": "",
+   "date": "2027-01-16",
+   "url": "https://www.etix.com/ticket/p/70445236/alpha-b-presents-doc-meets-world-portland-aladdin-theater",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:36122752",
+   "venue": "Holocene",
+   "title": "Lea Bertucci // Marcus Fischer",
+   "support": "EARLY SHOW!",
+   "date": "2027-01-22",
+   "url": "https://www.etix.com/ticket/p/36122752/lea-bertucci-marcus-fischer-early-show-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-04T10:00:00-08:00",
+   "onsale": "2026-12-04T10:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:77003683",
+   "venue": "Mississippi Studios",
+   "title": "Sama Dams",
+   "support": "",
+   "date": "2027-01-31",
+   "url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
+   "venue": "The Get Down",
+   "title": "Super Future (2 Nights - 2/19 & 2/20)",
+   "support": "",
+   "date": "2027-02-19",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:41302365",
+   "venue": "Mississippi Studios",
+   "title": "Blu & Khrysis / R.A.P. Ferreira",
+   "support": "",
+   "date": "2027-02-21",
+   "url": "https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:63368534",
+   "venue": "Alberta Rose Theatre",
+   "title": "Onóir",
+   "support": "",
+   "date": "2027-02-22",
+   "url": "https://www.etix.com/ticket/p/63368534/on%C3%B3ir-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:56551856",
+   "venue": "Revolution Hall",
+   "title": "Lennon Stella - The Sleeping Lion Tour",
+   "support": "Kate Stephenson",
+   "date": "2027-02-23",
+   "url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:43647584",
+   "venue": "Polaris Hall",
+   "title": "Knoll",
+   "support": "Ragana, Old Machines",
+   "date": "2027-03-06",
+   "url": "https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:38220243",
+   "venue": "Hawthorne Theatre",
+   "title": "POINT NORTH",
+   "support": "",
+   "date": "2027-04-27",
+   "url": "https://www.etix.com/ticket/p/38220243/point-north-portland-hawthorne-theatre",
+   "status": "coming-soon",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:51053739",
+   "venue": "Aladdin Theater",
+   "title": "The Felice Brothers",
+   "support": "",
+   "date": "2027-05-20",
+   "url": "https://www.etix.com/ticket/p/51053739/the-felice-brothers-portland-aladdin-theater",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-04T22:28:51+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/",
    "venue": "Laurelthirst Public House",
@@ -199,21 +379,6 @@
    "baseline": false
   },
   {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights--217100",
-   "venue": "The Get Down",
-   "title": "Super Future (2 Nights)",
-   "support": "",
-   "date": "2027-02-19",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights--217100",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-12-04T04:09:38+00:00",
-   "baseline": false
-  },
-  {
    "id": "crystal:13566",
    "venue": "Crystal Ballroom",
    "title": "The Portland Record Show",
@@ -221,7 +386,7 @@
    "date": "2027-04-17",
    "url": "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/",
    "status": "",
-   "announced": "2026-12-03 16:30:11",
+   "announced": "2026-12-04 11:30:11",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -241,21 +406,6 @@
    "source": "laurelthirst",
    "source_name": "Laurelthirst Public House",
    "first_seen": "2026-12-04T04:09:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "wonder:spike-and-the-gimme-gimmes",
-   "venue": "Wonder Ballroom",
-   "title": "Spike and the Gimme Gimmes",
-   "support": "",
-   "date": "2026-12-09",
-   "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
-   "status": "",
-   "announced": "2026-12-02T11:47:30-08:00",
-   "onsale": null,
-   "source": "wonder",
-   "source_name": "Wonder Ballroom",
-   "first_seen": "2026-12-03T02:04:41+00:00",
    "baseline": false
   },
   {
@@ -342,13 +492,23 @@
    "support": "",
    "date": "2027-03-06",
    "url": "https://www.etix.com/ticket/p/85703233/damien-jurado-alela-diane-night-1-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43552547",
@@ -374,13 +534,23 @@
    "support": "",
    "date": "2027-03-07",
    "url": "https://www.etix.com/ticket/p/56197412/damien-jurado-alela-diane-night-2-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15067883",
@@ -404,13 +574,23 @@
    "support": "",
    "date": "2027-03-18",
    "url": "https://www.etix.com/ticket/p/38078941/helen-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "mcmenamins:280476",
@@ -496,13 +676,23 @@
    "support": "",
    "date": "2027-04-20",
    "url": "https://www.etix.com/ticket/p/78480083/shayfer-james-distress-callandromeda-tour-2027-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:86241567",
@@ -511,7 +701,7 @@
    "support": "",
    "date": "2027-04-25",
    "url": "https://www.etix.com/ticket/p/86241567/the-california-honeydrops-down-home-tour-2027-portland-revolution-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -526,13 +716,23 @@
    "support": "Archspire, Disembodied Tyrant, & Enterprise Earth",
    "date": "2027-04-26",
    "url": "https://www.etix.com/ticket/p/55957609/shadowofintent-reclaimer-10th-anniversary-north-american-tour-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:74031118",
@@ -541,13 +741,23 @@
    "support": "",
    "date": "2027-05-15",
    "url": "https://www.etix.com/ticket/p/74031118/christina-p-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43550170",
@@ -573,13 +783,23 @@
    "support": "Early Moods",
    "date": "2027-09-15",
    "url": "https://www.etix.com/ticket/p/51765052/windhand-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-04T14:43:34+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/blue-pine-8/",
@@ -648,7 +868,7 @@
    "support": "",
    "date": "2027-01-29",
    "url": "https://www.etix.com/ticket/p/79718693/nat-alex-wolff-the-soon-tour-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -663,13 +883,23 @@
    "support": "Moon Fever, Visitor Coach",
    "date": "2027-01-30",
    "url": "https://www.etix.com/ticket/p/65724590/alien-ant-farm-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43548179",
@@ -791,7 +1021,7 @@
    "support": "",
    "date": "2027-02-24",
    "url": "https://www.etix.com/ticket/p/76985740/an-evening-with-low-cut-connie-solo-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -838,7 +1068,7 @@
    "support": "",
    "date": "2027-03-07",
    "url": "https://www.etix.com/ticket/p/30903177/sparrow-smith-and-the-resonant-rogues-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -868,13 +1098,23 @@
    "support": "",
    "date": "2027-03-16",
    "url": "https://www.etix.com/ticket/p/43948318/snail-mail-solo-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:47437764",
@@ -913,13 +1153,23 @@
    "support": "Mauled, Destroy All! Humans, & Displaced",
    "date": "2027-03-24",
    "url": "https://www.etix.com/ticket/p/82633548/rev3rent-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "mcmenamins:280042",
@@ -943,7 +1193,7 @@
    "support": "",
    "date": "2027-03-28",
    "url": "https://www.etix.com/ticket/p/44145418/karen-y-los-remedios-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -973,7 +1223,7 @@
    "support": "Lesser Halves",
    "date": "2027-03-31",
    "url": "https://www.etix.com/ticket/p/31536223/the-braymores-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -988,13 +1238,23 @@
    "support": "",
    "date": "2027-04-01",
    "url": "https://www.etix.com/ticket/p/73062450/black-belt-eagle-scout-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-04T14:43:34+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15071543",
@@ -1018,13 +1278,23 @@
    "support": "",
    "date": "2027-04-03",
    "url": "https://www.etix.com/ticket/p/30181435/michellewolfbest-job-in-the-world-late-show-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14426764",
@@ -1048,13 +1318,23 @@
    "support": "",
    "date": "2027-04-11",
    "url": "https://www.etix.com/ticket/p/64552823/rocky-dale-davis-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:88781676",
@@ -1063,13 +1343,23 @@
    "support": "",
    "date": "2027-04-19",
    "url": "https://www.etix.com/ticket/p/88781676/blank-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-02T02:11:08+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "holocene:73111126",
