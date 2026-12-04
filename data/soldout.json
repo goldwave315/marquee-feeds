@@ -1,8 +1,62 @@
 {
- "updated": "2026-12-03T02:04:41+00:00",
+ "updated": "2026-12-04T04:09:38+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 28,
+ "count": 30,
  "events": [
+  {
+   "id": "etix:90221796",
+   "venue": "Mississippi Studios",
+   "title": "Oliver Hazard",
+   "support": "Downey Chase",
+   "date": "2026-12-08",
+   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-04T04:09:38+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-04T04:09:38+00:00",
+     "sold-out"
+    ]
+   ]
+  },
+  {
+   "id": "etix:73478433",
+   "venue": "Hawthorne Theatre",
+   "title": "Suicide Silence: REMINDERS OF HELL TOUR",
+   "support": "Emmure, Angelmaker, Synestia",
+   "date": "2026-12-09",
+   "url": "https://www.etix.com/ticket/p/73478433/suicide-silencereminders-of-hell-tour-portland-hawthorne-theatre",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-11-24T16:14:17+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-04T04:09:38+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-24T16:14:17+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-04T04:09:38+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:71988781",
    "venue": "Roseland Theater",
@@ -37,7 +91,7 @@
    "support": "",
    "date": "2026-12-09",
    "url": "https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -54,6 +108,10 @@
     [
      "2026-12-01T05:45:58+00:00",
      "sold-out"
+    ],
+    [
+     "2026-12-04T04:09:38+00:00",
+     "on-sale"
     ]
    ]
   },
@@ -145,7 +203,7 @@
    "support": "",
    "date": "2026-12-10",
    "url": "https://www.etix.com/ticket/p/93577056/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -162,6 +220,10 @@
     [
      "2026-11-28T11:39:42+00:00",
      "sold-out"
+    ],
+    [
+     "2026-12-04T04:09:38+00:00",
+     "on-sale"
     ]
    ]
   },
@@ -222,10 +284,10 @@
   {
    "id": "etix:52316729",
    "venue": "Mississippi Studios",
-   "title": "Danielle Ponder - Everything Has Changed: The Tour",
+   "title": "SOLD OUT: Danielle Ponder - Everything Has Changed: The Tour",
    "support": "",
    "date": "2027-03-09",
-   "url": "https://www.etix.com/ticket/p/52316729/danielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/52316729/sold-outdanielle-ponder-everything-has-changedthe-tour-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -253,7 +315,7 @@
    "support": "Kisser",
    "date": "2026-12-04",
    "url": "https://www.etix.com/ticket/p/56106710/buck-meek-portland-mississippi-studios",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -274,6 +336,10 @@
     [
      "2026-12-02T02:11:08+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-04T04:09:38+00:00",
+     "sold-out"
     ]
    ]
   },

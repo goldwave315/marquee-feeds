@@ -192,6 +192,10 @@
    [
     "2026-12-02T02:11:08+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "sold-out"
    ]
   ],
   "sold_out_seen": "2026-11-25T12:45:46+00:00",
@@ -240,8 +244,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-04T04:09:38+00:00",
+  "sold_out_baseline": false
  },
  "etix:50221107": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -1766,6 +1776,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "not-on-sale"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -5070,8 +5084,14 @@
    [
     "2026-11-24T16:14:17+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-04T04:09:38+00:00",
+  "sold_out_baseline": false
  },
  "etix:57504144": {
   "first_seen": "2026-11-24T16:14:17+00:00",
@@ -5858,6 +5878,10 @@
    [
     "2026-12-01T05:45:58+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-12-01T05:45:58+00:00",
@@ -5874,6 +5898,10 @@
    [
     "2026-11-28T11:39:42+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-28T11:39:42+00:00",
@@ -7883,6 +7911,112 @@
  },
  "songkick:43550170": {
   "first_seen": "2026-12-03T02:04:41+00:00",
+  "baseline": false
+ },
+ "etix:59021946": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:41286494": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15085803": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": true
+ },
+ "ticketweb:15067253": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": true
+ },
+ "ticketweb:15087893": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": true
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights--217100": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/the-sponges-skiitour-217305": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "holocene:74579624": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "crystal:13566": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "rhp:https://hawthornetheatre.com/event/matt-hansen-the-orchid-tour/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T04:09:38+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "etix:82718745": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T04:09:38+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-03": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T04:09:38+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "mcmenamins:280772": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280771": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280775": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "ticketweb:15089393": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "ticketweb:15089563": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-resolectrics-26/": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "asp:6af9895a3f1c6a469f60eeab": {
+  "first_seen": "2026-12-04T04:09:38+00:00",
   "baseline": false
  }
 }
