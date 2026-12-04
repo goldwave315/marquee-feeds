@@ -5838,6 +5838,10 @@
    [
     "2026-11-28T11:39:42+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-04T14:43:34+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-28T11:39:42+00:00",
@@ -5862,6 +5866,10 @@
    [
     "2026-11-24T16:14:17+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-04T14:43:34+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-24T16:14:17+00:00",
@@ -7593,7 +7601,13 @@
  },
  "etix:73062450": {
   "first_seen": "2026-12-02T02:11:08+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T14:43:34+00:00",
+    "not-on-sale"
+   ]
+  ]
  },
  "etix:64552823": {
   "first_seen": "2026-12-02T02:11:08+00:00",
@@ -7837,7 +7851,13 @@
  },
  "etix:51765052": {
   "first_seen": "2026-12-03T02:04:41+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-04T14:43:34+00:00",
+    "not-on-sale"
+   ]
+  ]
  },
  "etix:74031118": {
   "first_seen": "2026-12-03T02:04:41+00:00",
@@ -8017,6 +8037,14 @@
  },
  "asp:6af9895a3f1c6a469f60eeab": {
   "first_seen": "2026-12-04T04:09:38+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/born-too-late-lucas-benoit-mikey-whalen/": {
+  "first_seen": "2026-12-04T14:43:34+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/": {
+  "first_seen": "2026-12-04T14:43:34+00:00",
   "baseline": false
  }
 }
