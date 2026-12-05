@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-05T07:37:32+00:00",
+ "updated": "2026-12-05T17:55:34+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 30,
+ "count": 27,
  "events": [
+  {
+   "id": "etix:55334627",
+   "venue": "Aladdin Theater",
+   "title": "Pokey LaFarge",
+   "support": "Jack Klatt",
+   "date": "2026-12-11",
+   "url": "https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-05T17:55:34+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-05T17:55:34+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
@@ -313,41 +340,6 @@
    ]
   },
   {
-   "id": "etix:56106710",
-   "venue": "Mississippi Studios",
-   "title": "SOLD OUT: Buck Meek",
-   "support": "Kisser",
-   "date": "2026-12-04",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-25T12:45:46+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-25T12:45:46+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-02T02:11:08+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-04T04:09:38+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
    "id": "etix:56163757",
    "venue": "Alberta Rose Theatre",
    "title": "White Album Xmas",
@@ -467,67 +459,6 @@
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:48494309",
-   "venue": "Aladdin Theater",
-   "title": "SOLD OUT: Cat Clyde & Dean Johnson",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.aladdin-theater.com",
-   "status": "not-on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-05T07:37:32+00:00",
-     "not-on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:82008250",
-   "venue": "Revolution Hall",
-   "title": "SOLD OUT: Amber Autry: Happy Holler Tour (Early Show)",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/82008250/sold-outamber-autryhappy-holler-tour-early-show-portland-revolution-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:50577979",
-   "venue": "Revolution Hall",
-   "title": "SOLD OUT: Amber Autry: Happy Holler Tour (Late Show)",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/50577979/sold-outamber-autryhappy-holler-tour-late-show-portland-revolution-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
    "sold_out_baseline": true
   },
   {

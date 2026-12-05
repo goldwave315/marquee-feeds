@@ -2532,8 +2532,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-05T17:55:34+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-05T17:55:34+00:00",
+  "sold_out_baseline": false
  },
  "etix:80605810": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -8286,5 +8292,41 @@
     "off-sale"
    ]
   ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-54/": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558009": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558167": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558195": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558199": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558118": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558329": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
+ },
+ "songkick:43558330": {
+  "first_seen": "2026-12-05T17:55:34+00:00",
+  "baseline": false
  }
 }
