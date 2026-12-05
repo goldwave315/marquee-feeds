@@ -2466,6 +2466,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-05T07:37:32+00:00",
+    "not-on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-22T06:48:51+00:00",
@@ -5896,6 +5900,10 @@
    [
     "2026-12-04T04:09:38+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-05T07:37:32+00:00",
+    "sold-out"
    ]
   ],
   "sold_out_seen": "2026-12-01T05:45:58+00:00",
@@ -8244,6 +8252,38 @@
    [
     "2026-12-04T22:28:51+00:00",
     "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15089613": {
+  "first_seen": "2026-12-05T07:37:32+00:00",
+  "baseline": true
+ },
+ "ticketweb:15089713": {
+  "first_seen": "2026-12-05T07:37:32+00:00",
+  "baseline": true
+ },
+ "crystal:13578": {
+  "first_seen": "2026-12-05T07:37:32+00:00",
+  "baseline": false
+ },
+ "rhp:https://hawthornetheatre.com/event/unkle/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2026-12-05T07:37:32+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-05T07:37:32+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-04": {
+  "first_seen": "2026-12-05T07:37:32+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-05T07:37:32+00:00",
+    "off-sale"
    ]
   ]
  }

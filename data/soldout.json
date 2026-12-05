@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T22:28:51+00:00",
+ "updated": "2026-12-05T07:37:32+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 31,
+ "count": 30,
  "events": [
   {
    "id": "etix:32694648",
@@ -118,7 +118,7 @@
    "support": "",
    "date": "2026-12-09",
    "url": "https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -139,6 +139,10 @@
     [
      "2026-12-04T04:09:38+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-05T07:37:32+00:00",
+     "sold-out"
     ]
    ]
   },
@@ -166,37 +170,6 @@
     [
      "2026-11-30T13:27:58+00:00",
      "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:68841618",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/68841618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-28T11:39:42+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-28T11:39:42+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-04T14:43:34+00:00",
-     "on-sale"
     ]
    ]
   },
@@ -345,8 +318,8 @@
    "title": "SOLD OUT: Buck Meek",
    "support": "Kisser",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -502,8 +475,8 @@
    "title": "SOLD OUT: Cat Clyde & Dean Johnson",
    "support": "",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/48494309/sold-outcat-clyde-dean-johnson-portland-aladdin-theater",
-   "status": "sold-out",
+   "url": "https://www.aladdin-theater.com",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -511,7 +484,17 @@
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
+   "sold_out_baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "sold-out"
+    ],
+    [
+     "2026-12-05T07:37:32+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:82008250",

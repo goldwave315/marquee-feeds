@@ -1,169 +1,139 @@
 {
- "updated": "2026-12-04T22:28:51+00:00",
+ "updated": "2026-12-05T07:37:32+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 131,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 96,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 82,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Jack London Revue": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.jacklondonrevue.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-04T22:28:51+00:00"
+   "ok": true,
+   "count": 63,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 24,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
-   "count": 32,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "count": 33,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 52,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Pioneer Courthouse Square": {
-   "ok": true,
-   "count": 34,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.thesquarepdx.org', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
-   "count": 55,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "count": 56,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 31,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 56,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Dante's": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.danteslive.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-04T22:28:51+00:00"
+   "ok": true,
+   "count": 46,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "The Showdown": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.showdownpdx.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-04T22:28:51+00:00"
+   "ok": true,
+   "count": 49,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 46,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "count": 45,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "count": 19,
+   "checked": "2026-12-05T07:37:32+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 76,
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-04T22:28:51+00:00"
+   "checked": "2026-12-05T07:37:32+00:00"
   }
  },
  "events": [
-  {
-   "id": "ticketweb:14862303",
-   "venue": "Jack London Revue",
-   "title": "MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-03",
-   "url": "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14383104",
-   "venue": "The Showdown",
-   "title": "Nug, How Strange It Is, and Bonus Room",
-   "support": "Pickathon Presents",
-   "date": "2026-12-03",
-   "url": "https://www.showdownpdx.com/tm-event/nug-how-strange-it-is-and-bonus-room/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:48494309",
    "venue": "Aladdin Theater",
    "title": "SOLD OUT: Cat Clyde & Dean Johnson",
    "support": "",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/48494309/sold-outcat-clyde-dean-johnson-portland-aladdin-theater",
-   "status": "sold-out",
+   "url": "https://www.aladdin-theater.com",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -171,53 +141,32 @@
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-22T06:48:51+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:68841618",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/68841618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-28T11:39:42+00:00",
-   "sold_out_baseline": false,
+   "sold_out_baseline": true,
    "status_history": [
     [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-28T11:39:42+00:00",
+     "2026-11-22T06:48:51+00:00",
      "sold-out"
     ],
     [
-     "2026-12-04T14:43:34+00:00",
-     "on-sale"
+     "2026-12-05T07:37:32+00:00",
+     "not-on-sale"
     ]
    ]
   },
   {
-   "id": "asp:6af1607bd5d60d59e00b1d26",
-   "venue": "Alberta Street Pub",
-   "title": "Legendary Beyons",
+   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-04",
+   "venue": "Alberta Rose Theatre",
+   "title": "White Album Xmas",
    "support": "",
    "date": "2026-12-04",
-   "url": "https://www.albertastreetpub.com/music/2026/12/4/legendary-beyons",
-   "status": "",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6af1612e453a641e1364eb38",
@@ -280,19 +229,19 @@
    "baseline": true
   },
   {
-   "id": "etix:94480130",
+   "id": "rhp:https://hawthornetheatre.com/event/unkle/hawthorne-theatre/portland-oregon/",
    "venue": "Hawthorne Theatre",
    "title": "Unkle",
    "support": "Small Skies",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/94480130/unkle-portland-hawthorne-theatre",
-   "status": "on-sale",
+   "url": "https://hawthornetheatre.com/event/unkle/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43428194",
@@ -317,7 +266,7 @@
    "title": "Emo Nite at Holocene presented by Emo Nite LA",
    "support": "",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/95218364/emo-nite-at-holocene-presented-by-emo-nite-la-21-event-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-11-10T10:00:00-08:00",
    "onsale": "2026-11-10T11:00:00-08:00",
@@ -332,7 +281,7 @@
    "title": "Renee Christine",
    "support": "Katy and the Null Sets",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/66675165/renee-christine-w-katy-and-the-null-sets-early-show-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-09-16T10:00:00-07:00",
    "onsale": "2026-09-18T10:00:00-07:00",
@@ -394,8 +343,8 @@
    "title": "SOLD OUT: Buck Meek",
    "support": "Kisser",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/56106710/sold-outbuck-meek-portland-mississippi-studios",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -444,8 +393,8 @@
    "title": "HARBOUR",
    "support": "The Silkies",
    "date": "2026-12-04",
-   "url": "https://www.etix.com/ticket/p/47408418/harbour-portland-polaris-hall",
-   "status": "on-sale",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -517,36 +466,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-11-22T08:27:12+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6af4dd6029e51b5c680a789c",
-   "venue": "Swan Dive",
-   "title": "Cold and Lonely God Fest (Night one)",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.swandivepdx.com/events-2-1/dark-dance-w-dj-f-2eklb-bccbs-h5p7w-6c8z8",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6ad93c908c918b1fd9834057",
-   "venue": "Swan Dive",
-   "title": "Dark Dance VIDEO DANCE PARTY w/ DJ F",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.swandivepdx.com/events-2-1/dark-dance-w-dj-f-2eklb-bccbs-h5p7w",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
   },
   {
@@ -1799,7 +1718,7 @@
    "support": "",
    "date": "2026-12-09",
    "url": "https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1820,6 +1739,10 @@
     [
      "2026-12-04T04:09:38+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-05T07:37:32+00:00",
+     "sold-out"
     ]
    ]
   },
@@ -2016,6 +1939,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "wonder:spike-and-the-gimme-gimmes",
+   "venue": "Wonder Ballroom",
+   "title": "Spike and the Gimme Gimmes",
+   "support": "",
+   "date": "2026-12-09",
+   "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+   "status": "",
+   "announced": "2026-12-02T11:47:30-08:00",
+   "onsale": null,
+   "source": "wonder",
+   "source_name": "Wonder Ballroom",
+   "first_seen": "2026-12-03T02:04:41+00:00",
+   "baseline": false
   },
   {
    "id": "etix:93577056",
@@ -5800,7 +5738,7 @@
    "date": "2026-12-31",
    "url": "https://www.crystalballroompdx.com/events/278431-2000s-new-years-eve-y2k-ball/",
    "status": "",
-   "announced": "2026-11-06 12:00:10",
+   "announced": "2026-12-04 17:30:11",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -7137,7 +7075,7 @@
   {
    "id": "ticketweb:15089393",
    "venue": "The Showdown",
-   "title": "MAITA with Isabeau Waia’u Walker",
+   "title": "MAITA with Isabeau Waia'u Walker",
    "support": "Pickathon Presents",
    "date": "2027-01-15",
    "url": "https://www.showdownpdx.com/tm-event/maita-with-isabeau-waiau-walker/",
@@ -10511,6 +10449,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15089613",
+   "venue": "Jack London Revue",
+   "title": "Tinsley Ellis",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-23",
+   "url": "https://www.jacklondonrevue.com/tm-event/tinsley-ellis/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": true
+  },
+  {
    "id": "etix:49245439",
    "venue": "Polaris Hall",
    "title": "Powerplant",
@@ -10583,6 +10536,21 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
+   "baseline": true
+  },
+  {
+   "id": "ticketweb:15089713",
+   "venue": "Jack London Revue",
+   "title": "Quube featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-24",
+   "url": "https://www.jacklondonrevue.com/tm-event/quube-featuring-chad-wackerman-jimmy-haslip-alex-machacek-and-steve-hunt/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-05T07:37:32+00:00",
    "baseline": true
   },
   {
@@ -15959,6 +15927,21 @@
    "source_name": "Star Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "crystal:13578",
+   "venue": "Crystal Ballroom",
+   "title": "The Hellp",
+   "support": "",
+   "date": "2027-05-18",
+   "url": "https://www.crystalballroompdx.com/events/280787-the-hellp/",
+   "status": "",
+   "announced": "2026-12-04 14:30:10",
+   "onsale": null,
+   "source": "crystal",
+   "source_name": "Crystal Ballroom",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43531443",

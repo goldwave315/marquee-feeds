@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-04T22:28:51+00:00",
+ "updated": "2026-12-05T07:37:32+00:00",
  "window_days": 14,
- "count": 165,
+ "count": 169,
  "events": [
+  {
+   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-04",
+   "venue": "Alberta Rose Theatre",
+   "title": "White Album Xmas",
+   "support": "",
+   "date": "2026-12-04",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
+  },
+  {
+   "id": "rhp:https://hawthornetheatre.com/event/unkle/hawthorne-theatre/portland-oregon/",
+   "venue": "Hawthorne Theatre",
+   "title": "Unkle",
+   "support": "Small Skies",
+   "date": "2026-12-04",
+   "url": "https://hawthornetheatre.com/event/unkle/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
+  },
+  {
+   "id": "crystal:13578",
+   "venue": "Crystal Ballroom",
+   "title": "The Hellp",
+   "support": "",
+   "date": "2027-05-18",
+   "url": "https://www.crystalballroompdx.com/events/280787-the-hellp/",
+   "status": "",
+   "announced": "2026-12-04 14:30:10",
+   "onsale": null,
+   "source": "crystal",
+   "source_name": "Crystal Ballroom",
+   "first_seen": "2026-12-05T07:37:32+00:00",
+   "baseline": false
+  },
   {
    "id": "holocene:30707871",
    "venue": "Holocene",
@@ -261,7 +306,7 @@
   {
    "id": "ticketweb:15089393",
    "venue": "The Showdown",
-   "title": "MAITA with Isabeau Waia’u Walker",
+   "title": "MAITA with Isabeau Waia'u Walker",
    "support": "Pickathon Presents",
    "date": "2027-01-15",
    "url": "https://www.showdownpdx.com/tm-event/maita-with-isabeau-waiau-walker/",
@@ -406,6 +451,21 @@
    "source": "laurelthirst",
    "source_name": "Laurelthirst Public House",
    "first_seen": "2026-12-04T04:09:38+00:00",
+   "baseline": false
+  },
+  {
+   "id": "wonder:spike-and-the-gimme-gimmes",
+   "venue": "Wonder Ballroom",
+   "title": "Spike and the Gimme Gimmes",
+   "support": "",
+   "date": "2026-12-09",
+   "url": "https://wonderballroom.com/event/spike-and-the-gimme-gimmes/wonder-ballroom/portland-oregon/",
+   "status": "",
+   "announced": "2026-12-02T11:47:30-08:00",
+   "onsale": null,
+   "source": "wonder",
+   "source_name": "Wonder Ballroom",
+   "first_seen": "2026-12-03T02:04:41+00:00",
    "baseline": false
   },
   {
