@@ -8380,5 +8380,21 @@
     "on-sale"
    ]
   ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/caleb-klauder-country-band/": {
+  "first_seen": "2026-12-06T17:50:07+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/jackstraw-44/": {
+  "first_seen": "2026-12-06T17:50:07+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/forty-drop-few-w-andrew-oliver/var/ri-2.l-L1": {
+  "first_seen": "2026-12-06T17:50:07+00:00",
+  "baseline": false
+ },
+ "songkick:43558827": {
+  "first_seen": "2026-12-06T17:50:07+00:00",
+  "baseline": false
  }
 }
