@@ -1,146 +1,131 @@
 {
- "updated": "2026-12-05T17:55:34+00:00",
+ "updated": "2026-12-05T23:59:42+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 129,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 94,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 81,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 32,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Pioneer Courthouse Square": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.thesquarepdx.org', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-05T17:55:34+00:00"
+   "ok": true,
+   "count": 33,
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 31,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 48,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 19,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-05T17:55:34+00:00"
+   "checked": "2026-12-05T23:59:42+00:00"
   }
  },
  "events": [
-  {
-   "id": "square:22879",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Portland’s Public Menorah at The Square",
-   "support": "",
-   "date": "2026-12-04",
-   "url": "https://www.thesquarepdx.org/event/portlands-public-menorah-at-the-square-3/2026-12-04/",
-   "status": "",
-   "announced": "2026-10-27 16:30:35",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:80307484",
    "venue": "Aladdin Theater",
@@ -584,7 +569,7 @@
    "support": "",
    "date": "2026-12-06",
    "url": "https://www.etix.com/ticket/p/63815578/white-album-xmas-matinee-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -601,6 +586,10 @@
     [
      "2026-12-04T14:43:34+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-05T23:59:42+00:00",
+     "sold-out"
     ]
    ]
   },
@@ -1178,10 +1167,10 @@
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
-   "title": "SOLD OUT: Oliver Hazard",
+   "title": "Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -1560,7 +1549,7 @@
    "support": "",
    "date": "2026-12-10",
    "url": "https://www.etix.com/ticket/p/93577056/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1581,6 +1570,10 @@
     [
      "2026-12-04T04:09:38+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-05T23:59:42+00:00",
+     "sold-out"
     ]
    ]
   },
@@ -2414,10 +2407,10 @@
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
-   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+   "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
    "support": "",
    "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
