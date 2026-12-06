@@ -2482,6 +2482,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-06T07:24:27+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -5456,8 +5460,14 @@
    [
     "2026-11-24T16:14:17+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-06T07:24:27+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-06T07:24:27+00:00",
+  "sold_out_baseline": false
  },
  "etix:70384314": {
   "first_seen": "2026-11-24T16:14:17+00:00",
@@ -8336,5 +8346,39 @@
  "songkick:43558330": {
   "first_seen": "2026-12-05T17:55:34+00:00",
   "baseline": false
+ },
+ "ticketweb:15093003": {
+  "first_seen": "2026-12-06T07:24:27+00:00",
+  "baseline": false
+ },
+ "rhp:https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/": {
+  "first_seen": "2026-12-06T07:24:27+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-06T07:24:27+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:https://hawthornetheatre.com/event/how-the-grouch-stole-christmas-tour-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2026-12-06T07:24:27+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-06T07:24:27+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "etix:84325889": {
+  "first_seen": "2026-12-06T07:24:27+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-06T07:24:27+00:00",
+    "on-sale"
+   ]
+  ]
  }
 }

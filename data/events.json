@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-05T23:59:42+00:00",
+ "updated": "2026-12-06T07:24:27+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 129,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "count": 128,
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 94,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 81,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 35,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "count": 36,
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 32,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 33,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 31,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 55,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "count": 56,
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 48,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "count": 43,
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "count": 17,
+   "checked": "2026-12-06T07:24:27+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-05T23:59:42+00:00"
+   "checked": "2026-12-06T07:24:27+00:00"
   }
  },
  "events": [
@@ -132,14 +132,24 @@
    "title": "Matt Rogers: THIS TIME IT’S *REALLY* CHRISTMAS Tour",
    "support": "",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/80307484/matt-rogersthis-time-its-reallychristmas-tour-portland-aladdin-theater",
-   "status": "on-sale",
+   "url": "https://www.aladdin-theater.com",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-06T07:24:27+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:53711277",
@@ -157,21 +167,6 @@
    "baseline": true,
    "sold_out_seen": "2026-11-24T16:14:17+00:00",
    "sold_out_baseline": true
-  },
-  {
-   "id": "asp:6af655a6223c117aa18c551f",
-   "venue": "Alberta Street Pub",
-   "title": "Dr. King Elementary Holiday Fundraiser",
-   "support": "",
-   "date": "2026-12-05",
-   "url": "https://www.albertastreetpub.com/music/2026/12/5/dr-king-elementary-holiday-fundraiser",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "asp:6aec307c6fd159064fac8320",
@@ -236,19 +231,19 @@
    "baseline": true
   },
   {
-   "id": "etix:98634238",
+   "id": "rhp:https://hawthornetheatre.com/event/how-the-grouch-stole-christmas-tour-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali/hawthorne-theatre/portland-oregon/",
    "venue": "Hawthorne Theatre",
    "title": "How The Grouch Stole Christmas Tour: The Grouch & Eligh ft. AmpLive with Special Guest Brother Ali",
    "support": "",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/98634238/how-the-grouch-stole-christmas-tourthe-grouch-eligh-ftamplive-with-special-guest-brother-ali-portland-hawthorne-theatre",
-   "status": "on-sale",
+   "url": "https://hawthornetheatre.com/event/how-the-grouch-stole-christmas-tour-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-06T07:24:27+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:62777213",
@@ -256,7 +251,7 @@
    "title": "Global Based: 12 Year Anniversary",
    "support": "Mijo & Friends",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/62777213/global-based-12-year-anniversary-w-mijo-friends-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-11-17T12:00:00-08:00",
    "onsale": "2026-11-17T12:00:00-08:00",
@@ -316,29 +311,14 @@
    "title": "El Vez",
    "support": "The Mistons",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/41549327/el-vez-portland-mississippi-studios",
-   "status": "on-sale",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
-  },
-  {
-   "id": "etix:97374107",
-   "venue": "Mississippi Studios",
-   "title": "School of Rock Portland - Fall 2026 Mid-Season Preview (FREE EVENT)",
-   "support": "",
-   "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/97374107/school-of-rock-portland-fall-2026-midseason-preview-free-event-portland-mississippi-studios",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-25T23:36:44+00:00",
-   "baseline": false
   },
   {
    "id": "square:22947",
@@ -413,19 +393,19 @@
    ]
   },
   {
-   "id": "etix:66168666",
+   "id": "rhp:https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/",
    "venue": "Roseland Theater",
    "title": "Frankie and the Witch Fingers + Gibby Haynes: Butthole Surfer Mania",
    "support": "Spoon Benders, Jonny's Day Out",
    "date": "2026-12-05",
-   "url": "https://www.etix.com/ticket/p/66168666/frankie-and-the-witch-fingers-gibby-haynesbutthole-surfer-mania-portland-roseland-theater",
-   "status": "on-sale",
+   "url": "https://roselandpdx.com/event/frankie-and-the-witch-fingers-gibby-haynes-butthole-surfer-mania/roseland-theater/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-06T07:24:27+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15059153",
@@ -440,36 +420,6 @@
    "source": "ticketweb",
    "source_name": "Star Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6af4df3f2f1cd2111ce4190b",
-   "venue": "Swan Dive",
-   "title": "Cold and Lonely God Fest (Night Two)",
-   "support": "",
-   "date": "2026-12-05",
-   "url": "https://www.swandivepdx.com/events-2-1/dark-dance-w-dj-f-2eklb-bccbs-h5p7w-6c8z8-r5gp9",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6ad947ce9afb5f265255ccbf",
-   "venue": "Swan Dive",
-   "title": "Sleaze Pleaze Saturdayz Music Video Dance Party",
-   "support": "",
-   "date": "2026-12-05",
-   "url": "https://www.swandivepdx.com/events-2-1/sleaze-pleaze-saturdayz-music-video-dance-party-tesw5-cwz5d-39sdm-eaa32-xzm9s-j49se-mmlze-ses63-h8tar-ak7dc-pn8bd-wd5z3-dh9d4-ajg3n-le4wk",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
   },
   {
@@ -1167,10 +1117,10 @@
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
-   "title": "Oliver Hazard",
+   "title": "SOLD OUT: Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -2407,10 +2357,10 @@
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
-   "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
    "support": "",
    "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -2928,10 +2878,10 @@
   {
    "id": "opendate:805028",
    "venue": "Turn! Turn! Turn!",
-   "title": "Love Hiss (duo) + AC Sapphire + Elizabeth Veneble",
+   "title": "Love Hiss (duo) + AC Sapphire + Elizabeth Venable (Fronjentress)",
    "support": "",
    "date": "2026-12-13",
-   "url": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-veneble-december-13-2026-805028",
+   "url": "https://app.opendate.io/e/love-hiss-duo-ac-sapphire-elizabeth-venable-fronjentress-december-13-2026-805028",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -3221,13 +3171,25 @@
    "support": "",
    "date": "2026-12-16",
    "url": "https://www.etix.com/ticket/p/50643334/peter-rowan-sam-grisman-duoa-special-evening-of-songs-stories-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-06T07:24:27+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-24T16:14:17+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-06T07:24:27+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "asp:6af99785cd630b63495f207d",
@@ -4147,6 +4109,21 @@
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15093003",
+   "venue": "Star Theater",
+   "title": "FOR THE FOSTER FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+   "support": "",
+   "date": "2026-12-19",
+   "url": "https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-06T07:24:27+00:00",
+   "baseline": false
   },
   {
    "id": "swandive:6afcecb4ba64682c1348e193",
@@ -7109,6 +7086,21 @@
    "source_name": "White Eagle Saloon",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:84325889",
+   "venue": "Alberta Rose Theatre",
+   "title": "Celtic Light Orchestra Celebrates Robert Burns A celebration of Scottish music, dance, and poetry!",
+   "support": "",
+   "date": "2027-01-22",
+   "url": "https://www.etix.com/ticket/p/84325889/celtic-light-orchestra-celebrates-robert-burns-a-celebration-of-scottish-musicdanceand-poetry-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-06T07:24:27+00:00",
+   "baseline": false
   },
   {
    "id": "etix:79266068",
