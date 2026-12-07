@@ -1532,6 +1532,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-07T07:58:39+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -2496,6 +2500,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-07T07:58:39+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -8406,5 +8414,29 @@
     "off-sale"
    ]
   ]
+ },
+ "rhp:https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2026-12-07T07:58:39+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T07:58:39+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "etix:82556963": {
+  "first_seen": "2026-12-07T07:58:39+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T07:58:39+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "opendate:814218": {
+  "first_seen": "2026-12-07T07:58:39+00:00",
+  "baseline": false
  }
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T00:10:08+00:00",
+ "updated": "2026-12-07T07:58:39+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 25,
+ "count": 24,
  "events": [
   {
    "id": "etix:50643334",
@@ -60,10 +60,10 @@
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
-   "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
    "support": "",
    "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -87,10 +87,10 @@
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
-   "title": "Oliver Hazard",
+   "title": "SOLD OUT: Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -134,33 +134,6 @@
     ],
     [
      "2026-12-04T04:09:38+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:71988781",
-   "venue": "Roseland Theater",
-   "title": "FROST CHILDREN",
-   "support": "Kuru",
-   "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/71988781/frost-children-portland-roseland-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-01T05:45:58+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-01T05:45:58+00:00",
      "sold-out"
     ]
    ]
@@ -427,8 +400,8 @@
    "title": "SOLD OUT: WHY?",
    "support": "Kitty Ray",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/38655516/sold-outwhy-portland-polaris-hall",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",

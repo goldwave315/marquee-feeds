@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-07T00:10:08+00:00",
+ "updated": "2026-12-07T07:58:39+00:00",
  "window_days": 14,
- "count": 173,
+ "count": 175,
  "events": [
+  {
+   "id": "rhp:https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/",
+   "venue": "Hawthorne Theatre",
+   "title": "Emo Orchestra with The Spill Canvas – An Evening of Emo",
+   "support": "",
+   "date": "2026-12-06",
+   "url": "https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:82556963",
+   "venue": "Alberta Rose Theatre",
+   "title": "Glass of Hearts, This Year’s Model, Precious – Tributes to Bands of the New Wave: Blondie, Elvis Costello and Pretenders",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.etix.com/ticket/p/82556963/glass-of-heartsthis-years-modelprecious-tributes-to-bands-of-the-new-waveblondieelvis-costello-and-pretenders-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:814218",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Stephen Steinbrink + Kate Davis + Layperson",
+   "support": "",
+   "date": "2027-02-17",
+   "url": "https://app.opendate.io/e/stephen-steinbrink-kate-davis-layperson-february-17-2027-814218",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
+  },
   {
    "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-06",
    "venue": "Alberta Rose Theatre",
@@ -1947,21 +1992,6 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-11-29T11:50:05+00:00",
-   "baseline": false
-  },
-  {
-   "id": "swandive:6b0a46347064f67b0f7ab630",
-   "venue": "Swan Dive",
-   "title": "Ashby Bison + You Loom Angelic + Orange Cat IQ Test + Ultraviolet",
-   "support": "",
-   "date": "2026-12-06",
-   "url": "https://www.swandivepdx.com/events-2-1/time-theft-bonus-room-slow-pony-z5rzr",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-28T11:39:42+00:00",
    "baseline": false
   },
   {

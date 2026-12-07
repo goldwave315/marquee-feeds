@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-07T00:10:08+00:00",
+ "updated": "2026-12-07T07:58:39+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 127,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 126,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 93,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 60,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 31,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Roseland Theater": {
    "ok": true,
-   "count": 30,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 29,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 55,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 56,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 16,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 42,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 41,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 17,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "count": 16,
+   "checked": "2026-12-07T07:58:39+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-07T00:10:08+00:00"
+   "checked": "2026-12-07T07:58:39+00:00"
   }
  },
  "events": [
@@ -132,14 +132,24 @@
    "title": "Pete Yorn solo acoustic - 25th Anniversary of musicforthemorningafter",
    "support": "",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/63972028/pete-yorn-solo-acoustic-25th-anniversary-of-musicforthemorningafter-portland-aladdin-theater",
-   "status": "on-sale",
+   "url": "https://www.aladdin-theater.com",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-07T07:58:39+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-06",
@@ -163,21 +173,6 @@
    "support": "",
    "date": "2026-12-06",
    "url": "https://www.albertastreetpub.com/music/2026/11/15/sundays-featuring-rose-tinted",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "asp:6af97df932bd4e4c9cbd10b1",
-   "venue": "Alberta Street Pub",
-   "title": "THE HOT LOVIN' JAZZ BABIES",
-   "support": "",
-   "date": "2026-12-06",
-   "url": "https://www.albertastreetpub.com/music/2024/1/19/the-hot-lovin-jazz-babies-4dfwg-92l78-fsxn9-jhxn5-zgypl-7c8p9-3ep8n",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -232,19 +227,19 @@
    "baseline": true
   },
   {
-   "id": "etix:90241318",
+   "id": "rhp:https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/",
    "venue": "Hawthorne Theatre",
    "title": "Emo Orchestra with The Spill Canvas – An Evening of Emo",
    "support": "",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/90241318/emo-orchestra-with-the-spill-canvas-an-evening-of-emo-portland-hawthorne-theatre",
-   "status": "on-sale",
+   "url": "https://hawthornetheatre.com/event/emo-orchestra-with-the-spill-canvas-an-evening-of-emo/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:46707871",
@@ -252,7 +247,7 @@
    "title": "Jeremiah Chiu",
    "support": "Limanjaya, DJ Cuica",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/46707871/jeremiah-chiu-w-limanjaya-dj-cuica-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-09-15T07:00:00-07:00",
    "onsale": "2026-09-15T07:00:00-07:00",
@@ -277,28 +272,13 @@
    "baseline": true
   },
   {
-   "id": "etix:39161074",
-   "venue": "Mississippi Studios",
-   "title": "School of Rock Vancouver - Fall 2026 Mid-Season Showcase",
-   "support": "",
-   "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/39161074/school-of-rock-vancouver-fall-2026-midseason-showcase-portland-mississippi-studios",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
    "id": "etix:52582032",
    "venue": "Mississippi Studios",
    "title": "Wishy - Nature's Pill Tour",
    "support": "The Umbrellas",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/52582032/wishy-natures-pill-tour-portland-mississippi-studios",
-   "status": "on-sale",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -342,8 +322,8 @@
    "title": "SOLD OUT: WHY?",
    "support": "Kitty Ray",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/38655516/sold-outwhy-portland-polaris-hall",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -377,38 +357,21 @@
    "support": "",
    "date": "2026-12-06",
    "url": "https://www.etix.com/ticket/p/62407948/choirchoirchoir-portland-revolution-hall",
-   "status": "on-sale",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:71988781",
-   "venue": "Roseland Theater",
-   "title": "FROST CHILDREN",
-   "support": "Kuru",
-   "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/71988781/frost-children-portland-roseland-theater",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true,
-   "sold_out_seen": "2026-12-01T05:45:58+00:00",
-   "sold_out_baseline": false,
    "status_history": [
     [
-     "2026-11-24T16:14:17+00:00",
+     "2026-11-22T06:48:51+00:00",
      "on-sale"
     ],
     [
-     "2026-12-01T05:45:58+00:00",
-     "sold-out"
+     "2026-12-07T07:58:39+00:00",
+     "not-on-sale"
     ]
    ]
   },
@@ -441,21 +404,6 @@
    "source_name": "Star Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
-  },
-  {
-   "id": "swandive:6b0a46347064f67b0f7ab630",
-   "venue": "Swan Dive",
-   "title": "Ashby Bison + You Loom Angelic + Orange Cat IQ Test + Ultraviolet",
-   "support": "",
-   "date": "2026-12-06",
-   "url": "https://www.swandivepdx.com/events-2-1/time-theft-bonus-room-slow-pony-z5rzr",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
   },
   {
    "id": "ticketweb:14314824",
@@ -730,10 +678,10 @@
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
-   "title": "Oliver Hazard",
+   "title": "SOLD OUT: Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -1970,10 +1918,10 @@
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
-   "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
    "support": "",
    "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -7354,6 +7302,21 @@
    "baseline": false
   },
   {
+   "id": "etix:82556963",
+   "venue": "Alberta Rose Theatre",
+   "title": "Glass of Hearts, This Year’s Model, Precious – Tributes to Bands of the New Wave: Blondie, Elvis Costello and Pretenders",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.etix.com/ticket/p/82556963/glass-of-heartsthis-years-modelprecious-tributes-to-bands-of-the-new-waveblondieelvis-costello-and-pretenders-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:12641",
    "venue": "Crystal Ballroom",
    "title": "Portland’s Folk Festival",
@@ -9019,6 +8982,21 @@
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-11-22T08:27:12+00:00",
    "baseline": true
+  },
+  {
+   "id": "opendate:814218",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Stephen Steinbrink + Kate Davis + Layperson",
+   "support": "",
+   "date": "2027-02-17",
+   "url": "https://app.opendate.io/e/stephen-steinbrink-kate-davis-layperson-february-17-2027-814218",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15068913",
