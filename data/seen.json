@@ -1666,8 +1666,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-07T22:48:28+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-07T22:48:28+00:00",
+  "sold_out_baseline": false
  },
  "etix:38743141": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -2548,6 +2554,10 @@
    [
     "2026-12-05T17:55:34+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-07T22:48:28+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-12-05T17:55:34+00:00",
@@ -8437,6 +8447,92 @@
  },
  "opendate:814218": {
   "first_seen": "2026-12-07T07:58:39+00:00",
+  "baseline": false
+ },
+ "etix:31777798": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T22:48:28+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:36147491": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T22:48:28+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "ticketweb:14972103": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "ticketweb:15090433": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "ticketweb:15095103": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "ticketweb:15091173": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "holocene:95058177": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "holocene:38577580": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "square:23126": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "etix:35137712": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T22:48:28+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "opendate:814224": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "opendate:814228": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-get-down-funk-collective-9/var/ri-1.l-L1": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/lewi-longmire-the-left-coast-roasters-64/var/ri-1.l-L1": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/mike-frazier-ragged-hounds-briggs-yahn/": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "songkick:43560158": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "songkick:43560221": {
+  "first_seen": "2026-12-07T22:48:28+00:00",
   "baseline": false
  }
 }

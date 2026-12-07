@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-07T07:58:39+00:00",
+ "updated": "2026-12-07T22:48:28+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 24,
  "events": [
+  {
+   "id": "etix:95972752",
+   "venue": "Revolution Hall",
+   "title": "SOLD OUT: The Disco Biscuits NYE",
+   "support": "",
+   "date": "2026-12-31",
+   "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-07T22:48:28+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-07T22:48:28+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:50643334",
    "venue": "Alberta Rose Theatre",
@@ -37,7 +64,7 @@
    "support": "Jack Klatt",
    "date": "2026-12-11",
    "url": "https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -54,6 +81,10 @@
     [
      "2026-12-05T17:55:34+00:00",
      "sold-out"
+    ],
+    [
+     "2026-12-07T22:48:28+00:00",
+     "on-sale"
     ]
    ]
   },
@@ -392,23 +423,6 @@
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:38655516",
-   "venue": "Polaris Hall",
-   "title": "SOLD OUT: WHY?",
-   "support": "Kitty Ray",
-   "date": "2026-12-06",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
    "sold_out_baseline": true
   },
   {
