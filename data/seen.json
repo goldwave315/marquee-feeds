@@ -8396,5 +8396,15 @@
  "songkick:43558827": {
   "first_seen": "2026-12-06T17:50:07+00:00",
   "baseline": false
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-06": {
+  "first_seen": "2026-12-07T00:10:08+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-07T00:10:08+00:00",
+    "off-sale"
+   ]
+  ]
  }
 }

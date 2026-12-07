@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-06T17:50:07+00:00",
+ "updated": "2026-12-07T00:10:08+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 127,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 93,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 60,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 23,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 31,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 39,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-06T17:50:07+00:00"
+   "checked": "2026-12-07T00:10:08+00:00"
   }
  },
  "events": [
@@ -142,35 +142,19 @@
    "baseline": true
   },
   {
-   "id": "etix:63815578",
+   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-06",
    "venue": "Alberta Rose Theatre",
    "title": "White Album Xmas",
    "support": "",
    "date": "2026-12-06",
-   "url": "https://www.etix.com/ticket/p/63815578/white-album-xmas-matinee-portland-alberta-rose-theatre",
-   "status": "sold-out",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-04T14:43:34+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-05T23:59:42+00:00",
-     "sold-out"
-    ]
-   ]
+   "first_seen": "2026-12-07T00:10:08+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6af97e7678a4204d5cf7ab4d",
@@ -746,10 +730,10 @@
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
-   "title": "SOLD OUT: Oliver Hazard",
+   "title": "Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/90221796/oliver-hazard-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -1986,10 +1970,10 @@
   {
    "id": "etix:32694648",
    "venue": "Mississippi Studios",
-   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
+   "title": "OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
    "support": "",
    "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/32694648/sold-outok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/32694648/ok-not-ok-radiohead-tributeplays-the-bends-live-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -3742,7 +3726,7 @@
   {
    "id": "ticketweb:15093003",
    "venue": "Star Theater",
-   "title": "FOR THE FOSTER FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+   "title": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/",
@@ -3757,10 +3741,10 @@
   {
    "id": "songkick:43558827",
    "venue": "Star Theater",
-   "title": "FOR THE FOSTER FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more 2026",
+   "title": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more 2026",
    "support": "",
    "date": "2026-12-19",
-   "url": "https://www.songkick.com/festivals/3817301-for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/id/43558827-for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey--more-2026",
+   "url": "https://www.songkick.com/festivals/3817324-for-the-fosters-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/id/43558827-for-the-fosters-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey--more-2026",
    "status": "",
    "announced": null,
    "onsale": null,

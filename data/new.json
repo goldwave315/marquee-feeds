@@ -1,15 +1,30 @@
 {
- "updated": "2026-12-06T17:50:07+00:00",
+ "updated": "2026-12-07T00:10:08+00:00",
  "window_days": 14,
- "count": 172,
+ "count": 173,
  "events": [
+  {
+   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-06",
+   "venue": "Alberta Rose Theatre",
+   "title": "White Album Xmas",
+   "support": "",
+   "date": "2026-12-06",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-07T00:10:08+00:00",
+   "baseline": false
+  },
   {
    "id": "songkick:43558827",
    "venue": "Star Theater",
-   "title": "FOR THE FOSTER FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more 2026",
+   "title": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more 2026",
    "support": "",
    "date": "2026-12-19",
-   "url": "https://www.songkick.com/festivals/3817301-for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/id/43558827-for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey--more-2026",
+   "url": "https://www.songkick.com/festivals/3817324-for-the-fosters-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/id/43558827-for-the-fosters-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey--more-2026",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -68,7 +83,7 @@
   {
    "id": "ticketweb:15093003",
    "venue": "Star Theater",
-   "title": "FOR THE FOSTER FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+   "title": "FOR THE FOSTERS FEST with Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/",
