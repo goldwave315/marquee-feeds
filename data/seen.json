@@ -4432,6 +4432,10 @@
    [
     "2026-11-30T13:27:58+00:00",
     "sold-out"
+   ],
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
    ]
   ],
   "sold_out_seen": "2026-11-30T13:27:58+00:00",
@@ -8633,6 +8637,248 @@
  },
  "songkick:43561828": {
   "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "etix:72747116": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:33320640": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:39566216": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:63168005": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:42299689": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:70535588": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:45815316": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:34676124": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:71497933": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:81377468": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:53874988": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:69432459": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:81202624": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15086293": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "ticketweb:15089763": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "ticketweb:15089733": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "ticketweb:15092173": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "ticketweb:15092183": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/zane-thomas-records-a-special-217846": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/sideboob-night-2-21--217975": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/sideboob-night-1-all-ages--217970": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "holocene:77185808": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "holocene:39780014": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "holocene:71842893": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "holocene:31521783": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:70601073": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:35695141": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:77035240": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:85340458": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:40678721": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:86759828": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:63985090": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:79575108": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-08T23:30:16+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "opendate:815364": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "songkick:43562842": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "songkick:43562771": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "songkick:43562505": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "songkick:43561804": {
+  "first_seen": "2026-12-08T23:30:16+00:00",
   "baseline": false
  }
 }
