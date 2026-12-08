@@ -7186,6 +7186,10 @@
    [
     "2026-11-25T02:22:31+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-08T10:52:42+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -8533,6 +8537,102 @@
  },
  "songkick:43560221": {
   "first_seen": "2026-12-07T22:48:28+00:00",
+  "baseline": false
+ },
+ "etix:90650549": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "ticketweb:15098163": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280889": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280888": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280887": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280886": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280885": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280884": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280883": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280882": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280881": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280880": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280879": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280878": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "mcmenamins:280877": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": true
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-james-low-irregulars-31/var/ri-2.l-L1": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561148": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561147": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561793": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561794": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561799": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561812": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561827": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
+  "baseline": false
+ },
+ "songkick:43561828": {
+  "first_seen": "2026-12-08T10:52:42+00:00",
   "baseline": false
  }
 }
