@@ -1,199 +1,139 @@
 {
- "updated": "2026-12-08T23:30:16+00:00",
+ "updated": "2026-12-09T11:11:35+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 133,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 96,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 81,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 38,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 61,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
-   "count": 28,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 27,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
-   "count": 53,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 52,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
-   "count": 41,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 40,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 55,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 56,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 40,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 18,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Mission Theater": {
    "ok": true,
-   "count": 43,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 42,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 48,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 38,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "count": 37,
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 92,
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-08T23:30:16+00:00"
+   "checked": "2026-12-09T11:11:35+00:00"
   }
  },
  "events": [
-  {
-   "id": "asp:6af97fd10285294904b82914",
-   "venue": "Alberta Street Pub",
-   "title": "Bridgetown Trivia on the Heated Patio!",
-   "support": "",
-   "date": "2026-12-08",
-   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "crystal:12854",
-   "venue": "Crystal Ballroom",
-   "title": "YAELOKRE",
-   "support": "",
-   "date": "2026-12-08",
-   "url": "https://www.crystalballroompdx.com/events/277448-yaelokre/",
-   "status": "",
-   "announced": "2026-10-07 14:37:13",
-   "onsale": null,
-   "source": "crystal",
-   "source_name": "Crystal Ballroom",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:99332792",
-   "venue": "Hawthorne Theatre",
-   "title": "Miss May I x Born Of Osiris",
-   "support": "Convictions, Downswing",
-   "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/99332792/miss-may-i-x-born-of-osiris-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "mcmenamins:278150",
-   "venue": "Mission Theater",
-   "title": "Apes of the State",
-   "support": "Pigeon Pit",
-   "date": "2026-12-08",
-   "url": "https://www.mcmenamins.com/events/278150-apes-of-the-state",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "Mission Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:90221796",
    "venue": "Mississippi Studios",
    "title": "SOLD OUT: Oliver Hazard",
    "support": "Downey Chase",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/90221796/sold-outoliver-hazard-portland-mississippi-studios",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -214,28 +154,13 @@
    ]
   },
   {
-   "id": "square:22882",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Portland’s Public Menorah at The Square",
-   "support": "",
-   "date": "2026-12-08",
-   "url": "https://www.thesquarepdx.org/event/portlands-public-menorah-at-the-square-3/2026-12-08/",
-   "status": "",
-   "announced": "2026-10-27 16:30:35",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
    "id": "etix:50221107",
    "venue": "Polaris Hall",
    "title": "Alison's Halo",
    "support": "Cathedral Bells",
    "date": "2026-12-08",
-   "url": "https://www.etix.com/ticket/p/50221107/alisons-halo-portland-polaris-hall",
-   "status": "on-sale",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -250,13 +175,23 @@
    "support": "Jean-Luc Eldenwood",
    "date": "2026-12-08",
    "url": "https://www.etix.com/ticket/p/72341210/strawberry-guy-portland-revolution-hall",
-   "status": "on-sale",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-09T11:11:35+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14425874",
@@ -270,21 +205,6 @@
    "onsale": null,
    "source": "ticketweb",
    "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:759224",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Mother Soki + baileyrp",
-   "support": "",
-   "date": "2026-12-08",
-   "url": "https://app.opendate.io/e/mother-soki-baileyrp-december-08-2026-759224",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
   },
@@ -1140,6 +1060,21 @@
    "baseline": true
   },
   {
+   "id": "laurelthirst:https://laurelthirst.com/events/rose-city-kings-reunion-2/",
+   "venue": "Laurelthirst Public House",
+   "title": "Rose City Kings Reunion",
+   "support": "",
+   "date": "2026-12-11",
+   "url": "https://laurelthirst.com/events/rose-city-kings-reunion-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
+  },
+  {
    "id": "laurelthirst:https://laurelthirst.com/events/the-james-low-irregulars-31/var/ri-2.l-L1",
    "venue": "Laurelthirst Public House",
    "title": "The James Low Irregulars",
@@ -1474,6 +1409,21 @@
    "source_name": "Jack London Revue",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Thunder Ridge",
+   "support": "",
+   "date": "2026-12-12",
+   "url": "https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:278983",
@@ -2104,7 +2054,7 @@
   {
    "id": "ticketweb:14314944",
    "venue": "The Showdown",
-   "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Jones/ KARAOKE @ 9:30",
+   "title": "Square Dancing with Caller Amy Hofer and Forty Drop Few with Alexander Muñoz/ KARAOKE @ 9:30",
    "support": "Pickathon Presents",
    "date": "2026-12-14",
    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-miss-pralines-whip-lodge-tenderstrokes/",
@@ -2626,6 +2576,21 @@
    "source_name": "Swan Dive",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15101933",
+   "venue": "The Showdown",
+   "title": "Country Waltz with Western Edition and Dance Lessons with CJ’s Country Dance Instruction",
+   "support": "Pickathon Presents",
+   "date": "2026-12-17",
+   "url": "https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
   },
   {
    "id": "opendate:806010",
@@ -3862,6 +3827,21 @@
    "baseline": true
   },
   {
+   "id": "etix:90991076",
+   "venue": "Alberta Rose Theatre",
+   "title": "STREAMING ONLINE: White Album Xmas 2026 – Christmas Day Broadcast",
+   "support": "",
+   "date": "2026-12-25",
+   "url": "https://www.etix.com/ticket/p/90991076/streaming-onlinewhite-album-xmas-2026-christmas-day-broadcast-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14912623",
    "venue": "Dante's",
    "title": "HOTWAX disco~glam~metal~punk~hiphop",
@@ -4234,6 +4214,21 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-01T05:45:58+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15101953",
+   "venue": "The Showdown",
+   "title": "Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30",
+   "support": "Pickathon Presents",
+   "date": "2026-12-28",
+   "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-09T11:11:35+00:00",
    "baseline": false
   },
   {
@@ -5174,6 +5169,21 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15101983",
+   "venue": "The Showdown",
+   "title": "Line Dancing Lessons with Kat",
+   "support": "Pickathon Presents",
+   "date": "2027-01-07",
+   "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
   },
   {
    "id": "etix:74460059",
@@ -6339,6 +6349,21 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15101993",
+   "venue": "The Showdown",
+   "title": "Line Dancing Lessons with Kat",
+   "support": "Pickathon Presents",
+   "date": "2027-01-21",
+   "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-18/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-09T11:11:35+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280027",
@@ -9038,7 +9063,7 @@
   {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
    "venue": "The Get Down",
-   "title": "Super Future (2 Nights - 2/19 & 2/20)",
+   "title": "Super Future (Night 1)",
    "support": "",
    "date": "2027-02-19",
    "url": "https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
@@ -9974,7 +9999,7 @@
    "date": "2027-02-27",
    "url": "https://www.crystalballroompdx.com/events/280683-stomptown/",
    "status": "",
-   "announced": "2026-12-02 13:30:23",
+   "announced": "2026-12-08 17:00:12",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -11087,7 +11112,7 @@
    "id": "etix:67958557",
    "venue": "Mississippi Studios",
    "title": "Holy Fawn",
-   "support": "",
+   "support": "Outlander, Ghostlike",
    "date": "2027-03-10",
    "url": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
    "status": "",
@@ -15693,11 +15718,11 @@
   },
   {
    "id": "songkick:43561804",
-   "venue": "Stumptown Music Hall",
+   "venue": "Stumptown Music Hall - Or",
    "title": "Two Door Cinema Club and Friendly Fires",
    "support": "",
    "date": "2027-05-16",
-   "url": "https://www.songkick.com/concerts/43561804-two-door-cinema-club-at-stumptown-music-hall",
+   "url": "https://www.songkick.com/concerts/43561804-two-door-cinema-club-at-stumptown-music-hall-or",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -15792,13 +15817,25 @@
    "support": "",
    "date": "2027-05-19",
    "url": "https://www.etix.com/ticket/p/56194896/madra-salach-portland-mississippi-studios",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-09T11:11:35+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-09T11:11:35+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "etix:51053739",
@@ -16801,36 +16838,6 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/forty-drop-few-w-andrew-oliver/var/ri-2.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Forty Drop Few w/ Andrew Oliver",
-   "support": "",
-   "date": null,
-   "url": "https://laurelthirst.com/events/forty-drop-few-w-andrew-oliver/var/ri-2.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-06T17:50:07+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/jackstraw-44/",
-   "venue": "Laurelthirst Public House",
-   "title": "Jackstraw",
-   "support": "",
-   "date": null,
-   "url": "https://laurelthirst.com/events/jackstraw-44/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-06T17:50:07+00:00",
-   "baseline": false
   },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/the-get-down-funk-collective-9/var/ri-1.l-L1",

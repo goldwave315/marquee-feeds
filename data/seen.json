@@ -1342,8 +1342,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-09T11:11:35+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-09T11:11:35+00:00",
+  "sold_out_baseline": false
  },
  "etix:84434265": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -1546,6 +1552,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-09T11:11:35+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -8879,6 +8889,40 @@
  },
  "songkick:43561804": {
   "first_seen": "2026-12-08T23:30:16+00:00",
+  "baseline": false
+ },
+ "etix:90991076": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-09T11:11:35+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15101933": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "ticketweb:15101953": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "ticketweb:15101983": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "ticketweb:15101993": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/rose-city-kings-reunion-2/": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1": {
+  "first_seen": "2026-12-09T11:11:35+00:00",
   "baseline": false
  }
 }
