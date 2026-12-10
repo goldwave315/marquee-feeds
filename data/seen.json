@@ -8302,6 +8302,10 @@
    [
     "2026-12-04T22:28:51+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -8522,6 +8526,10 @@
    [
     "2026-12-07T22:48:28+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -8818,6 +8826,10 @@
    [
     "2026-12-08T23:30:16+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -8923,6 +8935,204 @@
  },
  "laurelthirst:https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1": {
   "first_seen": "2026-12-09T11:11:35+00:00",
+  "baseline": false
+ },
+ "etix:62354724": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:32774655": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "etix:74724244": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:39211844": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:64066165": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:68728742": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15085933": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15090313": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15093183": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15090503": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "wonder:marc-scibilia-buffalo-summer-world-tour-2027": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "holocene:98796240": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "etix:97011831": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:50457902": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:44948042": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T02:56:33+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15101873": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15101693": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "opendate:816331": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "opendate:816362": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280952": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19a689fb1d6059fbda183e": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19a83cef08f51cb08f4f56": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19aaf6427fa12b3af30980": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19ab99cd1170721e3de5d5": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19acb14be2ca44d09e21d3": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19ad28d9d7b964eaf6fd96": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19adf4988ba458732206a5": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19aef131b79154772d54f1": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19af7c452fd53119d67ab2": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19afb23b32ac46bce8ad81": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19b2869d138150e23a5c24": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "asp:6b19b32e006e54532c7b3426": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565286": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565295": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565327": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43559282": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565354": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565442": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "songkick:43565445": {
+  "first_seen": "2026-12-10T02:56:33+00:00",
   "baseline": false
  }
 }
