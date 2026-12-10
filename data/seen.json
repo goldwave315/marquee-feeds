@@ -2568,6 +2568,10 @@
    [
     "2026-12-07T22:48:28+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-10T18:00:15+00:00",
+    "sold-out"
    ]
   ],
   "sold_out_seen": "2026-12-05T17:55:34+00:00",
@@ -9133,6 +9137,40 @@
  },
  "songkick:43565445": {
   "first_seen": "2026-12-10T02:56:33+00:00",
+  "baseline": false
+ },
+ "ticketweb:15105273": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "holocene:32282959": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "etix:50139080": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-10T18:00:15+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/kris-deelane-the-hurt-31/": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "asp:6b1a254ba945b217b648f0e0": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "asp:6b1a221386c3501285705677": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "asp:6b1a2b4ba945b217b64953fe": {
+  "first_seen": "2026-12-10T18:00:15+00:00",
   "baseline": false
  }
 }

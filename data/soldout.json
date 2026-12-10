@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T02:56:33+00:00",
+ "updated": "2026-12-10T18:00:15+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 24,
+ "count": 21,
  "events": [
   {
    "id": "etix:56194896",
@@ -87,11 +87,11 @@
   {
    "id": "etix:55334627",
    "venue": "Aladdin Theater",
-   "title": "Pokey LaFarge",
+   "title": "SOLD OUT: Pokey LaFarge",
    "support": "Jack Klatt",
    "date": "2026-12-11",
-   "url": "https://www.etix.com/ticket/p/55334627/pokey-lafarge-portland-aladdin-theater",
-   "status": "on-sale",
+   "url": "https://www.etix.com/ticket/p/55334627/sold-outpokey-lafarge-portland-aladdin-theater",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -112,6 +112,10 @@
     [
      "2026-12-07T22:48:28+00:00",
      "on-sale"
+    ],
+    [
+     "2026-12-10T18:00:15+00:00",
+     "sold-out"
     ]
    ]
   },
@@ -138,68 +142,6 @@
     ],
     [
      "2026-12-04T22:28:51+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:73478433",
-   "venue": "Hawthorne Theatre",
-   "title": "Suicide Silence: REMINDERS OF HELL TOUR",
-   "support": "Emmure, Angelmaker, Synestia",
-   "date": "2026-12-09",
-   "url": "https://www.etix.com/ticket/p/73478433/suicide-silencereminders-of-hell-tour-portland-hawthorne-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-04T04:09:38+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-04T04:09:38+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:93260618",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
-   "support": "",
-   "date": "2026-12-09",
-   "url": "https://www.etix.com/ticket/p/93260618/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-01T05:45:58+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-01T05:45:58+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-04T04:09:38+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-05T07:37:32+00:00",
      "sold-out"
     ]
    ]
@@ -427,23 +369,6 @@
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true,
    "sold_out_seen": "2026-11-24T16:14:17+00:00",
-   "sold_out_baseline": true
-  },
-  {
-   "id": "etix:70407603",
-   "venue": "Polaris Hall",
-   "title": "SOLD OUT: Bryan Andrews",
-   "support": "Lou Ridley",
-   "date": "2026-12-09",
-   "url": "https://www.etix.com/ticket/p/70407603/sold-outbryan-andrews-portland-polaris-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-22T06:48:51+00:00",
    "sold_out_baseline": true
   },
   {
