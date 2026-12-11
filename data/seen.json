@@ -1576,6 +1576,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-11T09:11:17+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -1772,8 +1776,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-11T09:11:17+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-11T09:11:17+00:00",
+  "sold_out_baseline": false
  },
  "etix:33087462": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -9171,6 +9181,58 @@
  },
  "asp:6b1a2b4ba945b217b64953fe": {
   "first_seen": "2026-12-10T18:00:15+00:00",
+  "baseline": false
+ },
+ "etix:65192261": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "etix:51452892": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-11T09:11:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:51088531": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-11T09:11:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/talib-kweli-218341": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "holocene:49076487": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "opendate:817030": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "opendate:816998": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/evan-way-guests/": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/sweet-preserves-13/var/ri-1.l-L1": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
+  "baseline": false
+ },
+ "songkick:43569923": {
+  "first_seen": "2026-12-11T09:11:17+00:00",
   "baseline": false
  }
 }

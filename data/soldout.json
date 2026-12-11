@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-10T18:00:15+00:00",
+ "updated": "2026-12-11T09:11:17+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 21,
  "events": [
+  {
+   "id": "etix:86641653",
+   "venue": "Show Bar",
+   "title": "Locked On Blazers (Live Podcast)",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.etix.com/ticket/p/86641653/locked-on-blazers-live-podcast-portland-show-bar-at-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-11T09:11:17+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-11T09:11:17+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:56194896",
    "venue": "Mississippi Studios",
@@ -174,41 +201,6 @@
     [
      "2026-12-08T23:30:16+00:00",
      "not-on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:93577056",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
-   "support": "",
-   "date": "2026-12-10",
-   "url": "https://www.etix.com/ticket/p/93577056/white-album-xmas-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-11-28T11:39:42+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-11-28T11:39:42+00:00",
-     "sold-out"
-    ],
-    [
-     "2026-12-04T04:09:38+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-05T23:59:42+00:00",
-     "sold-out"
     ]
    ]
   },
