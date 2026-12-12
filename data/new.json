@@ -1,8 +1,220 @@
 {
- "updated": "2026-12-11T09:11:17+00:00",
+ "updated": "2026-12-12T02:25:18+00:00",
  "window_days": 14,
- "count": 239,
+ "count": 249,
  "events": [
+  {
+   "id": "etix:80850909",
+   "venue": "Revolution Hall",
+   "title": "RESCHEDULED TO 4/11/27: An Evening with Peter Sagal - Host of Wait Wait Don't Tell me",
+   "support": "",
+   "date": "2026-12-21",
+   "url": "https://www.etix.com/ticket/p/80850909/rescheduled-to-41127an-evening-with-peter-sagal-host-of-wait-wait-dont-tell-me-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15103633",
+   "venue": "Jack London Revue",
+   "title": "HENRY IVIE-GARDNER",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-08",
+   "url": "https://www.jacklondonrevue.com/tm-event/henry-ivie-gardner/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:83674290",
+   "venue": "Holocene",
+   "title": "SORRY FOR PARTY ROCKING: (2010-2015 Pop & EDM All Night Long!)",
+   "support": "",
+   "date": "2027-01-15",
+   "url": "https://www.etix.com/ticket/p/83674290/sorry-for-party-rocking-2010-2015-pop-edm-all-night-long-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-11T11:00:00-08:00",
+   "onsale": "2026-12-11T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422",
+   "venue": "The Get Down",
+   "title": "One Way Out",
+   "support": "",
+   "date": "2027-01-15",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/one-way-out-218422",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "mcmenamins:280984",
+   "venue": "Mission Theater",
+   "title": "Jakki and The Pink Smudge with Fatal Femmes",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.mcmenamins.com/events/280984-jakki-and-the-pink-smudge-with-fatal-femmes",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "mcmenamins:280985",
+   "venue": "Mission Theater",
+   "title": "Bachapalooza 2027",
+   "support": "",
+   "date": "2027-01-30",
+   "url": "https://www.mcmenamins.com/events/280985-bachapalooza-2027",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "mcmenamins:280680",
+   "venue": "Mission Theater",
+   "title": "Blaize Jenkins",
+   "support": "Grolixes, Wills Van Doorn, Twistur",
+   "date": "2027-02-06",
+   "url": "https://www.mcmenamins.com/events/280680-indie-rock-night-a-fundraiser-for-pirc",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:57716529",
+   "venue": "Holocene",
+   "title": "Riria",
+   "support": "Chixy Guap, ALoSo",
+   "date": "2027-02-18",
+   "url": "https://www.etix.com/ticket/p/57716529/riria-w-chixy-guap-aloso-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-11T10:00:00-08:00",
+   "onsale": "2026-12-11T10:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15106863",
+   "venue": "The Showdown",
+   "title": "The Lowest Pair",
+   "support": "Pickathon Presents",
+   "date": "2027-03-19",
+   "url": "https://www.showdownpdx.com/tm-event/the-lowest-pair/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "songkick:43570604",
+   "venue": "Doug Fir Lounge",
+   "title": "Delivery",
+   "support": "",
+   "date": "2027-03-29",
+   "url": "https://www.songkick.com/concerts/43570604-delivery-at-doug-fir-lounge",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:98799535",
+   "venue": "Mississippi Studios",
+   "title": "zouz",
+   "support": "",
+   "date": "2027-05-22",
+   "url": "https://www.etix.com/ticket/p/98799535/zouz-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:77762590",
+   "venue": "Show Bar",
+   "title": "Humbird",
+   "support": "",
+   "date": "2027-06-08",
+   "url": "https://www.etix.com/ticket/p/77762590/humbird-portland-show-bar-at-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:61365603",
+   "venue": "Revolution Hall",
+   "title": "AN EVENING WITH YO LA TENGO",
+   "support": "",
+   "date": "2027-06-12",
+   "url": "https://www.etix.com/ticket/p/61365603/an-evening-with-yo-la-tengo-portland-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:88011014",
+   "venue": "Revolution Hall",
+   "title": "AN EVENING WITH YO LA TENGO",
+   "support": "",
+   "date": "2027-06-13",
+   "url": "https://www.etix.com/ticket/p/88011014/an-evening-with-yo-la-tengo-portland-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-12T02:25:18+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/evan-way-guests/",
    "venue": "Laurelthirst Public House",
@@ -132,7 +344,7 @@
    "support": "",
    "date": "2027-03-22",
    "url": "https://www.etix.com/ticket/p/65192261/bay-ledges-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -252,13 +464,23 @@
    "support": "",
    "date": "2027-05-06",
    "url": "https://www.etix.com/ticket/p/50139080/the-barbarians-of-california-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-10T18:00:15+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "asp:6b19a689fb1d6059fbda183e",
@@ -567,13 +789,23 @@
    "support": "",
    "date": "2027-02-20",
    "url": "https://www.etix.com/ticket/p/74724244/charlie-berensthe-lost-and-found-tour-early-show-portland-revolution-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-10T02:56:33+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:97011831",
@@ -593,7 +825,7 @@
   {
    "id": "ticketweb:15085933",
    "venue": "Star Theater",
-   "title": "LIFE OF AGONY (performing songs from ‘River Runs Red’ & ‘Ugly’) with Murphy’s Law & Guest",
+   "title": "LIFE OF AGONY (performing songs from 'River Runs Red' & 'Ugly') with Murphy's Law & Guest",
    "support": "Kingbanana Presents:",
    "date": "2027-02-26",
    "url": "https://www.startheaterportland.com/tm-event/life-of-agony-performing-songs-from-river-runs-red-ugly-with-murphys-law-guest/",
@@ -627,13 +859,23 @@
    "support": "Kill Dyll, PRANAV.WAV, & 4SCYTHE",
    "date": "2027-03-20",
    "url": "https://www.etix.com/ticket/p/50457902/warlord-colossus-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-10T02:56:33+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15093183",
@@ -706,7 +948,7 @@
    "support": "",
    "date": "2027-05-07",
    "url": "https://www.etix.com/ticket/p/68728742/nataly-aukar-live-portland-aladdin-theater",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -762,34 +1004,29 @@
    "baseline": false
   },
   {
-   "id": "etix:32774655",
-   "venue": "Mississippi Studios",
-   "title": "Dustin Kensrue - The American Fable Tour",
-   "support": "Schaefer Llana",
-   "date": "2027-05-16",
-   "url": "https://www.etix.com/ticket/p/32774655/dustin-kensrue-the-american-fable-tour-portland-mississippi-studios",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
    "id": "etix:64066165",
    "venue": "Revolution Hall",
    "title": "Hurray For The Riff Raff",
    "support": "",
    "date": "2027-05-17",
    "url": "https://www.etix.com/ticket/p/64066165/hurray-for-the-riff-raff-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-10T02:56:33+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43559282",
@@ -1093,7 +1330,7 @@
    "support": "Keven Louis Lareau",
    "date": "2027-02-27",
    "url": "https://www.etix.com/ticket/p/72747116/cut-worms-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1108,7 +1345,7 @@
    "support": "",
    "date": "2027-03-07",
    "url": "https://www.etix.com/ticket/p/33320640/colemine-revue-featparlor-greenskendra-morristaylor-williams-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1153,7 +1390,7 @@
    "support": "",
    "date": "2027-03-14",
    "url": "https://www.etix.com/ticket/p/63168005/rebounder-the-downtown-peopletour-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1168,13 +1405,23 @@
    "support": "Set It Off, Anberlin, & Zero 9:36",
    "date": "2027-03-20",
    "url": "https://www.etix.com/ticket/p/70601073/starset-t-h-e-r-e-v-e-l-a-t-1-0-n-st-0-u-r-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:86759828",
@@ -1183,13 +1430,23 @@
    "support": "",
    "date": "2027-03-23",
    "url": "https://www.etix.com/ticket/p/86759828/moon-walker-that-handsome-devil-with-human-zoo-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:42299689",
@@ -1198,7 +1455,7 @@
    "support": "Wes Shipp",
    "date": "2027-03-25",
    "url": "https://www.etix.com/ticket/p/42299689/benjamin-tod-live-alone-2027-solo-tour-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1213,7 +1470,7 @@
    "support": "",
    "date": "2027-03-26",
    "url": "https://www.etix.com/ticket/p/70535588/delicate-steve-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1290,7 +1547,7 @@
    "support": "",
    "date": "2027-04-03",
    "url": "https://www.etix.com/ticket/p/45815316/nicole-atkins-drama-2027-tour-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1305,13 +1562,23 @@
    "support": "Greg Freeman",
    "date": "2027-04-04",
    "url": "https://www.etix.com/ticket/p/34676124/this-is-lorelei-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:71497933",
@@ -1320,13 +1587,23 @@
    "support": "",
    "date": "2027-04-05",
    "url": "https://www.etix.com/ticket/p/71497933/guster-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43562505",
@@ -1352,13 +1629,23 @@
    "support": "Alex Amen",
    "date": "2027-04-07",
    "url": "https://www.etix.com/ticket/p/69432459/robert-lester-folsom-music-and-dreams-50th-anniversary-tour-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:81377468",
@@ -1382,13 +1669,23 @@
    "support": "letlive., Initiate",
    "date": "2027-04-10",
    "url": "https://www.etix.com/ticket/p/63985090/enter-shikari2027-tour-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15092173",
@@ -1452,13 +1749,23 @@
    "support": "",
    "date": "2027-04-14",
    "url": "https://www.etix.com/ticket/p/85340458/hippie-sabotagehigh-off-revolution-tour-2027-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:79575108",
@@ -1467,13 +1774,23 @@
    "support": "Kerosene Heights, Flycatcher, & Park National",
    "date": "2027-04-24",
    "url": "https://www.etix.com/ticket/p/79575108/macseal-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15089733",
@@ -1497,13 +1814,23 @@
    "support": "",
    "date": "2027-04-29",
    "url": "https://www.etix.com/ticket/p/53874988/the-longest-johns-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43561804",
@@ -1529,13 +1856,23 @@
    "support": "",
    "date": "2027-05-25",
    "url": "https://www.etix.com/ticket/p/40678721/carpenter-brut-the-end-complete-tour-drab-majesty-sacred-skin-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:81202624",
@@ -1544,13 +1881,23 @@
    "support": "",
    "date": "2027-06-05",
    "url": "https://www.etix.com/ticket/p/81202624/old-gods-of-appalachia-voices-in-the-dark-tour-portland-aladdin-theater",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/the-james-low-irregulars-31/var/ri-2.l-L1",
@@ -1599,11 +1946,11 @@
   },
   {
    "id": "songkick:43561148",
-   "venue": "Stumptown Music Hall",
+   "venue": "Stumptown Music Hall - Or",
    "title": "Jack White",
    "support": "",
    "date": "2027-04-27",
-   "url": "https://www.songkick.com/concerts/43561148-jack-white-at-stumptown-music-hall",
+   "url": "https://www.songkick.com/concerts/43561148-jack-white-at-stumptown-music-hall-or",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -1616,11 +1963,11 @@
   },
   {
    "id": "songkick:43561147",
-   "venue": "Stumptown Music Hall",
+   "venue": "Stumptown Music Hall - Or",
    "title": "Jack White",
    "support": "",
    "date": "2027-04-28",
-   "url": "https://www.songkick.com/concerts/43561147-jack-white-at-stumptown-music-hall",
+   "url": "https://www.songkick.com/concerts/43561147-jack-white-at-stumptown-music-hall-or",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -1845,13 +2192,23 @@
    "support": "",
    "date": "2027-02-11",
    "url": "https://www.etix.com/ticket/p/36147491/robbie-fulksrhett-miller-tift-merritttrue-songs-and-tall-talestour-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-07T22:48:28+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-07T22:48:28+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15091173",
@@ -2263,13 +2620,23 @@
    "support": "Kate Stephenson",
    "date": "2027-02-23",
    "url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-04T22:28:51+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:43647584",
@@ -2318,13 +2685,23 @@
    "support": "",
    "date": "2027-05-20",
    "url": "https://www.etix.com/ticket/p/51053739/the-felice-brothers-portland-aladdin-theater",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-04T22:28:51+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-12T02:25:18+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "holocene:74579624",
@@ -2484,7 +2861,7 @@
    "date": "2027-04-17",
    "url": "https://www.crystalballroompdx.com/events/280776-the-portland-record-show/",
    "status": "",
-   "announced": "2026-12-04 11:30:11",
+   "announced": "2026-12-10 14:30:11",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -2948,7 +3325,7 @@
    "id": "etix:65724590",
    "venue": "Hawthorne Theatre",
    "title": "Alien Ant Farm",
-   "support": "Moon Fever, Visitor Coach",
+   "support": "Moon Fever, Visitor Coach, & Chlorine",
    "date": "2027-01-30",
    "url": "https://www.etix.com/ticket/p/65724590/alien-ant-farm-portland-hawthorne-theatre",
    "status": "on-sale",
@@ -3789,53 +4166,6 @@
    "source": "swandive",
    "source_name": "Swan Dive",
    "first_seen": "2026-11-28T11:39:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15075833",
-   "venue": "Dante's",
-   "title": "BLACK HEARTS",
-   "support": "",
-   "date": "2027-02-13",
-   "url": "https://www.danteslive.com/tm-event/black-hearts/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-28T01:26:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15068913",
-   "venue": "Dante's",
-   "title": "JEFFREY NOTHING with Sister Kill Cycle & Guests",
-   "support": "",
-   "date": "2027-02-18",
-   "url": "https://www.danteslive.com/tm-event/jeffrey-nothing-with-sister-kill-cycle-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-28T01:26:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "songkick:43543384",
-   "venue": "Wonder Ballroom",
-   "title": "Caroline Rose",
-   "support": "",
-   "date": "2027-03-22",
-   "url": "https://www.songkick.com/concerts/43543384-caroline-rose-at-wonder-ballroom",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-11-27T16:34:22+00:00",
    "baseline": false
   }
  ]
