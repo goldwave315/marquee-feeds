@@ -9440,5 +9440,33 @@
  "songkick:43570604": {
   "first_seen": "2026-12-12T02:25:18+00:00",
   "baseline": false
+ },
+ "ticketweb:15110103": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "opendate:815605": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-1.l-L1": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-1.l-L1": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "songkick:43572403": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "songkick:43572863": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "songkick:43572864": {
+  "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
  }
 }
