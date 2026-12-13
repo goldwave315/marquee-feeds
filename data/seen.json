@@ -1600,6 +1600,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-13T07:31:38+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -1610,6 +1614,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-13T07:31:38+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -1650,8 +1658,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-13T07:31:38+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-13T07:31:38+00:00",
+  "sold_out_baseline": false
  },
  "etix:30431441": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -9467,6 +9481,48 @@
  },
  "songkick:43572864": {
   "first_seen": "2026-12-12T18:00:33+00:00",
+  "baseline": false
+ },
+ "holocene:78268853": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
+  "baseline": false
+ },
+ "holocene:59919056": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
+  "baseline": false
+ },
+ "rhp:https://roselandpdx.com/event/rumble-at-the-roseland-136/roseland-theater/portland-oregon/": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-13T07:31:38+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-13T07:31:38+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-12": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-13T07:31:38+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "ticketweb:15110813": {
+  "first_seen": "2026-12-13T07:31:38+00:00",
   "baseline": false
  }
 }
