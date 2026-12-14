@@ -1,528 +1,131 @@
 {
- "updated": "2026-12-13T07:31:38+00:00",
+ "updated": "2026-12-14T00:49:36+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 128,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 126,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 100,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 98,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 40,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 39,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 60,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 58,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 56,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 16,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Roseland Theater": {
    "ok": true,
-   "count": 35,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 34,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
-   "count": 41,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 40,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 54,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 53,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 21,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 19,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
-   "count": 48,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 46,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Mission Theater": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 43,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 44,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 43,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 11,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 10,
+   "checked": "2026-12-14T00:49:36+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
-   "count": 100,
-   "checked": "2026-12-13T07:31:38+00:00"
+   "count": 101,
+   "checked": "2026-12-14T00:49:36+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-13T07:31:38+00:00"
+   "checked": "2026-12-14T00:49:36+00:00"
   }
  },
  "events": [
-  {
-   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-12",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://albertarosetheatre.com/calendar/",
-   "status": "off-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "rhp",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-13T07:31:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6af98e35356f3f21a18cd846",
-   "venue": "Alberta Street Pub",
-   "title": "The Holiday Jam - An Ugly Sweater Party",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.albertastreetpub.com/music/2026/12/12/the-holiday-jam-an-ugly-sweater-party",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14053074",
-   "venue": "Dante's",
-   "title": "SMASH disco~glam~metal~punk-hiphop",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14447924",
-   "venue": "Dante's",
-   "title": "UGLY SWEATER SHOW! with Old Cross, Carden, Stab In The Dark, & STOP!",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.danteslive.com/tm-event/ugly-sweater-show-with-old-cross-carden-stab-in-the-dark-stop/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "rhp:https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
-   "venue": "Hawthorne Theatre",
-   "title": "Eyes Set To Kill",
-   "support": "Sicksense, Twist It, & asthelifeleavesyoureyes",
-   "date": "2026-12-12",
-   "url": "https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
-   "status": "off-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "rhp",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-13T07:31:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:99205532",
-   "venue": "Holocene",
-   "title": "Santo Perreo: Reggaeton, Dembow, and Latin hits dance party",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.holocene.org/calendar",
-   "status": "",
-   "announced": "2026-11-19T10:00:00-08:00",
-   "onsale": "2026-11-19T10:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14021684",
-   "venue": "Jack London Revue",
-   "title": "BURLY-Q REVUE",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-12",
-   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14347494",
-   "venue": "Jack London Revue",
-   "title": "THE ROYAL WE",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-12",
-   "url": "https://www.jacklondonrevue.com/tm-event/the-royal-we/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/evan-way-guests/",
-   "venue": "Laurelthirst Public House",
-   "title": "Evan Thomas Way / Matt Dorrien / Cory Dauber",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/evan-way-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-11T09:11:17+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/kris-deelane-the-hurt-31/",
-   "venue": "Laurelthirst Public House",
-   "title": "Kris Deelane & the Hurt",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/kris-deelane-the-hurt-31/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Thunder Ridge",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-09T11:11:35+00:00",
-   "baseline": false
-  },
-  {
-   "id": "mcmenamins:278983",
-   "venue": "Mission Theater",
-   "title": "BodyMagick Temple Burlesque",
-   "support": "Winter Showcase 2026",
-   "date": "2026-12-12",
-   "url": "https://www.mcmenamins.com/events/278983-bodymagick-temple-burlesque",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "Mission Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:32694648",
-   "venue": "Mississippi Studios",
-   "title": "SOLD OUT: OK NOT OK (RADIOHEAD tribute) plays The Bends LIVE!",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-04T22:28:51+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "square:23035",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Holidays on Downtown’s Transit Mall – Fireside Carolers",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.thesquarepdx.org/event/holidays-on-downtowns-transit-mall-fireside-carolers-3/",
-   "status": "",
-   "announced": "2026-11-19 15:26:12",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "square:22758",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Portland Holiday Brew Fest",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.thesquarepdx.org/event/portland-holiday-brew-fest-6/2026-12-12/",
-   "status": "",
-   "announced": "2025-09-30 11:30:24",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "square:22886",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Portland’s Public Menorah at The Square",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.thesquarepdx.org/event/portlands-public-menorah-at-the-square-3/2026-12-12/",
-   "status": "",
-   "announced": "2026-10-27 16:30:35",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:71876197",
-   "venue": "Polaris Hall",
-   "title": "Robber Robber",
-   "support": "bloodsports",
-   "date": "2026-12-12",
-   "url": "https://mississippistudios.com",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:49936209",
-   "venue": "Revolution Hall",
-   "title": "The Pineapple Thief",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.etix.com/ticket/p/49936209/the-pineapple-thief-portland-revolution-hall",
-   "status": "not-on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-13T07:31:38+00:00",
-     "not-on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "rhp:https://roselandpdx.com/event/rumble-at-the-roseland-136/roseland-theater/portland-oregon/",
-   "venue": "Roseland Theater",
-   "title": "Rumble At The Roseland #136",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://roselandpdx.com/event/rumble-at-the-roseland-136/roseland-theater/portland-oregon/",
-   "status": "off-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "rhp",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-13T07:31:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15020753",
-   "venue": "Star Theater",
-   "title": "GENEVIEVE ARTADI featuring Louis Cole and Chiquita Magic",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-12",
-   "url": "https://www.startheaterportland.com/tm-event/genevieve-artadi-featuring-louis-cole-and-chiquita-magic/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14394434",
-   "venue": "The Showdown",
-   "title": "A Very Tradwife Christmas with Tradwife String Band and Special Guests",
-   "support": "Pickathon Presents",
-   "date": "2026-12-12",
-   "url": "https://www.showdownpdx.com/tm-event/a-very-tradwife-christmas-with-tradwife-string-band-and-special-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:805017",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Sea Holly + Gravure + Brotherhusbands + Quinn Gatsby",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://app.opendate.io/e/sea-holly-gravure-brotherhusbands-quinn-gatsby-december-12-2026-805017",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:788550",
-   "venue": "Turn! Turn! Turn!",
-   "title": "She Ate: A Food Drive for Esther's Pantry",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://app.opendate.io/e/she-ate-a-food-drive-for-esther-s-pantry-december-12-2026-788550",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "mcmenamins:279486",
-   "venue": "White Eagle Saloon",
-   "title": "Decadent 80s Day Club with DJ NoN",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.mcmenamins.com/events/279486-decadent-80s-day-club-with-dj-non",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "White Eagle Saloon",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "mcmenamins:279487",
-   "venue": "White Eagle Saloon",
-   "title": "Rhapsody in Red",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://www.mcmenamins.com/events/279487-rhapsody-in-red",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "White Eagle Saloon",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:62225030",
    "venue": "Alberta Rose Theatre",
@@ -549,21 +152,6 @@
      "sold-out"
     ]
    ]
-  },
-  {
-   "id": "asp:6b19a83cef08f51cb08f4f56",
-   "venue": "Alberta Street Pub",
-   "title": "Coffee & Cigar - Private Event Hosted By Smitty",
-   "support": "",
-   "date": "2026-12-13",
-   "url": "https://www.albertastreetpub.com/music/2026/12/13/coffee-amp-cigar-private-event-hosted-by-smitty",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
   },
   {
    "id": "asp:6af98f9dbb08207808bbd9a7",
@@ -793,21 +381,6 @@
    "baseline": false
   },
   {
-   "id": "swandive:6ad83a06c0afb81e3a05dbc7",
-   "venue": "Swan Dive",
-   "title": "A BRUNCH AFFAIR",
-   "support": "",
-   "date": "2026-12-13",
-   "url": "https://www.swandivepdx.com/events-2-1/a-brunch-affair--d58by",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
    "id": "ticketweb:14314834",
    "venue": "The Showdown",
    "title": "Casual Eddie",
@@ -926,6 +499,21 @@
    "source_name": "Holocene",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/",
+   "venue": "Laurelthirst Public House",
+   "title": "Portland Country Underground",
+   "support": "",
+   "date": "2026-12-14",
+   "url": "https://laurelthirst.com/events/portland-country-underground-60/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
+   "baseline": false
   },
   {
    "id": "etix:44720856",
@@ -1062,6 +650,36 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-12-13T07:31:38+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/blue-flags-and-black-grass-4/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Blue Flags and Black Grass",
+   "support": "",
+   "date": "2026-12-15",
+   "url": "https://laurelthirst.com/events/blue-flags-and-black-grass-4/var/ri-1.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/pagan-jug-band-20/var/ri-2.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Pagan Jug Band",
+   "support": "",
+   "date": "2026-12-15",
+   "url": "https://laurelthirst.com/events/pagan-jug-band-20/var/ri-2.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
    "baseline": false
   },
   {
@@ -1925,7 +1543,7 @@
   {
    "id": "ticketweb:14257144",
    "venue": "Dante's",
-   "title": "MAGENTA WAVE with guests",
+   "title": "MAGENTA WAVE with Marble",
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.danteslive.com/tm-event/magenta-wave-with-guests/",
@@ -2879,6 +2497,21 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-11-26T18:58:29+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15111203",
+   "venue": "Dante's",
+   "title": "CYPRESS JONES with The Westicana Collective",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-14T00:49:36+00:00",
    "baseline": false
   },
   {
@@ -4269,6 +3902,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15111223",
+   "venue": "Dante's",
+   "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+   "support": "",
+   "date": "2027-01-07",
+   "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-14T00:49:36+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:30707871",
@@ -13358,7 +13006,7 @@
   {
    "id": "ticketweb:15093183",
    "venue": "Star Theater",
-   "title": "Gyedu-Blay Ambolley, Orchestra Gold",
+   "title": "Soul'd Out Presents Gyedu-Blay Ambolley with Orchestra Gold",
    "support": "Soul'd Out Presents",
    "date": "2027-04-05",
    "url": "https://www.startheaterportland.com/tm-event/gyedu-bley-ambolley/",
@@ -15684,6 +15332,23 @@
    "baseline": true
   },
   {
+   "id": "songkick:43561804",
+   "venue": "Stumptown Music Hall",
+   "title": "Two Door Cinema Club and Friendly Fires",
+   "support": "",
+   "date": "2027-05-16",
+   "url": "https://www.songkick.com/concerts/43561804-two-door-cinema-club-at-stumptown-music-hall",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:55187444",
    "venue": "Polaris Hall",
    "title": "Jealousy To Collaboration",
@@ -17020,31 +16685,6 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
-  },
-  {
-   "id": "etix:49325770",
-   "venue": "Show Bar",
-   "title": "Video Dance Attack Holiday Party!",
-   "support": "",
-   "date": null,
-   "url": "https://www.etix.com/ticket/p/49325770/video-dance-attack-holiday-party-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-13T07:31:38+00:00",
-     "not-on-sale"
-    ]
-   ]
   }
  ]
 }

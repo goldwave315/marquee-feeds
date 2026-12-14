@@ -1,51 +1,81 @@
 {
- "updated": "2026-12-13T07:31:38+00:00",
+ "updated": "2026-12-14T00:49:36+00:00",
  "window_days": 14,
- "count": 257,
+ "count": 255,
  "events": [
   {
-   "id": "rhp:\n \n\t\t\t\t\t\t\tWhite Album Xmas\t\t\t\t\t\t \n|2026-12-12",
-   "venue": "Alberta Rose Theatre",
-   "title": "White Album Xmas",
+   "id": "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/",
+   "venue": "Laurelthirst Public House",
+   "title": "Portland Country Underground",
    "support": "",
-   "date": "2026-12-12",
-   "url": "https://albertarosetheatre.com/calendar/",
-   "status": "off-sale",
+   "date": "2026-12-14",
+   "url": "https://laurelthirst.com/events/portland-country-underground-60/",
+   "status": "",
    "announced": null,
    "onsale": null,
-   "source": "rhp",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-13T07:31:38+00:00",
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
    "baseline": false
   },
   {
-   "id": "rhp:https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
-   "venue": "Hawthorne Theatre",
-   "title": "Eyes Set To Kill",
-   "support": "Sicksense, Twist It, & asthelifeleavesyoureyes",
-   "date": "2026-12-12",
-   "url": "https://hawthornetheatre.com/event/eyes-set-to-kill/hawthorne-theatre/portland-oregon/",
-   "status": "off-sale",
+   "id": "laurelthirst:https://laurelthirst.com/events/blue-flags-and-black-grass-4/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Blue Flags and Black Grass",
+   "support": "",
+   "date": "2026-12-15",
+   "url": "https://laurelthirst.com/events/blue-flags-and-black-grass-4/var/ri-1.l-L1",
+   "status": "",
    "announced": null,
    "onsale": null,
-   "source": "rhp",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-13T07:31:38+00:00",
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
    "baseline": false
   },
   {
-   "id": "rhp:https://roselandpdx.com/event/rumble-at-the-roseland-136/roseland-theater/portland-oregon/",
-   "venue": "Roseland Theater",
-   "title": "Rumble At The Roseland #136",
+   "id": "laurelthirst:https://laurelthirst.com/events/pagan-jug-band-20/var/ri-2.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Pagan Jug Band",
    "support": "",
-   "date": "2026-12-12",
-   "url": "https://roselandpdx.com/event/rumble-at-the-roseland-136/roseland-theater/portland-oregon/",
-   "status": "off-sale",
+   "date": "2026-12-15",
+   "url": "https://laurelthirst.com/events/pagan-jug-band-20/var/ri-2.l-L1",
+   "status": "",
    "announced": null,
    "onsale": null,
-   "source": "rhp",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-13T07:31:38+00:00",
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-14T00:49:36+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15111203",
+   "venue": "Dante's",
+   "title": "CYPRESS JONES with The Westicana Collective",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-14T00:49:36+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15111223",
+   "venue": "Dante's",
+   "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+   "support": "",
+   "date": "2027-01-07",
+   "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-14T00:49:36+00:00",
    "baseline": false
   },
   {
@@ -417,21 +447,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/evan-way-guests/",
-   "venue": "Laurelthirst Public House",
-   "title": "Evan Thomas Way / Matt Dorrien / Cory Dauber",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/evan-way-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-11T09:11:17+00:00",
-   "baseline": false
-  },
-  {
    "id": "laurelthirst:https://laurelthirst.com/events/sweet-preserves-13/var/ri-1.l-L1",
    "venue": "Laurelthirst Public House",
    "title": "Sweet Preserves",
@@ -569,21 +584,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/kris-deelane-the-hurt-31/",
-   "venue": "Laurelthirst Public House",
-   "title": "Kris Deelane & the Hurt",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/kris-deelane-the-hurt-31/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
    "id": "ticketweb:15105273",
    "venue": "Star Theater",
    "title": "TWIRL",
@@ -682,21 +682,6 @@
      "on-sale"
     ]
    ]
-  },
-  {
-   "id": "asp:6b19a83cef08f51cb08f4f56",
-   "venue": "Alberta Street Pub",
-   "title": "Coffee & Cigar - Private Event Hosted By Smitty",
-   "support": "",
-   "date": "2026-12-13",
-   "url": "https://www.albertastreetpub.com/music/2026/12/13/coffee-amp-cigar-private-event-hosted-by-smitty",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
   },
   {
    "id": "opendate:816331",
@@ -1066,7 +1051,7 @@
   {
    "id": "ticketweb:15093183",
    "venue": "Star Theater",
-   "title": "Gyedu-Blay Ambolley, Orchestra Gold",
+   "title": "Soul'd Out Presents Gyedu-Blay Ambolley with Orchestra Gold",
    "support": "Soul'd Out Presents",
    "date": "2027-04-05",
    "url": "https://www.startheaterportland.com/tm-event/gyedu-bley-ambolley/",
@@ -1280,21 +1265,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Thunder Ridge",
-   "support": "",
-   "date": "2026-12-12",
-   "url": "https://laurelthirst.com/events/thunder-ridge-7/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-09T11:11:35+00:00",
    "baseline": false
   },
   {
@@ -2002,6 +1972,23 @@
      "on-sale"
     ]
    ]
+  },
+  {
+   "id": "songkick:43561804",
+   "venue": "Stumptown Music Hall",
+   "title": "Two Door Cinema Club and Friendly Fires",
+   "support": "",
+   "date": "2027-05-16",
+   "url": "https://www.songkick.com/concerts/43561804-two-door-cinema-club-at-stumptown-music-hall",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false
   },
   {
    "id": "etix:40678721",
@@ -4275,21 +4262,6 @@
    "source": "opendate",
    "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-11-30T02:41:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:14053144",
-   "venue": "Dante's",
-   "title": "SMASH disco~glam~metal~punk-hiphop",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-29T11:50:05+00:00",
    "baseline": false
   }
  ]
