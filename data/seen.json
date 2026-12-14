@@ -2956,8 +2956,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-14T19:00:05+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-14T19:00:05+00:00",
+  "sold_out_baseline": false
  },
  "etix:36885413": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -8916,8 +8922,14 @@
    [
     "2026-12-08T23:30:16+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-14T19:00:05+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-14T19:00:05+00:00",
+  "sold_out_baseline": false
  },
  "etix:77035240": {
   "first_seen": "2026-12-08T23:30:16+00:00",
@@ -9543,6 +9555,56 @@
  },
  "laurelthirst:https://laurelthirst.com/events/blue-flags-and-black-grass-4/var/ri-1.l-L1": {
   "first_seen": "2026-12-14T00:49:36+00:00",
+  "baseline": false
+ },
+ "etix:99014938": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "etix:87316414": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "ticketweb:14971703": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "ticketweb:15111213": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "ticketweb:15103233": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "holocene:43781048": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "etix:99255001": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-14T19:00:05+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15101073": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/scott-law-band-36/": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/lewi-longmire-the-left-coast-roasters-64/var/ri-2.l-L1": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/gill-landry-felix-hatfield/": {
+  "first_seen": "2026-12-14T19:00:05+00:00",
   "baseline": false
  }
 }
