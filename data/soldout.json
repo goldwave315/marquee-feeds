@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:00:05+00:00",
+ "updated": "2026-12-15T15:23:37+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 18,
  "events": [

@@ -9606,5 +9606,31 @@
  "laurelthirst:https://laurelthirst.com/events/gill-landry-felix-hatfield/": {
   "first_seen": "2026-12-14T19:00:05+00:00",
   "baseline": false
+ },
+ "ticketweb:15103433": {
+  "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false
+ },
+ "ticketweb:15110013": {
+  "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false
+ },
+ "ticketweb:15103303": {
+  "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false
+ },
+ "etix:49419145": {
+  "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-15T15:23:37+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/ashleigh-flynn-the-riveters-18/var/ri-2.l-L1": {
+  "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false
  }
 }
