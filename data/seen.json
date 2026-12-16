@@ -9698,6 +9698,10 @@
    [
     "2026-12-16T08:29:57+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-16T19:25:52+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -9755,6 +9759,84 @@
  },
  "mcmenamins:280996": {
   "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "etix:89187849": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "etix:51102104": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T19:25:52+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:91764216": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T19:25:52+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/free-whenever-midpak-218464": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "wonder:destroy-boys": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "wonder:caroline-rose": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "wonder:sleaford-mods": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "wonder:whitey-morgan-and-the-78s": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "holocene:59797106": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "etix:52098571": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T19:25:52+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-new-old-regulars-parsons-longmire-asebroek-band/": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/josh-coles-bluegrass-matinee-11/var/ri-1.l-L1": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "asp:6b19b1f1ef8f34671806c157": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "asp:6b22b6736c45082a58237752": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "asp:6b22b77754a3dc6ab74d7b3f": {
+  "first_seen": "2026-12-16T19:25:52+00:00",
   "baseline": false
  }
 }
