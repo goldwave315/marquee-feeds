@@ -822,8 +822,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-16T08:29:57+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-16T08:29:57+00:00",
+  "sold_out_baseline": false
  },
  "etix:49245439": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -1628,6 +1634,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-16T08:29:57+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -2608,6 +2618,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-16T08:29:57+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -8808,8 +8822,14 @@
    [
     "2026-12-08T23:30:16+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-16T08:29:57+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-16T08:29:57+00:00",
+  "sold_out_baseline": false
  },
  "etix:53874988": {
   "first_seen": "2026-12-08T23:30:16+00:00",
@@ -9631,6 +9651,110 @@
  },
  "laurelthirst:https://laurelthirst.com/events/ashleigh-flynn-the-riveters-18/var/ri-2.l-L1": {
   "first_seen": "2026-12-15T15:23:37+00:00",
+  "baseline": false
+ },
+ "etix:68579493": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "etix:35075352": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "etix:89139963": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "etix:78426380": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15118763": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/the-floozies-2-nights-4-8-4-9--217508": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "holocene:72999835": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "holocene:46494886": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "etix:91699194": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:58193328": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:79262213": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:90165747": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "coming-soon"
+   ]
+  ]
+ },
+ "etix:64332782": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-16T08:29:57+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15118623": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "ticketweb:15113403": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280987": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280996": {
+  "first_seen": "2026-12-16T08:29:57+00:00",
   "baseline": false
  }
 }

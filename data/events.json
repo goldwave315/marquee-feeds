@@ -1,192 +1,155 @@
 {
- "updated": "2026-12-15T15:23:37+00:00",
+ "updated": "2026-12-16T08:29:57+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 124,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 126,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
-   "count": 79,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 80,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 40,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 41,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 55,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 57,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
-   "count": 16,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 15,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 48,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Roseland Theater": {
    "ok": true,
-   "count": 35,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 37,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
-   "count": 40,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 42,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 52,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 38,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 40,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 16,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 15,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 45,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Mission Theater": {
    "ok": true,
-   "count": 42,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 43,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 39,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 38,
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
-   "count": 100,
-   "checked": "2026-12-15T15:23:37+00:00"
+   "count": 99,
+   "checked": "2026-12-16T08:29:57+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-15T15:23:37+00:00"
+   "checked": "2026-12-16T08:29:57+00:00"
   }
  },
  "events": [
-  {
-   "id": "songkick:43470140",
-   "venue": "Aladdin Theater",
-   "title": "JD McPherson",
-   "support": "",
-   "date": "2026-12-15",
-   "url": "https://www.songkick.com/concerts/43470140-jd-mcpherson-at-aladdin-theater",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-11-22T08:27:12+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:80605810",
    "venue": "Aladdin Theater",
    "title": "JD McPherson - SOCKS: A Rock N’ Roll Christmas Tour",
    "support": "Melissa Carper",
    "date": "2026-12-15",
-   "url": "https://www.etix.com/ticket/p/80605810/jd-mcpherson-socksa-rock-nroll-christmas-tour-portland-aladdin-theater",
-   "status": "on-sale",
+   "url": "https://www.aladdin-theater.com",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:47352438",
-   "venue": "Alberta Rose Theatre",
-   "title": "Rizo & Making Movies",
-   "support": "",
-   "date": "2026-12-15",
-   "url": "https://www.etix.com/ticket/p/47352438/rizo-making-movies-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "asp:6af997437d838631b8fe9d21",
-   "venue": "Alberta Street Pub",
-   "title": "Bridgetown Trivia on the Heated Patio!",
-   "support": "",
-   "date": "2026-12-15",
-   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "holocene:78268853",
@@ -239,8 +202,8 @@
    "title": "SOLD OUT: Swervedriver raise at 35",
    "support": "Lesser Halves",
    "date": "2026-12-15",
-   "url": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -251,34 +214,29 @@
    "sold_out_baseline": true
   },
   {
-   "id": "square:23039",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Holidays on Downtown’s Transit Mall – The Dickens Carolers",
-   "support": "",
-   "date": "2026-12-15",
-   "url": "https://www.thesquarepdx.org/event/holidays-on-downtowns-transit-mall-the-dickens-carolers-5/",
-   "status": "",
-   "announced": "2026-11-19 15:28:40",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
    "id": "etix:30185800",
    "venue": "Revolution Hall",
    "title": "Criminal Presents: Don't Worry with Phoebe Judge",
    "support": "",
    "date": "2026-12-15",
    "url": "https://www.etix.com/ticket/p/30185800/criminalpresentsdont-worry-with-phoebe-judge-portland-revolution-hall",
-   "status": "on-sale",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14425894",
@@ -292,21 +250,6 @@
    "onsale": null,
    "source": "ticketweb",
    "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:779468",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Tracey Nelson + Joe Glass",
-   "support": "",
-   "date": "2026-12-15",
-   "url": "https://app.opendate.io/e/tracey-nelson-joe-glass-december-15-2026-779468",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
   },
@@ -1618,7 +1561,7 @@
   {
    "id": "ticketweb:14972193",
    "venue": "Star Theater",
-   "title": "CHURCH OF HIVE",
+   "title": "CHURCH OF HIVE : OWEN : SKULLY",
    "support": "HUNTER : PRESENTS",
    "date": "2026-12-20",
    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-13/",
@@ -5087,7 +5030,7 @@
   {
    "id": "ticketweb:15110013",
    "venue": "Jack London Revue",
-   "title": "Matt Mayhall / Aaron Arntz",
+   "title": "MATT MAYHALL / AARON ARNTZ",
    "support": "Soul'd Out Presents",
    "date": "2027-01-22",
    "url": "https://www.jacklondonrevue.com/tm-event/matt-mayhall-aaron-arntz/",
@@ -5619,7 +5562,7 @@
    "id": "etix:75518166",
    "venue": "Mississippi Studios",
    "title": "Death Valley Girls",
-   "support": "",
+   "support": "L.A. Exes",
    "date": "2027-01-28",
    "url": "https://www.etix.com/ticket/p/75518166/death-valley-girls-portland-mississippi-studios",
    "status": "on-sale",
@@ -5693,10 +5636,10 @@
   {
    "id": "etix:82556963",
    "venue": "Alberta Rose Theatre",
-   "title": "Glass of Hearts, This Year’s Model, Precious – Tributes to Bands of the New Wave: Blondie, Elvis Costello and Pretenders",
+   "title": "New Wave for the New Year – featuring Glass of Hearts (Blondie), This Year’s Model (Elvis Costello) & Precious (Pretenders)",
    "support": "",
    "date": "2027-01-29",
-   "url": "https://www.etix.com/ticket/p/82556963/glass-of-heartsthis-years-modelprecious-tributes-to-bands-of-the-new-waveblondieelvis-costello-and-pretenders-portland-alberta-rose-theatre",
+   "url": "https://www.etix.com/ticket/p/82556963/new-wave-for-the-new-year-featuring-glass-of-hearts-blondiethis-years-model-elvis-costelloprecious-pretenders-portland-alberta-rose-theatre",
    "status": "on-sale",
    "announced": null,
    "onsale": null,
@@ -5734,6 +5677,21 @@
    "source_name": "Dante's",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:79262213",
+   "venue": "Hawthorne Theatre",
+   "title": "Gimme Gimme Disco",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.etix.com/ticket/p/79262213/gimme-gimme-disco-portland-hawthorne-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15059973",
@@ -6229,6 +6187,21 @@
    "baseline": false
   },
   {
+   "id": "holocene:72999835",
+   "venue": "Holocene",
+   "title": "The Moth StorySLAM: LOVE HURTS",
+   "support": "",
+   "date": "2027-02-01",
+   "url": "https://www.etix.com/ticket/p/72999835/the-moth-storyslam-love-hurts-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-15T10:00:00-08:00",
+   "onsale": null,
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280885",
    "venue": "White Eagle Saloon",
    "title": "The Sugar Roots Blues Jam",
@@ -6432,6 +6405,21 @@
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15118623",
+   "venue": "Dante's",
+   "title": "THE BRIEFS with The Darts, & The Upkeeps",
+   "support": "",
+   "date": "2027-02-04",
+   "url": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:34393956",
@@ -6903,6 +6891,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15118763",
+   "venue": "Star Theater",
+   "title": "HAUNT ME with Midi Memory & Stare Away",
+   "support": "",
+   "date": "2027-02-07",
+   "url": "https://www.startheaterportland.com/tm-event/haunt-me-with-midi-memory-stare-away/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280397",
    "venue": "Mission Theater",
    "title": "Forests <3 Lichen",
@@ -7155,6 +7158,21 @@
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-11-22T08:27:12+00:00",
    "baseline": true
+  },
+  {
+   "id": "mcmenamins:280987",
+   "venue": "White Eagle Saloon",
+   "title": "Chloe Gendrow, Cool Girl & the Cry Baby Tour",
+   "support": "",
+   "date": "2027-02-11",
+   "url": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "etix:70698019",
@@ -8289,17 +8307,29 @@
   {
    "id": "etix:59168154",
    "venue": "Polaris Hall",
-   "title": "@",
+   "title": "SOLD OUT: @",
    "support": "Wendy Eisenberg",
    "date": "2027-02-21",
-   "url": "https://www.etix.com/ticket/p/59168154/-portland-polaris-hall",
-   "status": "on-sale",
+   "url": "https://www.etix.com/ticket/p/59168154/sold-out-portland-polaris-hall",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-16T08:29:57+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14410444",
@@ -8522,6 +8552,21 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:90165747",
+   "venue": "Hawthorne Theatre",
+   "title": "Lady Radiator",
+   "support": "Lorraine, Brayton",
+   "date": "2027-02-24",
+   "url": "https://www.etix.com/ticket/p/90165747/lady-radiator-portland-hawthorne-theatre",
+   "status": "coming-soon",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Hawthorne Theatre",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15089713",
@@ -10435,6 +10480,21 @@
    "baseline": true
   },
   {
+   "id": "etix:68579493",
+   "venue": "Mississippi Studios",
+   "title": "Bungalow Collect Presents Disco Rap: Disco Never Died Tour",
+   "support": "",
+   "date": "2027-03-13",
+   "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:99014938",
    "venue": "Polaris Hall",
    "title": "COMBAT",
@@ -10820,6 +10880,21 @@
    "baseline": true
   },
   {
+   "id": "etix:35075352",
+   "venue": "Mississippi Studios",
+   "title": "S. Carey",
+   "support": "Hrishikesh Hirway",
+   "date": "2027-03-18",
+   "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:38078941",
    "venue": "Revolution Hall",
    "title": "Helen",
@@ -10903,21 +10978,6 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
-  },
-  {
-   "id": "etix:90650549",
-   "venue": "Polaris Hall",
-   "title": "Rhododendron",
-   "support": "",
-   "date": "2027-03-19",
-   "url": "https://www.etix.com/ticket/p/90650549/rhododendron-portland-polaris-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-08T10:52:42+00:00",
-   "baseline": false
   },
   {
    "id": "etix:47807179",
@@ -12425,6 +12485,21 @@
    "baseline": true
   },
   {
+   "id": "holocene:46494886",
+   "venue": "Holocene",
+   "title": "Orca: Shed Tour",
+   "support": "lace",
+   "date": "2027-04-02",
+   "url": "https://www.etix.com/ticket/p/46494886/orca-shed-tour-w-lace-early-show-all-ages-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-15T10:00:00-08:00",
+   "onsale": "2026-12-16T10:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:57215424",
    "venue": "Mississippi Studios",
    "title": "Radio Free Alice",
@@ -13031,12 +13106,39 @@
    "support": "",
    "date": "2027-04-08",
    "url": "https://www.etix.com/ticket/p/81377468/piss-portland-revolution-hall",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false,
+   "sold_out_seen": "2026-12-16T08:29:57+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "sold-out"
+    ]
+   ]
+  },
+  {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/the-floozies-2-nights-4-8-4-9--217508",
+   "venue": "The Get Down",
+   "title": "The Floozies (Night 1)",
+   "support": "",
+   "date": "2027-04-08",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-floozies-2-nights-4-8-4-9--217508",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-12-16T08:29:57+00:00",
    "baseline": false
   },
   {
@@ -13068,6 +13170,21 @@
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:89139963",
+   "venue": "Mississippi Studios",
+   "title": "Matthew Logan Vasquez",
+   "support": "",
+   "date": "2027-04-09",
+   "url": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43440353",
@@ -13489,6 +13606,21 @@
    "baseline": true
   },
   {
+   "id": "mcmenamins:280996",
+   "venue": "Mission Theater",
+   "title": "Under The Rug",
+   "support": "",
+   "date": "2027-04-16",
+   "url": "https://www.mcmenamins.com/events/280996-under-the-rug",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:92934349",
    "venue": "Mississippi Studios",
    "title": "Clap Your Hands Say Yeah",
@@ -13628,10 +13760,10 @@
   {
    "id": "etix:88781676",
    "venue": "Roseland Theater",
-   "title": "BLANK",
+   "title": "Power Trip",
    "support": "",
    "date": "2027-04-19",
-   "url": "https://www.etix.com/ticket/p/88781676/blank-portland-roseland-theater",
+   "url": "https://www.etix.com/ticket/p/88781676/power-trip-portland-roseland-theater",
    "status": "on-sale",
    "announced": null,
    "onsale": null,
@@ -13897,6 +14029,21 @@
    "source": "ticketweb",
    "source_name": "Star Theater",
    "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:78426380",
+   "venue": "Aladdin Theater",
+   "title": "Dara Ó Briain: Re:Creation",
+   "support": "",
+   "date": "2027-04-25",
+   "url": "https://www.etix.com/ticket/p/78426380/dara-%C3%B3-briainrecreation-portland-aladdin-theater",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-16T08:29:57+00:00",
    "baseline": false
   },
   {
@@ -14205,6 +14352,21 @@
    ]
   },
   {
+   "id": "etix:91699194",
+   "venue": "Roseland Theater",
+   "title": "Mayday Parade",
+   "support": "Arm's Length, Taylor Acorn",
+   "date": "2027-04-29",
+   "url": "https://www.etix.com/ticket/p/91699194/mayday-parade-portland-roseland-theater",
+   "status": "coming-soon",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Roseland Theater",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/henge-night-1--212858",
    "venue": "The Get Down",
    "title": "HENGE (Night 1)",
@@ -14250,6 +14412,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15113403",
+   "venue": "Dante's",
+   "title": "KORPIKLAANI with Trollfest & Nine Treasures",
+   "support": "",
+   "date": "2027-04-30",
+   "url": "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:79093890",
    "venue": "Hawthorne Theatre",
    "title": "KAITLIN BUTTS – THE HELLO, HONKY TONK TOUR",
@@ -14292,21 +14469,6 @@
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/henge-night-2--194797",
-   "venue": "The Get Down",
-   "title": "HENGE (Night 2)",
-   "support": "",
-   "date": "2027-04-30",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/henge-night-2--194797",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
   },
   {
@@ -15255,10 +15417,10 @@
   {
    "id": "etix:56194896",
    "venue": "Mississippi Studios",
-   "title": "Madra Salach",
+   "title": "SOLD OUT: Madra Salach",
    "support": "",
    "date": "2027-05-19",
-   "url": "https://www.etix.com/ticket/p/56194896/madra-salach-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/56194896/sold-outmadra-salach-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -15484,6 +15646,21 @@
    ]
   },
   {
+   "id": "etix:64332782",
+   "venue": "Alberta Rose Theatre",
+   "title": "Science on Tap – The Nature Record: a U.S. Assessment of Nature’s Benefits",
+   "support": "",
+   "date": "2027-05-26",
+   "url": "https://www.etix.com/ticket/p/64332782/science-on-tap-the-nature-recorda-usassessment-of-natures-benefits-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:91810152",
    "venue": "Aladdin Theater",
    "title": "John Splithoff 2027 Tour",
@@ -15670,7 +15847,7 @@
    "id": "etix:49419145",
    "venue": "Hawthorne Theatre",
    "title": "TX2",
-   "support": "",
+   "support": "PINKNOISE, Chri$tian Gate$",
    "date": "2027-06-05",
    "url": "https://www.etix.com/ticket/p/49419145/tx2-portland-hawthorne-theatre",
    "status": "coming-soon",
@@ -15928,6 +16105,21 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:58193328",
+   "venue": "Roseland Theater",
+   "title": "A Heartwell Ending",
+   "support": "",
+   "date": "2027-06-22",
+   "url": "https://www.etix.com/ticket/p/58193328/a-heartwell-ending-portland-roseland-theater",
+   "status": "coming-soon",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Roseland Theater",
+   "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:62079453",

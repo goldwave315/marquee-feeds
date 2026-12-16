@@ -1,8 +1,62 @@
 {
- "updated": "2026-12-15T15:23:37+00:00",
+ "updated": "2026-12-16T08:29:57+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 18,
+ "count": 20,
  "events": [
+  {
+   "id": "etix:59168154",
+   "venue": "Polaris Hall",
+   "title": "SOLD OUT: @",
+   "support": "Wendy Eisenberg",
+   "date": "2027-02-21",
+   "url": "https://www.etix.com/ticket/p/59168154/sold-out-portland-polaris-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-16T08:29:57+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "sold-out"
+    ]
+   ]
+  },
+  {
+   "id": "etix:81377468",
+   "venue": "Revolution Hall",
+   "title": "PISS",
+   "support": "",
+   "date": "2027-04-08",
+   "url": "https://www.etix.com/ticket/p/81377468/piss-portland-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false,
+   "sold_out_seen": "2026-12-16T08:29:57+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-12-08T23:30:16+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-16T08:29:57+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:71350484",
    "venue": "Aladdin Theater",
@@ -114,10 +168,10 @@
   {
    "id": "etix:56194896",
    "venue": "Mississippi Studios",
-   "title": "Madra Salach",
+   "title": "SOLD OUT: Madra Salach",
    "support": "",
    "date": "2027-05-19",
-   "url": "https://www.etix.com/ticket/p/56194896/madra-salach-portland-mississippi-studios",
+   "url": "https://www.etix.com/ticket/p/56194896/sold-outmadra-salach-portland-mississippi-studios",
    "status": "sold-out",
    "announced": null,
    "onsale": null,
@@ -317,8 +371,8 @@
    "title": "SOLD OUT: Swervedriver raise at 35",
    "support": "Lesser Halves",
    "date": "2026-12-15",
-   "url": "https://www.etix.com/ticket/p/74993592/sold-outswervedriver-raise-at-35-portland-mississippi-studios",
-   "status": "sold-out",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
