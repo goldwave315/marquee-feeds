@@ -1,8 +1,113 @@
 {
- "updated": "2026-12-17T17:53:48+00:00",
+ "updated": "2026-12-17T21:59:34+00:00",
  "window_days": 14,
- "count": 247,
+ "count": 254,
  "events": [
+  {
+   "id": "etix:92800626",
+   "venue": "Polaris Hall",
+   "title": "Stomptown",
+   "support": "",
+   "date": "2027-01-09",
+   "url": "https://www.etix.com/ticket/p/92800626/stomptown-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15121323",
+   "venue": "The Showdown",
+   "title": "Cosmic Country: Brown Stallion Covers Ween and Hot Honey Covers Ladies of Americana",
+   "support": "Pickathon Presents",
+   "date": "2027-01-23",
+   "url": "https://www.showdownpdx.com/tm-event/cosmic-country-brown-stallion-covers-ween-and-hot-honey-covers-ladies-of-americana/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:39337872",
+   "venue": "Holocene",
+   "title": "Chai & Roses: Queer Goth Prom Edition",
+   "support": "A Sunday Tea Dance Party for QTBIPOC & Allies",
+   "date": "2027-01-31",
+   "url": "https://www.etix.com/ticket/p/39337872/chai-roses-queer-goth-prom-edition-a-sunday-tea-dance-party-for-qtbipoc-allies-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-17T11:00:00-08:00",
+   "onsale": "2026-12-17T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:73205568",
+   "venue": "Alberta Rose Theatre",
+   "title": "BOOKLOVER’S BURLESQUE: Erotica Edition",
+   "support": "",
+   "date": "2027-02-05",
+   "url": "https://www.etix.com/ticket/p/73205568/booklovers-burlesqueerotica-edition-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "crystal:13635",
+   "venue": "Crystal Ballroom",
+   "title": "Crystal Blocks’ 113th Birthday Bash",
+   "support": "",
+   "date": "2027-02-07",
+   "url": "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/",
+   "status": "",
+   "announced": "2026-12-17 10:30:21",
+   "onsale": null,
+   "source": "crystal",
+   "source_name": "Crystal Ballroom",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:66081032",
+   "venue": "Mississippi Studios",
+   "title": "Local Love Letter #33: Queen Rodeo",
+   "support": "Little Dog",
+   "date": "2027-02-17",
+   "url": "https://www.etix.com/ticket/p/66081032/local-love-letter-33queen-rodeo-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/onhell-friends-throw-a-party-217849",
+   "venue": "The Get Down",
+   "title": "ONHELL + Friends Throw a Party",
+   "support": "",
+   "date": "2027-02-27",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/onhell-friends-throw-a-party-217849",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
   {
    "id": "ticketweb:15114903",
    "venue": "Dante's",
@@ -727,13 +832,23 @@
    "support": "Lorraine, Brayton",
    "date": "2027-02-24",
    "url": "https://www.etix.com/ticket/p/90165747/lady-radiator-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-16T08:29:57+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-17T21:59:34+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:68579493",
@@ -3494,7 +3609,7 @@
   {
    "id": "ticketweb:15093003",
    "venue": "Star Theater",
-   "title": "FOR THE FOSTERS FEST with John Gourley of Portugal. The Man (special performance), Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
+   "title": "FOR THE FOSTERS FEST with special set by Portugal. The Man, Beautiful Freaks, Lord Lawrence, 2NDSON, Wayne Grey, & more",
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.startheaterportland.com/tm-event/for-the-foster-fest-with-portugal-the-man-special-performance-beautiful-freaks-lord-lawrence-2ndson-wayne-grey-more/",
@@ -4003,10 +4118,10 @@
   {
    "id": "etix:41286494",
    "venue": "Polaris Hall",
-   "title": "Generación Suicida",
+   "title": "Generacion Suicida",
    "support": "",
    "date": "2027-02-13",
-   "url": "https://www.etix.com/ticket/p/41286494/generaci%C3%B3n-suicida-portland-polaris-hall",
+   "url": "https://www.etix.com/ticket/p/41286494/generacion-suicida-portland-polaris-hall",
    "status": "on-sale",
    "announced": null,
    "onsale": null,

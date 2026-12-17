@@ -9732,6 +9732,10 @@
    [
     "2026-12-16T08:29:57+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-17T21:59:34+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -10093,6 +10097,52 @@
  },
  "ticketweb:15114903": {
   "first_seen": "2026-12-17T17:53:48+00:00",
+  "baseline": false
+ },
+ "etix:92800626": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T21:59:34+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:66081032": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T21:59:34+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/onhell-friends-throw-a-party-217849": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false
+ },
+ "holocene:39337872": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false
+ },
+ "crystal:13635": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false
+ },
+ "etix:73205568": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T21:59:34+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15121323": {
+  "first_seen": "2026-12-17T21:59:34+00:00",
   "baseline": false
  }
 }
