@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T01:46:17+00:00",
+ "updated": "2026-12-17T09:41:21+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 19,
+ "count": 18,
  "events": [
   {
    "id": "etix:59168154",
@@ -215,33 +215,6 @@
     ],
     [
      "2026-12-07T22:48:28+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "etix:50643334",
-   "venue": "Alberta Rose Theatre",
-   "title": "Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.etix.com/ticket/p/50643334/peter-rowan-sam-grisman-duoa-special-evening-of-songs-stories-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-06T07:24:27+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-06T07:24:27+00:00",
      "sold-out"
     ]
    ]

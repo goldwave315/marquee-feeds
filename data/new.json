@@ -1,8 +1,188 @@
 {
- "updated": "2026-12-17T01:46:17+00:00",
+ "updated": "2026-12-17T09:41:21+00:00",
  "window_days": 14,
- "count": 255,
+ "count": 245,
  "events": [
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/michelle-alany-the-mystics-31/",
+   "venue": "Laurelthirst Public House",
+   "title": "Michelle Alany & the Mystics",
+   "support": "",
+   "date": "2026-12-19",
+   "url": "https://laurelthirst.com/events/michelle-alany-the-mystics-31/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:33805811",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
+   "support": "",
+   "date": "2027-01-10",
+   "url": "https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:82469454",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
+   "support": "",
+   "date": "2027-01-10",
+   "url": "https://www.etix.com/ticket/p/82469454/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15124873",
+   "venue": "The Showdown",
+   "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
+   "support": "Pickathon Presents",
+   "date": "2027-01-19",
+   "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-gabriel-john-and-dance-lessons-with-peggy/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
+   "support": "",
+   "date": "2027-01-24",
+   "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-6/alberta-rose-theatre/portland-oregon/",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
+   "support": "",
+   "date": "2027-01-24",
+   "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-6/alberta-rose-theatre/portland-oregon/",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:56141431",
+   "venue": "Alberta Rose Theatre",
+   "title": "Low Bar Chorale",
+   "support": "",
+   "date": "2027-01-28",
+   "url": "https://www.etix.com/ticket/p/56141431/low-bar-chorale-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:820364",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Surgery Season + Temple Grandin + Years of Sun",
+   "support": "",
+   "date": "2027-03-06",
+   "url": "https://app.opendate.io/e/surgery-season-temple-grandin-years-of-sun-march-06-2027-820364",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:32480746",
+   "venue": "Alberta Rose Theatre",
+   "title": "Consider This with Danielle Lee Tomson",
+   "support": "",
+   "date": "2027-03-25",
+   "url": "https://www.etix.com/ticket/p/32480746/consider-this-with-danielle-lee-tomson-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:820423",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Sister Psycho",
+   "support": "",
+   "date": "2027-03-26",
+   "url": "https://app.opendate.io/e/sister-psycho-march-26-2027-820423",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:36729550",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 4/4",
+   "support": "",
+   "date": "2027-04-04",
+   "url": "https://www.etix.com/ticket/p/36729550/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:76001260",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 4/4",
+   "support": "",
+   "date": "2027-04-04",
+   "url": "https://www.etix.com/ticket/p/76001260/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
   {
    "id": "opendate:820218",
    "venue": "Turn! Turn! Turn!",
@@ -773,21 +953,6 @@
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/scott-law-band-36/",
-   "venue": "Laurelthirst Public House",
-   "title": "Scott Law Band",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://laurelthirst.com/events/scott-law-band-36/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-14T19:00:05+00:00",
    "baseline": false
   },
   {
@@ -3834,399 +3999,6 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-12-04T04:09:38+00:00",
    "baseline": false
-  },
-  {
-   "id": "etix:93703921",
-   "venue": "Mississippi Studios",
-   "title": "Pocket",
-   "support": "Café Humm",
-   "date": "2027-01-27",
-   "url": "https://www.etix.com/ticket/p/93703921/pocket-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:69253819",
-   "venue": "Mississippi Studios",
-   "title": "Jeremiah Coughlan’s Super Cool Sunday Live Special Taping",
-   "support": "",
-   "date": "2027-02-07",
-   "url": "https://www.etix.com/ticket/p/69253819/jeremiah-coughlans-super-cool-sunday-live-special-taping-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:38241075",
-   "venue": "Show Bar",
-   "title": "Wesley Stace with, in support, Wes’ Kitchen Cabinet ft. Jenny Conlee, Scott McCaughey, Jon Neufeld and Nate Query",
-   "support": "",
-   "date": "2027-02-23",
-   "url": "https://www.etix.com/ticket/p/38241075/wesley-stace-within-supportweskitchen-cabinet-ftjenny-conleescott-mccaugheyjon-neufeld-and-nate-query-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "crystal:13563",
-   "venue": "Crystal Ballroom",
-   "title": "Line ’em Up – Queer Line Dancing",
-   "support": "",
-   "date": "2027-02-27",
-   "url": "https://www.crystalballroompdx.com/events/280683-line-em-up-queer-line-dancing/",
-   "status": "",
-   "announced": "2026-12-09 10:00:21",
-   "onsale": null,
-   "source": "crystal",
-   "source_name": "Crystal Ballroom",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "songkick:43552545",
-   "venue": "Show Bar",
-   "title": "Damien Jurado",
-   "support": "",
-   "date": "2027-03-06",
-   "url": "https://www.songkick.com/concerts/43552545-damien-jurado-at-show-bar-revolution-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:85703233",
-   "venue": "Show Bar",
-   "title": "Damien Jurado / Alela Diane (Night 1)",
-   "support": "",
-   "date": "2027-03-06",
-   "url": "https://www.etix.com/ticket/p/85703233/damien-jurado-alela-diane-night-1-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "songkick:43552547",
-   "venue": "Show Bar",
-   "title": "Damien Jurado",
-   "support": "",
-   "date": "2027-03-07",
-   "url": "https://www.songkick.com/concerts/43552547-damien-jurado-at-show-bar-revolution-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:56197412",
-   "venue": "Show Bar",
-   "title": "Damien Jurado / Alela Diane (Night 2)",
-   "support": "",
-   "date": "2027-03-07",
-   "url": "https://www.etix.com/ticket/p/56197412/damien-jurado-alela-diane-night-2-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "ticketweb:15067883",
-   "venue": "Dante's",
-   "title": "EXTERMINATION DISMEMBERMENT with Organectomy, Vomit Forth, & Necroticgorebeast",
-   "support": "",
-   "date": "2027-03-10",
-   "url": "https://www.danteslive.com/tm-event/extermination-dismemberment-with-organectomy-vomit-forth-necroticgorebeast/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:38078941",
-   "venue": "Revolution Hall",
-   "title": "Helen",
-   "support": "",
-   "date": "2027-03-18",
-   "url": "https://www.etix.com/ticket/p/38078941/helen-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "mcmenamins:280476",
-   "venue": "Mission Theater",
-   "title": "The Garcia Project",
-   "support": "",
-   "date": "2027-03-20",
-   "url": "https://www.mcmenamins.com/events/280476-the-garcia-project",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "Mission Theater",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15085783",
-   "venue": "Dante's",
-   "title": "PRIMER 55 with guests",
-   "support": "",
-   "date": "2027-03-27",
-   "url": "https://www.danteslive.com/tm-event/primer-55-with-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:89029941",
-   "venue": "Holocene",
-   "title": "Meldrop",
-   "support": "EARLY SHOW",
-   "date": "2027-03-27",
-   "url": "https://www.etix.com/ticket/p/89029941/meldrop-early-show-all-ages-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-02T07:00:00-08:00",
-   "onsale": "2026-12-04T10:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "songkick:43550629",
-   "venue": "Jack London Revue",
-   "title": "Jeffrey Lewis",
-   "support": "",
-   "date": "2027-03-30",
-   "url": "https://www.songkick.com/concerts/43550629-jeffrey-lewis-at-jack-london-revue",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:72339004",
-   "venue": "Show Bar",
-   "title": "Lily Seabird w/ special guest James Eichman",
-   "support": "James Eichman",
-   "date": "2027-03-31",
-   "url": "https://www.etix.com/ticket/p/72339004/lily-seabird-wspecial-guest-james-eichman-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:78480083",
-   "venue": "Hawthorne Theatre",
-   "title": "Shayfer James – Distress Call, Andromeda Tour 2027",
-   "support": "special guest Candi Carpenter",
-   "date": "2027-04-20",
-   "url": "https://www.etix.com/ticket/p/78480083/shayfer-james-distress-callandromeda-tour-2027-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:86241567",
-   "venue": "Revolution Hall",
-   "title": "THE CALIFORNIA HONEYDROPS - DOWN HOME TOUR 2027",
-   "support": "",
-   "date": "2027-04-25",
-   "url": "https://www.etix.com/ticket/p/86241567/the-california-honeydrops-down-home-tour-2027-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:55957609",
-   "venue": "Roseland Theater",
-   "title": "Shadow of Intent – Reclaimer 10th Anniversary North American Tour",
-   "support": "Archspire, Disembodied Tyrant, & Enterprise Earth",
-   "date": "2027-04-26",
-   "url": "https://www.etix.com/ticket/p/55957609/shadowofintent-reclaimer-10th-anniversary-north-american-tour-portland-roseland-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:74031118",
-   "venue": "Aladdin Theater",
-   "title": "CHRISTINA P.",
-   "support": "",
-   "date": "2027-05-15",
-   "url": "https://www.etix.com/ticket/p/74031118/christina-p-portland-aladdin-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-03T02:04:41+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "songkick:43550170",
-   "venue": "Providence Park",
-   "title": "Foo Fighters",
-   "support": "",
-   "date": "2027-08-27",
-   "url": "https://www.songkick.com/concerts/43550170-foo-fighters-at-providence-park",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:51765052",
-   "venue": "Revolution Hall",
-   "title": "WINDHAND",
-   "support": "Early Moods",
-   "date": "2027-09-15",
-   "url": "https://www.etix.com/ticket/p/51765052/windhand-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-03T02:04:41+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-04T14:43:34+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-04T22:28:51+00:00",
-     "on-sale"
-    ]
-   ]
   }
  ]
 }

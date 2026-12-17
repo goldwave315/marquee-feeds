@@ -1,245 +1,143 @@
 {
- "updated": "2026-12-17T01:46:17+00:00",
+ "updated": "2026-12-17T09:41:21+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 127,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 64,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 14,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
-   "count": 51,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 50,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 56,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 62,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 21,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 44,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 54,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 55,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 40,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "count": 38,
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-17T01:46:17+00:00"
+   "checked": "2026-12-17T09:41:21+00:00"
   }
  },
  "events": [
-  {
-   "id": "etix:50643334",
-   "venue": "Alberta Rose Theatre",
-   "title": "Peter Rowan Sam Grisman Duo: A Special Evening of Songs & Stories",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.etix.com/ticket/p/50643334/peter-rowan-sam-grisman-duoa-special-evening-of-songs-stories-portland-alberta-rose-theatre",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-06T07:24:27+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-24T16:14:17+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-06T07:24:27+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
-   "id": "asp:6af99785cd630b63495f207d",
-   "venue": "Alberta Street Pub",
-   "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "asp:6af9874c4260b81329a4775a",
-   "venue": "Alberta Street Pub",
-   "title": "The 2nd Annual POH-Hop Connect 4 Championship",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.albertastreetpub.com/music/2026/12/16/the-2nd-annual-poh-hop-connect-4-championship",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "crystal:13334",
-   "venue": "Crystal Ballroom",
-   "title": "almost monday",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.crystalballroompdx.com/events/279129-almost-monday/",
-   "status": "",
-   "announced": "2026-12-08 15:00:11",
-   "onsale": null,
-   "source": "crystal",
-   "source_name": "Crystal Ballroom",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/scott-law-band-36/",
-   "venue": "Laurelthirst Public House",
-   "title": "Scott Law Band",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://laurelthirst.com/events/scott-law-band-36/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-14T19:00:05+00:00",
-   "baseline": false
-  },
   {
    "id": "etix:66697949",
    "venue": "Mississippi Studios",
    "title": "45th Parallel Holiday Variety Show II",
    "support": "",
    "date": "2026-12-16",
-   "url": "https://www.etix.com/ticket/p/66697949/45th-parallel-holiday-variety-show-ii-portland-mississippi-studios",
-   "status": "on-sale",
+   "url": "https://mississippistudios.com",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "square:23043",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Holidays on Downtown’s Transit Mall – Jordan Sings at Nordstrom",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.thesquarepdx.org/event/holidays-on-downtowns-transit-mall-jordan-sings-at-nordstrom/",
-   "status": "",
-   "announced": "2026-11-19 15:41:36",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
   },
@@ -255,36 +153,6 @@
    "onsale": null,
    "source": "ticketweb",
    "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:802071",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Hazel Ra + Sister Species (MPLS) + Marty Badov & Bailey Diemer",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://app.opendate.io/e/hazel-ra-sister-species-mpls-marty-badov-bailey-diemer-december-16-2026-802071",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "mcmenamins:279238",
-   "venue": "White Eagle Saloon",
-   "title": "7DS The Absolute Worst Holiday Show",
-   "support": "",
-   "date": "2026-12-16",
-   "url": "https://www.mcmenamins.com/events/279238-7ds-the-absolute-worst-holiday-show",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "White Eagle Saloon",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
   },
@@ -1100,6 +968,21 @@
    "source": "laurelthirst",
    "source_name": "Laurelthirst Public House",
    "first_seen": "2026-12-16T19:25:52+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/michelle-alany-the-mystics-31/",
+   "venue": "Laurelthirst Public House",
+   "title": "Michelle Alany & the Mystics",
+   "support": "",
+   "date": "2026-12-19",
+   "url": "https://laurelthirst.com/events/michelle-alany-the-mystics-31/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-17T09:41:21+00:00",
    "baseline": false
   },
   {
@@ -3922,6 +3805,36 @@
    "baseline": true
   },
   {
+   "id": "etix:33805811",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
+   "support": "",
+   "date": "2027-01-10",
+   "url": "https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:82469454",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
+   "support": "",
+   "date": "2027-01-10",
+   "url": "https://www.etix.com/ticket/p/82469454/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
    "id": "asp:6b22b6736c45082a58237752",
    "venue": "Alberta Street Pub",
    "title": "St Love Revolts",
@@ -4871,6 +4784,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15124873",
+   "venue": "The Showdown",
+   "title": "Two-Step Tuesday with Gabriel John and Dance Lessons with Peggy",
+   "support": "Pickathon Presents",
+   "date": "2027-01-19",
+   "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-gabriel-john-and-dance-lessons-with-peggy/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:44556174",
    "venue": "Hawthorne Theatre",
    "title": "Black Flag",
@@ -5445,19 +5373,34 @@
    "baseline": false
   },
   {
-   "id": "rhp:\n \n\t\t\t\t\t\t\tBallet of Lights: Sleeping Beauty in a Sparkling Show 11/22\t\t\t\t\t\t \n|2027-01-24",
+   "id": "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
    "venue": "Alberta Rose Theatre",
-   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 11/22",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
    "support": "",
    "date": "2027-01-24",
-   "url": "https://albertarosetheatre.com/calendar/",
+   "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/",
    "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-6/alberta-rose-theatre/portland-oregon/",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
+   "support": "",
+   "date": "2027-01-24",
+   "url": "https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-6/alberta-rose-theatre/portland-oregon/",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15124503",
@@ -5638,6 +5581,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:56141431",
+   "venue": "Alberta Rose Theatre",
+   "title": "Low Bar Chorale",
+   "support": "",
+   "date": "2027-01-28",
+   "url": "https://www.etix.com/ticket/p/56141431/low-bar-chorale-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
   },
   {
    "id": "crystal:13087",
@@ -10068,6 +10026,21 @@
    "baseline": true
   },
   {
+   "id": "opendate:820364",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Surgery Season + Temple Grandin + Years of Sun",
+   "support": "",
+   "date": "2027-03-06",
+   "url": "https://app.opendate.io/e/surgery-season-temple-grandin-years-of-sun-march-06-2027-820364",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:279561",
    "venue": "White Eagle Saloon",
    "title": "DUUNES",
@@ -11878,6 +11851,21 @@
    "baseline": true
   },
   {
+   "id": "etix:32480746",
+   "venue": "Alberta Rose Theatre",
+   "title": "Consider This with Danielle Lee Tomson",
+   "support": "",
+   "date": "2027-03-25",
+   "url": "https://www.etix.com/ticket/p/32480746/consider-this-with-danielle-lee-tomson-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:82326994",
    "venue": "Hawthorne Theatre",
    "title": "Tyr & Dynazty",
@@ -12137,6 +12125,21 @@
    "source_name": "Star Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "opendate:820423",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Sister Psycho",
+   "support": "",
+   "date": "2027-03-26",
+   "url": "https://app.opendate.io/e/sister-psycho-march-26-2027-820423",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
   },
   {
    "id": "etix:43939462",
@@ -13113,6 +13116,36 @@
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:36729550",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 4/4",
+   "support": "",
+   "date": "2027-04-04",
+   "url": "https://www.etix.com/ticket/p/36729550/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:76001260",
+   "venue": "Alberta Rose Theatre",
+   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 4/4",
+   "support": "",
+   "date": "2027-04-04",
+   "url": "https://www.etix.com/ticket/p/76001260/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
   },
   {
    "id": "etix:33139506",

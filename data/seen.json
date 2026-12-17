@@ -9990,5 +9990,101 @@
  "songkick:43580180": {
   "first_seen": "2026-12-17T01:46:17+00:00",
   "baseline": false
+ },
+ "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-5/alberta-rose-theatre/portland-oregon/": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "rhp:https://albertarosetheatre.com/event/ballet-of-lights-sleeping-beauty-in-a-sparkling-show-6/alberta-rose-theatre/portland-oregon/": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:56141431": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:32480746": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:33805811": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:82469454": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:36729550": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:76001260": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T09:41:21+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "opendate:820364": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false
+ },
+ "opendate:820423": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false
+ },
+ "ticketweb:15124873": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/michelle-alany-the-mystics-31/": {
+  "first_seen": "2026-12-17T09:41:21+00:00",
+  "baseline": false
  }
 }
