@@ -9816,6 +9816,10 @@
    [
     "2026-12-16T19:25:52+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-17T01:46:17+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -9837,6 +9841,154 @@
  },
  "asp:6b22b77754a3dc6ab74d7b3f": {
   "first_seen": "2026-12-16T19:25:52+00:00",
+  "baseline": false
+ },
+ "ticketweb:15112113": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15103583": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/the-4-x-20s-comedy-show-seated-show--218567": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/-dumb-nathan-fielder-rave-218042": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "crystal:13618": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "crystal:13630": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "crystal:13628": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "etix:38414049": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T01:46:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:51335076": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T01:46:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:56174007": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T01:46:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:37168494": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-17T01:46:17+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15103543": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "opendate:820218": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "opendate:820278": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "opendate:820195": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "opendate:820190": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "opendate:820184": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "mcmenamins:281004": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": false
+ },
+ "ticketweb:15124473": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124373": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124483": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124393": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124493": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15121623": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124503": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124413": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124513": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124523": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15123653": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "ticketweb:15124543": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
+  "baseline": true
+ },
+ "songkick:43580180": {
+  "first_seen": "2026-12-17T01:46:17+00:00",
   "baseline": false
  }
 }
