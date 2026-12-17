@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-17T09:41:21+00:00",
+ "updated": "2026-12-17T17:53:48+00:00",
  "window_days": 14,
- "count": 245,
+ "count": 247,
  "events": [
+  {
+   "id": "ticketweb:15114903",
+   "venue": "Dante's",
+   "title": "ANGELMAKER with Mental Cruelty, Netherwalker, & Thus Spoke Zarathustra",
+   "support": "",
+   "date": "2027-03-05",
+   "url": "https://www.danteslive.com/tm-event/angelmaker-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-17T17:53:48+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15121223",
+   "venue": "Star Theater",
+   "title": "UNTO OTHERS with Pallbearer, Wayfarer, & Saidan",
+   "support": "",
+   "date": "2027-05-16",
+   "url": "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-17T17:53:48+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/michelle-alany-the-mystics-31/",
    "venue": "Laurelthirst Public House",
