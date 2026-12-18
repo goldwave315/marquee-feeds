@@ -422,8 +422,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-18T05:12:10+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-18T05:12:10+00:00",
+  "sold_out_baseline": false
  },
  "etix:82138674": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -2234,6 +2240,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-18T05:12:10+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -10144,5 +10154,41 @@
  "ticketweb:15121323": {
   "first_seen": "2026-12-17T21:59:34+00:00",
   "baseline": false
+ },
+ "etix:32363175": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T05:12:10+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "rhp:https://roselandpdx.com/event/honey-revenge-x-dead-poet-society/roseland-theater/portland-oregon/": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T05:12:10+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "mcmenamins:281020": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": true
+ },
+ "mcmenamins:281021": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": true
+ },
+ "mcmenamins:281022": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": true
+ },
+ "mcmenamins:281023": {
+  "first_seen": "2026-12-18T05:12:10+00:00",
+  "baseline": true
  }
 }

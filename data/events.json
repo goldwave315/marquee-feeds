@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-17T21:59:34+00:00",
+ "updated": "2026-12-18T05:12:10+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 128,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 63,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 63,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 21,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "White Eagle Saloon": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-17T21:59:34+00:00"
+   "ok": true,
+   "count": 48,
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 55,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 38,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-17T21:59:34+00:00"
+   "checked": "2026-12-18T05:12:10+00:00"
   }
  },
  "events": [
@@ -162,7 +162,7 @@
    "title": "FINGER HEART: THE K-POP NIGHT feat. DJ Emoji Heap",
    "support": "",
    "date": "2026-12-17",
-   "url": "https://www.etix.com/ticket/p/62355048/finger-heart-the-k-pop-night-feat-dj-emoji-heap-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-11-13T10:00:00-08:00",
    "onsale": "2026-11-13T10:00:00-08:00",
@@ -223,13 +223,25 @@
    "support": "",
    "date": "2026-12-17",
    "url": "https://www.etix.com/ticket/p/41737560/portland-songwriters-guildholiday-hits-vol5-portland-mississippi-studios",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-18T05:12:10+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-18T05:12:10+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "square:23037",
@@ -283,7 +295,7 @@
    "support": "",
    "date": "2026-12-17",
    "url": "https://www.etix.com/ticket/p/87684712/home-for-the-holidays-portland-polaris-hall",
-   "status": "on-sale",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -307,19 +319,19 @@
    "baseline": true
   },
   {
-   "id": "etix:65167861",
+   "id": "rhp:https://roselandpdx.com/event/honey-revenge-x-dead-poet-society/roseland-theater/portland-oregon/",
    "venue": "Roseland Theater",
    "title": "Honey Revenge x Dead Poet Society",
    "support": "HUNNY, Broadside",
    "date": "2026-12-17",
-   "url": "https://www.etix.com/ticket/p/65167861/honey-revenge-x-dead-poet-society-portland-roseland-theater",
-   "status": "on-sale",
+   "url": "https://roselandpdx.com/event/honey-revenge-x-dead-poet-society/roseland-theater/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-18T05:12:10+00:00",
+   "baseline": false
   },
   {
    "id": "swandive:6ad83e32e27421755d8d2c59",
@@ -4442,7 +4454,7 @@
    "id": "etix:43710339",
    "venue": "Mississippi Studios",
    "title": "Immersion",
-   "support": "",
+   "support": "WL",
    "date": "2027-01-16",
    "url": "https://www.etix.com/ticket/p/43710339/immersion-portland-mississippi-studios",
    "status": "on-sale",
@@ -6810,6 +6822,21 @@
    "baseline": true
   },
   {
+   "id": "mcmenamins:281020",
+   "venue": "White Eagle Saloon",
+   "title": "Caught Dead Handed",
+   "support": "Dead at the Eagle",
+   "date": "2027-02-05",
+   "url": "https://www.mcmenamins.com/events/281020-caught-dead-handed",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-18T05:12:10+00:00",
+   "baseline": true
+  },
+  {
    "id": "wonder:whitey-morgan-and-the-78s",
    "venue": "Wonder Ballroom",
    "title": "Whitey Morgan and the 78s",
@@ -7059,7 +7086,7 @@
    "date": "2027-02-07",
    "url": "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/",
    "status": "",
-   "announced": "2026-12-17 10:30:21",
+   "announced": "2026-12-17 15:00:12",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -7568,6 +7595,21 @@
    "source": "ticketweb",
    "source_name": "The Showdown",
    "first_seen": "2026-11-25T23:36:44+00:00",
+   "baseline": true
+  },
+  {
+   "id": "mcmenamins:281021",
+   "venue": "White Eagle Saloon",
+   "title": "Rosebolt",
+   "support": "Dead at the Eagle",
+   "date": "2027-02-12",
+   "url": "https://www.mcmenamins.com/events/281021-rosebolt",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-18T05:12:10+00:00",
    "baseline": true
   },
   {
@@ -8246,6 +8288,21 @@
    "source_name": "The Get Down",
    "first_seen": "2026-12-04T22:28:51+00:00",
    "baseline": false
+  },
+  {
+   "id": "mcmenamins:281022",
+   "venue": "White Eagle Saloon",
+   "title": "Goatmouth",
+   "support": "Dead at the Eagle",
+   "date": "2027-02-19",
+   "url": "https://www.mcmenamins.com/events/281022-goatmouth",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-18T05:12:10+00:00",
+   "baseline": true
   },
   {
    "id": "wonder:the-movement-tour-winter-2027",
@@ -9217,6 +9274,21 @@
    "source_name": "Star Theater",
    "first_seen": "2026-12-10T02:56:33+00:00",
    "baseline": false
+  },
+  {
+   "id": "mcmenamins:281023",
+   "venue": "White Eagle Saloon",
+   "title": "The Brothers Jam",
+   "support": "Dead at the Eagle",
+   "date": "2027-02-26",
+   "url": "https://www.mcmenamins.com/events/281023-the-brothers-jam",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-18T05:12:10+00:00",
+   "baseline": true
   },
   {
    "id": "etix:36069643",
@@ -13700,21 +13772,6 @@
    "baseline": true
   },
   {
-   "id": "etix:89139963",
-   "venue": "Mississippi Studios",
-   "title": "Matthew Logan Vasquez",
-   "support": "",
-   "date": "2027-04-09",
-   "url": "https://www.etix.com/ticket/p/89139963/matthew-logan-vasquez-portland-mississippi-studios",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
    "id": "songkick:43440353",
    "venue": "Revolution Hall",
    "title": "MOE.",
@@ -14241,19 +14298,44 @@
    "baseline": true
   },
   {
-   "id": "etix:66088410",
-   "venue": "Show Bar",
+   "id": "etix:32363175",
+   "venue": "Polaris Hall",
    "title": "WAAX",
    "support": "",
    "date": "2027-04-17",
-   "url": "https://www.etix.com/ticket/p/66088410/waax-portland-show-bar-at-revolution-hall",
+   "url": "https://www.etix.com/ticket/p/32363175/waax-portland-polaris-hall",
    "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T05:12:10+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:66088410",
+   "venue": "Show Bar",
+   "title": "MOVED TO POLARIS HALL: WAAX",
+   "support": "",
+   "date": "2027-04-17",
+   "url": "https://www.etix.com/ticket/p/66088410/moved-to-polaris-hallwaax-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-18T05:12:10+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "crystal:13437",
