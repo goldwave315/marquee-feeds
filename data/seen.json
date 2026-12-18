@@ -9589,7 +9589,13 @@
  },
  "etix:99014938": {
   "first_seen": "2026-12-14T19:00:05+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
  },
  "etix:87316414": {
   "first_seen": "2026-12-14T19:00:05+00:00",
@@ -9598,6 +9604,10 @@
    [
     "2026-12-18T12:34:59+00:00",
     "not-on-sale"
+   ],
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -9662,6 +9672,10 @@
    [
     "2026-12-15T15:23:37+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -9671,11 +9685,23 @@
  },
  "etix:68579493": {
   "first_seen": "2026-12-16T08:29:57+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
  },
  "etix:35075352": {
   "first_seen": "2026-12-16T08:29:57+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
  },
  "etix:89139963": {
   "first_seen": "2026-12-16T08:29:57+00:00",
@@ -9728,6 +9754,10 @@
    [
     "2026-12-16T08:29:57+00:00",
     "coming-soon"
+   ],
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -9783,7 +9813,13 @@
  },
  "etix:89187849": {
   "first_seen": "2026-12-16T19:25:52+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
  },
  "etix:51102104": {
   "first_seen": "2026-12-16T19:25:52+00:00",
@@ -9802,6 +9838,10 @@
    [
     "2026-12-16T19:25:52+00:00",
     "not-on-sale"
+   ],
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
    ]
   ]
  },
@@ -10203,6 +10243,114 @@
  },
  "laurelthirst:https://laurelthirst.com/events/kung-pao-chickens-13/var/ri-2.l-L1": {
   "first_seen": "2026-12-18T12:34:59+00:00",
+  "baseline": false
+ },
+ "etix:44805600": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:59294158": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:73485614": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:42412650": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:68907406": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:53236695": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:47947362": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:78894440": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:66271675": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:40252348": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T19:44:00+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "holocene:43130567": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
+  "baseline": false
+ },
+ "mcmenamins:281042": {
+  "first_seen": "2026-12-18T19:44:00+00:00",
   "baseline": false
  }
 }

@@ -1,8 +1,188 @@
 {
- "updated": "2026-12-18T12:34:59+00:00",
+ "updated": "2026-12-18T19:44:00+00:00",
  "window_days": 14,
- "count": 244,
+ "count": 255,
  "events": [
+  {
+   "id": "etix:42412650",
+   "venue": "Show Bar",
+   "title": "80s Video Dance Attack: VJ Kittyrox Birthday Bash!",
+   "support": "",
+   "date": "2027-01-09",
+   "url": "https://www.etix.com/ticket/p/42412650/80s-video-dance-attackvj-kittyrox-birthday-bash-portland-show-bar-at-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:44805600",
+   "venue": "Polaris Hall",
+   "title": "80s New Wave Video Dance Attack: ALL REQUESTS!",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "mcmenamins:281042",
+   "venue": "Mission Theater",
+   "title": "Wanted! The Outlaws",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.mcmenamins.com/events/281042-wanted-the-outlaws",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:59294158",
+   "venue": "Polaris Hall",
+   "title": "Ages and Ages",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:43130567",
+   "venue": "Holocene",
+   "title": "HyperPride: Hyperpop Dance Party",
+   "support": "",
+   "date": "2027-02-24",
+   "url": "https://www.etix.com/ticket/p/43130567/hyperpride-hyperpop-dance-party-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-18T10:00:00-08:00",
+   "onsale": "2026-12-18T10:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:73485614",
+   "venue": "Mississippi Studios",
+   "title": "Leroy From the North",
+   "support": "",
+   "date": "2027-02-25",
+   "url": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:68907406",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-26",
+   "url": "https://www.etix.com/ticket/p/68907406/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:53236695",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-26",
+   "url": "https://www.etix.com/ticket/p/53236695/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:47947362",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-27",
+   "url": "https://www.etix.com/ticket/p/47947362/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:78894440",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-27",
+   "url": "https://www.etix.com/ticket/p/78894440/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:40252348",
+   "venue": "Aladdin Theater",
+   "title": "Brooklyn Movie Night: ARCO",
+   "support": "",
+   "date": "2027-02-28",
+   "url": "https://www.etix.com/ticket/p/40252348/brooklyn-movie-nightarco-portland-aladdin-theater",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:66271675",
+   "venue": "Revolution Hall",
+   "title": "SOULFLY & NAILBOMB + INCITE",
+   "support": "",
+   "date": "2027-04-15",
+   "url": "https://www.etix.com/ticket/p/66271675/soulfly-nailbomb-incite-portland-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/bart-budwig-band-ray-wolff/",
    "venue": "Laurelthirst Public House",
@@ -712,7 +892,7 @@
    "support": "",
    "date": "2027-02-19",
    "url": "https://www.etix.com/ticket/p/89187849/kami-kehoe-love-is-a-weapon-tour-2027-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -727,13 +907,23 @@
    "support": "Josephine Foster",
    "date": "2027-03-01",
    "url": "https://www.etix.com/ticket/p/91764216/mick-turner-papa-m-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-16T19:25:52+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-16T19:25:52+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "wonder:caroline-rose",
@@ -902,7 +1092,7 @@
    "support": "",
    "date": "2027-03-13",
    "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -917,7 +1107,7 @@
    "support": "Hrishikesh Hirway",
    "date": "2027-03-18",
    "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1047,13 +1237,23 @@
    "support": "",
    "date": "2027-06-22",
    "url": "https://www.etix.com/ticket/p/58193328/a-heartwell-ending-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-16T08:29:57+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/ashleigh-flynn-the-riveters-18/var/ri-2.l-L1",
@@ -1122,13 +1322,23 @@
    "support": "PINKNOISE, Chri$tian Gate$",
    "date": "2027-06-05",
    "url": "https://www.etix.com/ticket/p/49419145/tx2-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-15T15:23:37+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14971703",
@@ -1197,7 +1407,7 @@
    "support": "Chris Farren, Hey Ily",
    "date": "2027-03-13",
    "url": "https://www.etix.com/ticket/p/99014938/combat-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -1242,13 +1452,23 @@
    "support": "Kathleen Edwards",
    "date": "2027-06-10",
    "url": "https://www.etix.com/ticket/p/87316414/mary-chapin-carpenter-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-14T19:00:05+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-18T12:34:59+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15111203",
@@ -2407,21 +2627,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15101933",
-   "venue": "The Showdown",
-   "title": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-   "support": "Pickathon Presents",
-   "date": "2026-12-17",
-   "url": "https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-12-09T11:11:35+00:00",
    "baseline": false
   },
   {

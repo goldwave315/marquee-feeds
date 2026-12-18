@@ -1,146 +1,131 @@
 {
- "updated": "2026-12-18T12:34:59+00:00",
+ "updated": "2026-12-18T19:44:00+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 126,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "count": 129,
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 98,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "count": 104,
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
-   "count": 79,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "count": 80,
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "count": 58,
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 11,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 63,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Mission Theater": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "count": 45,
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-18T12:34:59+00:00"
+   "checked": "2026-12-18T19:44:00+00:00"
   }
  },
  "events": [
-  {
-   "id": "ticketweb:15101933",
-   "venue": "The Showdown",
-   "title": "Western Edition and Country Waltz Dance Lessons with CJ's Country Dance Instruction",
-   "support": "Pickathon Presents",
-   "date": "2026-12-17",
-   "url": "https://www.showdownpdx.com/tm-event/country-waltz-with-western-edition-and-dance-lessons-with-cjs-country-dance-instruction/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-12-09T11:11:35+00:00",
-   "baseline": false
-  },
   {
    "id": "etix:75662674",
    "venue": "Aladdin Theater",
@@ -2067,6 +2052,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:14425924",
+   "venue": "The Showdown",
+   "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Robbie",
+   "support": "Pickathon Presents",
+   "date": "2026-12-29",
+   "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-robbie-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "The Showdown",
+   "first_seen": "2026-11-24T16:14:17+00:00",
+   "baseline": true
+  },
+  {
    "id": "opendate:820190",
    "venue": "Turn! Turn! Turn!",
    "title": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
@@ -3475,6 +3475,21 @@
    "baseline": true
   },
   {
+   "id": "etix:42412650",
+   "venue": "Show Bar",
+   "title": "80s Video Dance Attack: VJ Kittyrox Birthday Bash!",
+   "support": "",
+   "date": "2027-01-09",
+   "url": "https://www.etix.com/ticket/p/42412650/80s-video-dance-attackvj-kittyrox-birthday-bash-portland-show-bar-at-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
    "id": "songkick:43523728",
    "venue": "The Get Down",
    "title": "Eldridge Gravy & The Court Supreme",
@@ -4456,21 +4471,6 @@
    "baseline": true
   },
   {
-   "id": "ticketweb:14366664",
-   "venue": "Jack London Revue",
-   "title": "KIMAYA DIGGS",
-   "support": "Soul'd Out Presents",
-   "date": "2027-01-18",
-   "url": "https://www.jacklondonrevue.com/tm-event/kimaya-diggs/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
    "id": "ticketweb:15070313",
    "venue": "The Showdown",
    "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance",
@@ -4834,7 +4834,7 @@
    "id": "etix:71666833",
    "venue": "Mississippi Studios",
    "title": "Taper's Choice",
-   "support": "",
+   "support": "Jeffrey Silverstein",
    "date": "2027-01-22",
    "url": "https://www.etix.com/ticket/p/71666833/tapers-choice-portland-mississippi-studios",
    "status": "on-sale",
@@ -5073,6 +5073,21 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:44805600",
+   "venue": "Polaris Hall",
+   "title": "80s New Wave Video Dance Attack: ALL REQUESTS!",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.etix.com/ticket/p/44805600/80s-new-wave-video-dance-attackall-requests-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
   },
   {
    "id": "etix:30492694",
@@ -7333,6 +7348,36 @@
    "baseline": false
   },
   {
+   "id": "mcmenamins:281042",
+   "venue": "Mission Theater",
+   "title": "Wanted! The Outlaws",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.mcmenamins.com/events/281042-wanted-the-outlaws",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:59294158",
+   "venue": "Polaris Hall",
+   "title": "Ages and Ages",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.etix.com/ticket/p/59294158/ages-and-ages-portland-polaris-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:63983917",
    "venue": "Revolution Hall",
    "title": "Aaron Chen",
@@ -8016,7 +8061,7 @@
    "support": "",
    "date": "2027-02-19",
    "url": "https://www.etix.com/ticket/p/89187849/kami-kehoe-love-is-a-weapon-tour-2027-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -8767,6 +8812,21 @@
    ]
   },
   {
+   "id": "holocene:43130567",
+   "venue": "Holocene",
+   "title": "HyperPride: Hyperpop Dance Party",
+   "support": "",
+   "date": "2027-02-24",
+   "url": "https://www.etix.com/ticket/p/43130567/hyperpride-hyperpop-dance-party-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-18T10:00:00-08:00",
+   "onsale": "2026-12-18T10:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15089713",
    "venue": "Jack London Revue",
    "title": "QUUBE featuring Chad Wackerman, Jimmy Haslip, Alex Machacek and Steve Hunt",
@@ -8874,6 +8934,36 @@
    "source_name": "Holocene",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15066783",
+   "venue": "Jack London Revue",
+   "title": "MEL BROWN B3 ORGAN GROUP – Jazz Titan Thursdays",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-25",
+   "url": "https://www.jacklondonrevue.com/tm-event/mel-brown-b3-organ-group-jazz-titan-thursdays/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-11-25T02:22:31+00:00",
+   "baseline": true
+  },
+  {
+   "id": "etix:73485614",
+   "venue": "Mississippi Studios",
+   "title": "Leroy From the North",
+   "support": "",
+   "date": "2027-02-25",
+   "url": "https://www.etix.com/ticket/p/73485614/leroy-from-the-north-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
   },
   {
    "id": "etix:95327385",
@@ -9039,6 +9129,36 @@
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:68907406",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-26",
+   "url": "https://www.etix.com/ticket/p/68907406/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:53236695",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-26",
+   "url": "https://www.etix.com/ticket/p/53236695/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15085933",
@@ -9208,6 +9328,36 @@
    "baseline": false
   },
   {
+   "id": "etix:47947362",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-27",
+   "url": "https://www.etix.com/ticket/p/47947362/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:78894440",
+   "venue": "Revolution Hall",
+   "title": "2027 HUMP! Film Festival – Spring Season",
+   "support": "",
+   "date": "2027-02-27",
+   "url": "https://www.etix.com/ticket/p/78894440/2027-humpfilm-festival-spring-season-portland-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:87015027",
    "venue": "Roseland Theater",
    "title": "Blue October: Foiled 20th Anniversary World Tour",
@@ -9268,6 +9418,21 @@
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:40252348",
+   "venue": "Aladdin Theater",
+   "title": "Brooklyn Movie Night: ARCO",
+   "support": "",
+   "date": "2027-02-28",
+   "url": "https://www.etix.com/ticket/p/40252348/brooklyn-movie-nightarco-portland-aladdin-theater",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
   },
   {
    "id": "etix:80999809",
@@ -9398,13 +9563,23 @@
    "support": "Josephine Foster",
    "date": "2027-03-01",
    "url": "https://www.etix.com/ticket/p/91764216/mick-turner-papa-m-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-16T19:25:52+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-16T19:25:52+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "mcmenamins:280881",
@@ -10776,7 +10951,7 @@
    "support": "",
    "date": "2027-03-13",
    "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -10791,7 +10966,7 @@
    "support": "Chris Farren, Hey Ily",
    "date": "2027-03-13",
    "url": "https://www.etix.com/ticket/p/99014938/combat-portland-polaris-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -11176,7 +11351,7 @@
    "support": "Hrishikesh Hirway",
    "date": "2027-03-18",
    "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -13941,6 +14116,21 @@
    "baseline": true
   },
   {
+   "id": "etix:66271675",
+   "venue": "Revolution Hall",
+   "title": "SOULFLY & NAILBOMB + INCITE",
+   "support": "",
+   "date": "2027-04-15",
+   "url": "https://www.etix.com/ticket/p/66271675/soulfly-nailbomb-incite-portland-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:13190",
    "venue": "Crystal Ballroom",
    "title": "Lambrini Girls",
@@ -16295,13 +16485,23 @@
    "support": "PINKNOISE, Chri$tian Gate$",
    "date": "2027-06-05",
    "url": "https://www.etix.com/ticket/p/49419145/tx2-portland-hawthorne-theatre",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-15T15:23:37+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "songkick:43486886",
@@ -16389,13 +16589,23 @@
    "support": "Kathleen Edwards",
    "date": "2027-06-10",
    "url": "https://www.etix.com/ticket/p/87316414/mary-chapin-carpenter-portland-revolution-hall",
-   "status": "not-on-sale",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-14T19:00:05+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-18T12:34:59+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "etix:80964016",
@@ -16558,13 +16768,23 @@
    "support": "",
    "date": "2027-06-22",
    "url": "https://www.etix.com/ticket/p/58193328/a-heartwell-ending-portland-roseland-theater",
-   "status": "coming-soon",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Roseland Theater",
    "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-12-16T08:29:57+00:00",
+     "coming-soon"
+    ],
+    [
+     "2026-12-18T19:44:00+00:00",
+     "on-sale"
+    ]
+   ]
   },
   {
    "id": "holocene:62079453",
