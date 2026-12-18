@@ -9593,7 +9593,13 @@
  },
  "etix:87316414": {
   "first_seen": "2026-12-14T19:00:05+00:00",
-  "baseline": false
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-18T12:34:59+00:00",
+    "not-on-sale"
+   ]
+  ]
  },
  "ticketweb:14971703": {
   "first_seen": "2026-12-14T19:00:05+00:00",
@@ -10190,5 +10196,13 @@
  "mcmenamins:281023": {
   "first_seen": "2026-12-18T05:12:10+00:00",
   "baseline": true
+ },
+ "laurelthirst:https://laurelthirst.com/events/bart-budwig-band-ray-wolff/": {
+  "first_seen": "2026-12-18T12:34:59+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/kung-pao-chickens-13/var/ri-2.l-L1": {
+  "first_seen": "2026-12-18T12:34:59+00:00",
+  "baseline": false
  }
 }
