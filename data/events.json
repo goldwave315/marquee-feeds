@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-19T14:57:37+00:00",
+ "updated": "2026-12-19T19:05:41+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 128,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 104,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 41,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "count": 43,
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 61,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "count": 112,
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 40,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-19T14:57:37+00:00"
+   "checked": "2026-12-19T19:05:41+00:00"
   }
  },
  "events": [
@@ -2404,6 +2404,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122233",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-02",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14447164",
    "venue": "Jack London Revue",
    "title": "Kota Dosa with Special Guests TBA",
@@ -3127,6 +3142,21 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-12-01T05:45:58+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122513",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-09",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -3991,6 +4021,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122403",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-16",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-8/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:43710339",
    "venue": "Mississippi Studios",
    "title": "Immersion",
@@ -4775,6 +4820,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122483",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-23",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-9/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14252634",
    "venue": "Jack London Revue",
    "title": "LUIS J GOMEZ",
@@ -4952,6 +5012,21 @@
    "source": "rhp",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15130903",
+   "venue": "Star Theater",
+   "title": "Lydia Lunch",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-01-24",
+   "url": "https://www.startheaterportland.com/tm-event/lydia-lunch/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -5653,6 +5728,21 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-11-25T23:36:44+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122373",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-30",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-10/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -6497,6 +6587,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122303",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-06",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-12/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15015973",
    "venue": "Jack London Revue",
    "title": "IRON PROPHECY – BOB MARLEY B-DAY BASH",
@@ -7273,6 +7378,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122463",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-13",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-13/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14390574",
    "venue": "Jack London Revue",
    "title": "Mouse Powell",
@@ -8009,6 +8129,21 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-12-08T23:30:16+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122253",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-20",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-14/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -9058,6 +9193,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122273",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-27",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-19/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:92834953",
    "venue": "Mississippi Studios",
    "title": "Syd & Olivia Talk Sh*t",
@@ -9764,6 +9914,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122353",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-03-06",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-20/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14371874",
    "venue": "Jack London Revue",
    "title": "GATA GALACTICA w/ DJ PAPI",
@@ -10079,6 +10244,21 @@
      "on-sale"
     ]
    ]
+  },
+  {
+   "id": "ticketweb:15130893",
+   "venue": "Star Theater",
+   "title": "HEADLESS HORSEMAN, CERVELLO ELETTRONICO",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-03-07",
+   "url": "https://www.startheaterportland.com/tm-event/headless-horseman-cervello-elettronico/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:279176",
@@ -10767,6 +10947,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122433",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-03-13",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-21/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:68579493",
    "venue": "Mississippi Studios",
    "title": "Bungalow Collect Presents Disco Rap: Disco Never Died Tour",
@@ -11392,6 +11587,21 @@
    "source_name": "Holocene",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122663",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-03-20",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-22/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14406654",
@@ -12106,6 +12316,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122453",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-03-27",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-23/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15103233",
    "venue": "Jack London Revue",
    "title": "Mbrascatu",
@@ -12181,6 +12406,21 @@
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15130883",
+   "venue": "Star Theater",
+   "title": "Forever Grey, Ssleeping Desiress",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-03-27",
+   "url": "https://www.startheaterportland.com/tm-event/forever-grey-ssleeping-desiress/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "etix:44145418",
@@ -12952,6 +13192,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122333",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-04-03",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-24/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:45815316",
    "venue": "Mississippi Studios",
    "title": "Nicole Atkins Drama 2027 Tour",
@@ -13696,6 +13951,21 @@
    ]
   },
   {
+   "id": "ticketweb:15122703",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-04-10",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-25/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "wonder:gus-dapperton-4-dear-life-tour",
    "venue": "Wonder Ballroom",
    "title": "Gus Dapperton: 4 Dear Life Tour",
@@ -14105,6 +14375,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122413",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-04-17",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-26/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15103303",
    "venue": "Jack London Revue",
    "title": "GNOSS",
@@ -14445,6 +14730,21 @@
      "on-sale"
     ]
    ]
+  },
+  {
+   "id": "ticketweb:15122263",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-04-24",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-27/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "etix:95096640",
@@ -14959,6 +15259,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122243",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-05-01",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-28/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15058883",
    "venue": "Star Theater",
    "title": "Amanati",
@@ -15263,6 +15578,21 @@
    "source": "ticketweb",
    "source_name": "Star Theater",
    "first_seen": "2026-12-07T22:48:28+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122573",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-05-08",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-29/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -15721,6 +16051,21 @@
    ]
   },
   {
+   "id": "ticketweb:15122383",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-05-15",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-30/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:92927751",
    "venue": "Revolution Hall",
    "title": "Bored Teachers: “Is It Friday Yet?!” Comedy Tour",
@@ -15764,21 +16109,6 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
-  },
-  {
-   "id": "ticketweb:15121223",
-   "venue": "Star Theater",
-   "title": "UNTO OTHERS with Pallbearer, & Wayfarer",
-   "support": "",
-   "date": "2027-05-16",
-   "url": "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-12-17T17:53:48+00:00",
-   "baseline": false
   },
   {
    "id": "songkick:43561804",
@@ -16044,6 +16374,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122423",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-05-22",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-31/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:98799535",
    "venue": "Mississippi Studios",
    "title": "zouz",
@@ -16205,6 +16550,21 @@
    "source": "wonder",
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-11-22T06:31:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122623",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-05-29",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-32/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -16371,6 +16731,21 @@
    ]
   },
   {
+   "id": "ticketweb:15122493",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-06-05",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-33/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "songkick:43486886",
    "venue": "McMenamins Crystal Ballroom",
    "title": "They Might Be Giants",
@@ -16505,6 +16880,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122543",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-06-12",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-34/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:61365603",
    "venue": "Revolution Hall",
    "title": "AN EVENING WITH YO LA TENGO",
@@ -16614,6 +17004,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122733",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-06-19",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-35/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:38357185",
    "venue": "Mississippi Studios",
    "title": "Vlad Holiday",
@@ -16669,6 +17074,36 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122443",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-06-26",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-36/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122323",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-07-03",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-37/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280326",
    "venue": "Mission Theater",
    "title": "OMSI Science Pub",
@@ -16682,6 +17117,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122593",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-07-10",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-38/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "edgefield:12970",
@@ -16714,6 +17164,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122293",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-07-17",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-39/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:13558",
    "venue": "Crystal Ballroom",
    "title": "Joshua Slone",
@@ -16726,6 +17191,21 @@
    "source": "crystal",
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-12-02T02:11:08+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122393",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-07-24",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-40/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -16808,6 +17288,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122343",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-07-31",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-41/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280329",
    "venue": "Mission Theater",
    "title": "OMSI Science Pub",
@@ -16821,6 +17316,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122523",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-08-07",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-42/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280401",
@@ -16889,6 +17399,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122603",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-08-14",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-43/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "songkick:43560221",
    "venue": "Stumptown Music Hall",
    "title": "Death Cab for Cutie",
@@ -16940,6 +17465,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122313",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-08-21",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-44/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "songkick:43507273",
    "venue": "Providence Park",
    "title": "Fall Out Boy",
@@ -16971,6 +17511,21 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-03T02:04:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122363",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-08-28",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-45/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -17006,6 +17561,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122283",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-09-04",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-46/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "edgefield:12946",
    "venue": "McMenamins Edgefield",
    "title": "Roger Waters Presents LEGACY — A Pink Floyd Tribute Show",
@@ -17034,6 +17604,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122633",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-09-11",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-47/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280400",
@@ -17091,6 +17676,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122563",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-09-18",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-48/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:32713252",
    "venue": "Revolution Hall",
    "title": "Welcome to Night Vale: Attack of the Space People",
@@ -17104,6 +17704,21 @@
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122673",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-09-25",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-49/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "etix:51592211",
@@ -17136,6 +17751,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122683",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-10-02",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-50/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280333",
    "venue": "Mission Theater",
    "title": "OMSI Science Pub",
@@ -17151,6 +17781,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122693",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-10-09",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-51/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280399",
    "venue": "Mission Theater",
    "title": "Forest Pub",
@@ -17163,6 +17808,36 @@
    "source": "mcmenamins",
    "source_name": "Mission Theater",
    "first_seen": "2026-11-25T23:36:44+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122723",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-10-16",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-52/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122473",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-10-23",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-53/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
    "baseline": false
   },
   {
@@ -17181,6 +17856,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15122503",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-10-30",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-54/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280331",
    "venue": "Mission Theater",
    "title": "OMSI Science Pub",
@@ -17194,6 +17884,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122553",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-11-06",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-55/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280398",
@@ -17211,6 +17916,66 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15122653",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-11-13",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-56/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122713",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-11-20",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-57/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122583",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-11-27",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-58/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122643",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-12-04",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-59/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:280332",
    "venue": "Mission Theater",
    "title": "OMSI Science Pub",
@@ -17224,6 +17989,36 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15122533",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-12-11",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-60/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15122613",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-12-18",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-61/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
   }
  ]
 }
