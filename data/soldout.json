@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:44:00+00:00",
+ "updated": "2026-12-19T00:26:30+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 18,
  "events": [
@@ -118,7 +118,7 @@
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -135,6 +135,10 @@
     [
      "2026-12-13T07:31:38+00:00",
      "sold-out"
+    ],
+    [
+     "2026-12-19T00:26:30+00:00",
+     "on-sale"
     ]
    ]
   },

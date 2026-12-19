@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-18T19:44:00+00:00",
+ "updated": "2026-12-19T00:26:30+00:00",
  "window_days": 14,
- "count": 255,
+ "count": 245,
  "events": [
+  {
+   "id": "opendate:821608",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Soft Cheese + Frog Lake + Harrison Rapp",
+   "support": "",
+   "date": "2027-01-14",
+   "url": "https://app.opendate.io/e/soft-cheese-frog-lake-harrison-rapp-january-14-2027-821608",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-19T00:26:30+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15118673",
+   "venue": "Dante's",
+   "title": "JASON JOSHUA with special guest",
+   "support": "",
+   "date": "2027-03-12",
+   "url": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-19T00:26:30+00:00",
+   "baseline": false
+  },
   {
    "id": "etix:42412650",
    "venue": "Show Bar",
@@ -2304,7 +2334,7 @@
    "id": "etix:62354724",
    "venue": "Mississippi Studios",
    "title": "Broken Compass",
-   "support": "",
+   "support": "Fog Holler",
    "date": "2027-02-09",
    "url": "https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios",
    "status": "on-sale",
@@ -3991,216 +4021,6 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-12-05T07:37:32+00:00",
    "baseline": false
-  },
-  {
-   "id": "holocene:30707871",
-   "venue": "Holocene",
-   "title": "Tenants // New Body Electric // Good Time Cowboy",
-   "support": "",
-   "date": "2027-01-07",
-   "url": "https://www.etix.com/ticket/p/30707871/tenants-new-body-electric-good-time-cowboy-21-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-04T11:00:00-08:00",
-   "onsale": "2026-12-04T11:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:34599930",
-   "venue": "Mississippi Studios",
-   "title": "Low Bar Chorale",
-   "support": "",
-   "date": "2027-01-12",
-   "url": "https://www.etix.com/ticket/p/34599930/low-bar-chorale-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:70445236",
-   "venue": "Aladdin Theater",
-   "title": "ALPHA B Presents DOC MEETS WORLD",
-   "support": "",
-   "date": "2027-01-16",
-   "url": "https://www.etix.com/ticket/p/70445236/alpha-b-presents-doc-meets-world-portland-aladdin-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:36122752",
-   "venue": "Holocene",
-   "title": "Lea Bertucci // Marcus Fischer",
-   "support": "EARLY SHOW!",
-   "date": "2027-01-22",
-   "url": "https://www.etix.com/ticket/p/36122752/lea-bertucci-marcus-fischer-early-show-21-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-04T10:00:00-08:00",
-   "onsale": "2026-12-04T10:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:77003683",
-   "venue": "Mississippi Studios",
-   "title": "Sama Dams",
-   "support": "",
-   "date": "2027-01-31",
-   "url": "https://www.etix.com/ticket/p/77003683/sama-dams-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
-   "venue": "The Get Down",
-   "title": "Super Future (Night 1)",
-   "support": "",
-   "date": "2027-02-19",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/super-future-2-nights-2-19-2-20--217100",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:41302365",
-   "venue": "Mississippi Studios",
-   "title": "Blu & Khrysis / R.A.P. Ferreira",
-   "support": "",
-   "date": "2027-02-21",
-   "url": "https://www.etix.com/ticket/p/41302365/blu-khrysis-rapferreira-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:63368534",
-   "venue": "Alberta Rose Theatre",
-   "title": "Onóir",
-   "support": "",
-   "date": "2027-02-22",
-   "url": "https://www.etix.com/ticket/p/63368534/on%C3%B3ir-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:56551856",
-   "venue": "Revolution Hall",
-   "title": "Lennon Stella - The Sleeping Lion Tour",
-   "support": "Kate Stephenson",
-   "date": "2027-02-23",
-   "url": "https://www.etix.com/ticket/p/56551856/lennon-stella-the-sleeping-lion-tour-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-04T22:28:51+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-12T02:25:18+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:43647584",
-   "venue": "Polaris Hall",
-   "title": "Knoll",
-   "support": "Ragana, Old Machines",
-   "date": "2027-03-06",
-   "url": "https://www.etix.com/ticket/p/43647584/knoll-portland-polaris-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:38220243",
-   "venue": "Hawthorne Theatre",
-   "title": "POINT NORTH",
-   "support": "Not Enough Space, Royale Lynn",
-   "date": "2027-04-27",
-   "url": "https://www.etix.com/ticket/p/38220243/point-north-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-04T22:28:51+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-10T02:56:33+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:51053739",
-   "venue": "Aladdin Theater",
-   "title": "The Felice Brothers",
-   "support": "",
-   "date": "2027-05-20",
-   "url": "https://www.etix.com/ticket/p/51053739/the-felice-brothers-portland-aladdin-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-12-04T22:28:51+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-04T22:28:51+00:00",
-     "not-on-sale"
-    ],
-    [
-     "2026-12-12T02:25:18+00:00",
-     "on-sale"
-    ]
-   ]
   }
  ]
 }

@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-18T19:44:00+00:00",
+ "updated": "2026-12-19T00:26:30+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 129,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 104,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 80,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 11,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "ok": false,
+   "error": "HTTPError: 500 Server Error: Internal Server Error for url: https://edgefieldconcerts.com/wp-json/tribe/events/v1/events?per_page=50&page=1&start_date=2026-12-18",
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 51,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 63,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 41,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "count": 42,
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 20,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "count": 21,
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Laurelthirst Public House": {
-   "ok": true,
-   "count": 6,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='laurelthirst.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='laurelthirst.com', port=443) at 0x7ff3a1155490>, 'Connection to laurelthirst.com timed out. (connect timeout=30)'))",
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-18T19:44:00+00:00"
+   "checked": "2026-12-19T00:26:30+00:00"
   }
  },
  "events": [
@@ -767,7 +767,7 @@
    "support": "",
    "date": "2026-12-19",
    "url": "https://www.etix.com/ticket/p/57263739/sold-outsnow-bar-chorale-portland-revolution-hall",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -784,6 +784,10 @@
     [
      "2026-12-13T07:31:38+00:00",
      "sold-out"
+    ],
+    [
+     "2026-12-19T00:26:30+00:00",
+     "on-sale"
     ]
    ]
   },
@@ -864,21 +868,6 @@
    "source": "swandive",
    "source_name": "Swan Dive",
    "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/honeycomb-214465",
-   "venue": "The Get Down",
-   "title": "Honeycomb",
-   "support": "",
-   "date": "2026-12-19",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/honeycomb-214465",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
   },
   {
@@ -3989,6 +3978,21 @@
    "baseline": false
   },
   {
+   "id": "opendate:821608",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Soft Cheese + Frog Lake + Harrison Rapp",
+   "support": "",
+   "date": "2027-01-14",
+   "url": "https://app.opendate.io/e/soft-cheese-frog-lake-harrison-rapp-january-14-2027-821608",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-19T00:26:30+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:279801",
    "venue": "White Eagle Saloon",
    "title": "Bare Knuckle Boxer",
@@ -6997,7 +7001,7 @@
    "id": "etix:62354724",
    "venue": "Mississippi Studios",
    "title": "Broken Compass",
-   "support": "",
+   "support": "Fog Holler",
    "date": "2027-02-09",
    "url": "https://www.etix.com/ticket/p/62354724/broken-compass-portland-mississippi-studios",
    "status": "on-sale",
@@ -10748,6 +10752,21 @@
    "baseline": true
   },
   {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/surfer-girl-the-midnight-tour-209108",
+   "venue": "The Get Down",
+   "title": "Surfer Girl - The Midnight Tour",
+   "support": "",
+   "date": "2027-03-11",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/surfer-girl-the-midnight-tour-209108",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true
+  },
+  {
    "id": "etix:51834096",
    "venue": "Aladdin Theater",
    "title": "David Nihill: Taking Tangents Tour",
@@ -10761,6 +10780,21 @@
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15118673",
+   "venue": "Dante's",
+   "title": "JASON JOSHUA with special guest",
+   "support": "",
+   "date": "2027-03-12",
+   "url": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-19T00:26:30+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43558199",
