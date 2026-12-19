@@ -1664,6 +1664,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-19T09:05:29+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -2646,6 +2650,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-19T09:05:29+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -10363,6 +10371,60 @@
  },
  "opendate:821608": {
   "first_seen": "2026-12-19T00:26:30+00:00",
+  "baseline": false
+ },
+ "etix:68958539": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-19T09:05:29+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-2.l-L1": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": true
+ },
+ "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-2.l-L1": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": true
+ },
+ "swandive:6b25ef4bee90191e2d569862": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f00dca834d026765cd46": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f1810720aa07a2d2e8cf": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f242bf66712c00a32070": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f3a32c04dd599dd80352": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f4672c04dd599dd80d15": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f5b2eaa2f402efe032f6": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "swandive:6b25f5182ad89453777af04c": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
+  "baseline": false
+ },
+ "songkick:43584664": {
+  "first_seen": "2026-12-19T09:05:29+00:00",
   "baseline": false
  }
 }
