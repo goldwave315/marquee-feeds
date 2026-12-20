@@ -2664,6 +2664,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-20T12:03:13+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -10672,5 +10676,17 @@
     "off-sale"
    ]
   ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-catnip-brothers-21/var/ri-2.l-L1": {
+  "first_seen": "2026-12-20T12:03:13+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/jackstraw-44/var/ri-1.l-L1": {
+  "first_seen": "2026-12-20T12:03:13+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-best-intentions-5/": {
+  "first_seen": "2026-12-20T12:03:13+00:00",
+  "baseline": false
  }
 }
