@@ -10642,5 +10642,35 @@
  "ticketweb:15122613": {
   "first_seen": "2026-12-19T19:05:41+00:00",
   "baseline": false
+ },
+ "rhp:https://hawthornetheatre.com/event/couch-dog-2/hawthorne-lounge/portland-oregon/": {
+  "first_seen": "2026-12-20T04:52:44+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-20T04:52:44+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "etix:94110982": {
+  "first_seen": "2026-12-20T04:52:44+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-20T04:52:44+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tA Very George Michael Christmas with Holcombe Waller and Special Guests\t\t\t\t\t\t \n|2026-12-19": {
+  "first_seen": "2026-12-20T04:52:44+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-20T04:52:44+00:00",
+    "off-sale"
+   ]
+  ]
  }
 }

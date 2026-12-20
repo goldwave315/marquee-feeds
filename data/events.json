@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-19T23:51:18+00:00",
+ "updated": "2026-12-20T04:52:44+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 128,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 104,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 112,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 51,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 62,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 40,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "The Showdown": {
-   "ok": true,
-   "count": 53,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.showdownpdx.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 34,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 15,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "count": 13,
+   "checked": "2026-12-20T04:52:44+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-19T23:51:18+00:00"
+   "checked": "2026-12-20T04:52:44+00:00"
   }
  },
  "events": [
@@ -142,34 +142,19 @@
    "baseline": true
   },
   {
-   "id": "etix:32253900",
+   "id": "rhp:\n \n\t\t\t\t\t\t\tA Very George Michael Christmas with Holcombe Waller and Special Guests\t\t\t\t\t\t \n|2026-12-19",
    "venue": "Alberta Rose Theatre",
    "title": "A Very George Michael Christmas with Holcombe Waller and Special Guests",
    "support": "",
    "date": "2026-12-19",
-   "url": "https://www.etix.com/ticket/p/32253900/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests-5-pm-show-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:32660764",
-   "venue": "Alberta Rose Theatre",
-   "title": "A Very George Michael Christmas with Holcombe Waller and Special Guests",
-   "support": "",
-   "date": "2026-12-19",
-   "url": "https://www.etix.com/ticket/p/32660764/a-very-george-michael-christmas-with-holcombe-waller-and-special-guests-8-pm-show-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-20T04:52:44+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6af999ac5f65340c736f9d4c",
@@ -232,19 +217,19 @@
    "baseline": true
   },
   {
-   "id": "etix:48289765",
+   "id": "rhp:https://hawthornetheatre.com/event/couch-dog-2/hawthorne-lounge/portland-oregon/",
    "venue": "Hawthorne Lounge",
    "title": "Couch Dog",
    "support": "Dark Dazey",
    "date": "2026-12-19",
-   "url": "https://www.etix.com/ticket/p/48289765/couch-dog-portland-hawthorne-theatre-lounge",
-   "status": "on-sale",
+   "url": "https://hawthornetheatre.com/event/couch-dog-2/hawthorne-lounge/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-20T04:52:44+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:86956224",
@@ -460,36 +445,6 @@
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-06T17:50:07+00:00",
    "baseline": false
-  },
-  {
-   "id": "swandive:6afcecb4ba64682c1348e193",
-   "venue": "Swan Dive",
-   "title": "Jane Doe (LA) + Backseat Plastic + Dog Track Wasted",
-   "support": "",
-   "date": "2026-12-19",
-   "url": "https://www.swandivepdx.com/events-2-1/jane-doe-la-backseat-plastic-dog-track-wasted",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6ad94814e1d2801677a90ee7",
-   "venue": "Swan Dive",
-   "title": "Sleaze Pleaze Saturdayz Music Video Dance Party",
-   "support": "",
-   "date": "2026-12-19",
-   "url": "https://www.swandivepdx.com/events-2-1/sleaze-pleaze-saturdayz-music-video-dance-party-tesw5-cwz5d-39sdm-eaa32-xzm9s-j49se-mmlze-ses63-h8tar-ak7dc-pn8bd-wd5z3-dh9d4-ajg3n-gjkxz",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "ticketweb:14391894",
@@ -9882,6 +9837,21 @@
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:94110982",
+   "venue": "Alberta Rose Theatre",
+   "title": "Kinky Cabaret",
+   "support": "",
+   "date": "2027-03-06",
+   "url": "https://www.etix.com/ticket/p/94110982/kinky-cabaret-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-20T04:52:44+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:55502710",
