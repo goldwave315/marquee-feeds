@@ -1,8 +1,66 @@
 {
- "updated": "2026-12-21T15:00:20+00:00",
+ "updated": "2026-12-21T22:35:09+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 17,
+ "count": 19,
  "events": [
+  {
+   "id": "etix:69296420",
+   "venue": "Mississippi Studios",
+   "title": "SOLD OUT: Lil' Lilith Fair",
+   "support": "",
+   "date": "2027-01-09",
+   "url": "https://www.etix.com/ticket/p/69296420/sold-outlillilith-fair-portland-mississippi-studios",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-21T22:35:09+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-21T22:35:09+00:00",
+     "sold-out"
+    ]
+   ]
+  },
+  {
+   "id": "etix:85703233",
+   "venue": "Show Bar",
+   "title": "SOLD OUT: Damien Jurado / Alela Diane (Night 1)",
+   "support": "",
+   "date": "2027-03-06",
+   "url": "https://www.etix.com/ticket/p/85703233/sold-outdamien-jurado-alela-diane-night-1-portland-show-bar-at-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-03T02:04:41+00:00",
+   "baseline": false,
+   "sold_out_seen": "2026-12-21T22:35:09+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-12-03T02:04:41+00:00",
+     "not-on-sale"
+    ],
+    [
+     "2026-12-04T22:28:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-21T22:35:09+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:59168154",
    "venue": "Polaris Hall",

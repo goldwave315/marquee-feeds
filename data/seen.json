@@ -558,8 +558,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-21T22:35:09+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-21T22:35:09+00:00",
+  "sold_out_baseline": false
  },
  "etix:68494828": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -8022,8 +8028,14 @@
    [
     "2026-12-04T22:28:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-21T22:35:09+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-21T22:35:09+00:00",
+  "sold_out_baseline": false
  },
  "etix:56197412": {
   "first_seen": "2026-12-03T02:04:41+00:00",
@@ -10717,6 +10729,48 @@
  },
  "laurelthirst:https://laurelthirst.com/events/closed-for-the-holiday-13/": {
   "first_seen": "2026-12-21T15:00:20+00:00",
+  "baseline": false
+ },
+ "etix:68302471": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-21T22:35:09+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:14972293": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/you-should-be-dancing-bee-gees-tribute-219303": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "getdown:https://www.tixr.com/groups/thegetdownpdx/events/dusk-dept--219482": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "holocene:53567500": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "holocene:65095803": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "mcmenamins:280773": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "mcmenamins:281024": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
+  "baseline": false
+ },
+ "ticketweb:15121503": {
+  "first_seen": "2026-12-21T22:35:09+00:00",
   "baseline": false
  }
 }
