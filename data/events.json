@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-20T21:30:24+00:00",
+ "updated": "2026-12-21T05:27:37+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 126,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 103,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 42,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 56,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 61,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "count": 60,
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 38,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "count": 39,
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 19,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "count": 20,
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 52,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 32,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "count": 31,
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 13,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "count": 12,
+   "checked": "2026-12-21T05:27:37+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-20T21:30:24+00:00"
+   "checked": "2026-12-21T05:27:37+00:00"
   }
  },
  "events": [
@@ -144,34 +144,19 @@
    "baseline": false
   },
   {
-   "id": "etix:41664852",
+   "id": "rhp:\n \n\t\t\t\t\t\t\tStumptown Soul Holiday Spectacular\t\t\t\t\t\t \n|2026-12-20",
    "venue": "Alberta Rose Theatre",
    "title": "Stumptown Soul Holiday Spectacular",
    "support": "",
    "date": "2026-12-20",
-   "url": "https://www.etix.com/ticket/p/41664852/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "url": "https://albertarosetheatre.com/calendar/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:44031612",
-   "venue": "Alberta Rose Theatre",
-   "title": "Stumptown Soul Holiday Spectacular",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://www.etix.com/ticket/p/44031612/stumptown-soul-holiday-spectacular-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-21T05:27:37+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6b07eeda1f90433035915be8",
@@ -187,21 +172,6 @@
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-11-26T18:58:29+00:00",
    "baseline": false
-  },
-  {
-   "id": "asp:6af985f25152ed58bee3e38b",
-   "venue": "Alberta Street Pub",
-   "title": "THE OLD TOWN DIAMONDS PRESENTS - The Love Wanga",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://www.albertastreetpub.com/music/2026/12/20/the-love-wanga",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "ticketweb:14230854",
@@ -239,7 +209,7 @@
    "title": "Gothmas: Constant Debauchery (Depeche Mode), Kiss Me Kiss Me Kiss Me (The Cure), Precious Machinery (Siouxsie and the Banshees)",
    "support": "",
    "date": "2026-12-20",
-   "url": "https://www.etix.com/ticket/p/45458927/gothmas-constant-debauchery-depeche-mode-kiss-me-kiss-me-kiss-me-the-cure-precious-machinery-siouxsie-and-the-banshees-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-11-05T10:00:00-08:00",
    "onsale": "2026-11-05T10:00:00-08:00",
@@ -382,21 +352,6 @@
    "source_name": "Star Theater",
    "first_seen": "2026-11-23T21:17:13+00:00",
    "baseline": false
-  },
-  {
-   "id": "swandive:6afcedf08fcd302800077556",
-   "venue": "Swan Dive",
-   "title": "Locuust + Lyta Blunt + mintwhisper (dj set)",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://www.swandivepdx.com/events-2-1/locuust-lyta-blunt-mintwhisper-dj-set",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "ticketweb:14314844",
@@ -5849,7 +5804,7 @@
   {
    "id": "ticketweb:15118623",
    "venue": "Dante's",
-   "title": "THE BRIEFS with The Darts, & The Upkeeps",
+   "title": "THE BRIEFS & THE DARTS with The Upkeeps",
    "support": "",
    "date": "2027-02-04",
    "url": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
@@ -6009,6 +5964,21 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15132103",
+   "venue": "Dante's",
+   "title": "THE MUMMIES",
+   "support": "",
+   "date": "2027-02-05",
+   "url": "https://www.danteslive.com/tm-event/the-mummies/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-21T05:27:37+00:00",
    "baseline": false
   },
   {
@@ -12659,6 +12629,21 @@
    "source": "ticketweb",
    "source_name": "The Showdown",
    "first_seen": "2026-12-02T02:11:08+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:821801",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Fireballs of Freedom + The Leather Uppers (Mtl) + M.O.T.O.",
+   "support": "",
+   "date": "2027-04-01",
+   "url": "https://app.opendate.io/e/fireballs-of-freedom-the-leather-uppers-mtl-m-o-t-o-april-01-2027-821801",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-21T05:27:37+00:00",
    "baseline": false
   },
   {

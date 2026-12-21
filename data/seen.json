@@ -10688,5 +10688,23 @@
  "laurelthirst:https://laurelthirst.com/events/the-best-intentions-5/": {
   "first_seen": "2026-12-20T12:03:13+00:00",
   "baseline": false
+ },
+ "rhp:\n \n\t\t\t\t\t\t\tStumptown Soul Holiday Spectacular\t\t\t\t\t\t \n|2026-12-20": {
+  "first_seen": "2026-12-21T05:27:37+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-21T05:27:37+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "ticketweb:15132103": {
+  "first_seen": "2026-12-21T05:27:37+00:00",
+  "baseline": false
+ },
+ "opendate:821801": {
+  "first_seen": "2026-12-21T05:27:37+00:00",
+  "baseline": false
  }
 }
