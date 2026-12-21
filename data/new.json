@@ -1,21 +1,51 @@
 {
- "updated": "2026-12-21T05:27:37+00:00",
+ "updated": "2026-12-21T15:00:20+00:00",
  "window_days": 14,
- "count": 296,
+ "count": 292,
  "events": [
   {
-   "id": "rhp:\n \n\t\t\t\t\t\t\tStumptown Soul Holiday Spectacular\t\t\t\t\t\t \n|2026-12-20",
-   "venue": "Alberta Rose Theatre",
-   "title": "Stumptown Soul Holiday Spectacular",
+   "id": "laurelthirst:https://laurelthirst.com/events/hailey-holden-guests/",
+   "venue": "Laurelthirst Public House",
+   "title": "Hailey Holden / Fronjentress",
    "support": "",
-   "date": "2026-12-20",
-   "url": "https://albertarosetheatre.com/calendar/",
-   "status": "off-sale",
+   "date": "2026-12-23",
+   "url": "https://laurelthirst.com/events/hailey-holden-guests/",
+   "status": "",
    "announced": null,
    "onsale": null,
-   "source": "rhp",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-21T05:27:37+00:00",
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-21T15:00:20+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/a-laurelthirst-xmas-eve-musical-celebration/",
+   "venue": "Laurelthirst Public House",
+   "title": "A Laurelthirst Xmas Eve Musical Celebration",
+   "support": "",
+   "date": "2026-12-24",
+   "url": "https://laurelthirst.com/events/a-laurelthirst-xmas-eve-musical-celebration/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-21T15:00:20+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/closed-for-the-holiday-13/",
+   "venue": "Laurelthirst Public House",
+   "title": "CLOSED FOR THE HOLIDAY",
+   "support": "",
+   "date": "2026-12-25",
+   "url": "https://laurelthirst.com/events/closed-for-the-holiday-13/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-21T15:00:20+00:00",
    "baseline": false
   },
   {
@@ -1281,21 +1311,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/kung-pao-chickens-13/var/ri-2.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Kung Pao Chickens",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://laurelthirst.com/events/kung-pao-chickens-13/var/ri-2.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-18T12:34:59+00:00",
-   "baseline": false
-  },
-  {
    "id": "etix:32363175",
    "venue": "Polaris Hall",
    "title": "WAAX",
@@ -2523,23 +2538,6 @@
    "baseline": false
   },
   {
-   "id": "songkick:43572403",
-   "venue": "Star Theater",
-   "title": "2026 For The Foster Fest (Saturday Pass) with Portugal. The Man 2026",
-   "support": "",
-   "date": "2026-12-19",
-   "url": "https://www.songkick.com/festivals/3818222-2026-for-the-foster-fest-saturday-pass-with-portugal-the-man/id/43572403-2026-for-the-foster-fest-saturday-pass-with-portugal-the-man-2026",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-12T18:00:33+00:00",
-   "baseline": false
-  },
-  {
    "id": "opendate:815605",
    "venue": "Turn! Turn! Turn!",
    "title": "Swinging + Floating Room + j0wls",
@@ -3021,21 +3019,6 @@
      "on-sale"
     ]
    ]
-  },
-  {
-   "id": "opendate:816331",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Junkface + Happy Sad Face (LA) + Sweet Treats",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://app.opendate.io/e/junkface-happy-sad-face-la-sweet-treats-december-20-2026-816331",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
   },
   {
    "id": "asp:6b19aaf6427fa12b3af30980",
@@ -4389,21 +4372,6 @@
    ]
   },
   {
-   "id": "ticketweb:15098163",
-   "venue": "Dante's",
-   "title": "VACILANDO followed by Sinferno Cabaret",
-   "support": "",
-   "date": "2026-12-20",
-   "url": "https://www.danteslive.com/tm-event/vacilando-followed-by-sinferno-cabaret/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-08T10:52:42+00:00",
-   "baseline": false
-  },
-  {
    "id": "songkick:43561148",
    "venue": "Stumptown Music Hall",
    "title": "Jack White",
@@ -4741,36 +4709,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-07T22:48:28+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:82556963",
-   "venue": "Alberta Rose Theatre",
-   "title": "New Wave for the New Year – featuring Glass of Hearts (Blondie), This Year’s Model (Elvis Costello) & Precious (Pretenders)",
-   "support": "",
-   "date": "2027-01-29",
-   "url": "https://www.etix.com/ticket/p/82556963/new-wave-for-the-new-year-featuring-glass-of-hearts-blondiethis-years-model-elvis-costelloprecious-pretenders-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-07T07:58:39+00:00",
-   "baseline": false
-  },
-  {
-   "id": "opendate:814218",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Stephen Steinbrink + Kate Davis + Layperson",
-   "support": "",
-   "date": "2027-02-17",
-   "url": "https://app.opendate.io/e/stephen-steinbrink-kate-davis-layperson-february-17-2027-814218",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-07T07:58:39+00:00",
    "baseline": false
   }
  ]
