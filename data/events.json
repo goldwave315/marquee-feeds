@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-22T16:41:49+00:00",
+ "updated": "2026-12-22T22:59:22+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 125,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "count": 124,
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 42,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "count": 43,
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 109,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "count": 110,
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "count": 58,
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "count": 46,
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 12,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-22T16:41:49+00:00"
+   "checked": "2026-12-22T22:59:22+00:00"
   }
  },
  "events": [
@@ -7839,6 +7839,21 @@
    "baseline": true
   },
   {
+   "id": "mcmenamins:281055",
+   "venue": "White Eagle Saloon",
+   "title": "James Bruner",
+   "support": "",
+   "date": "2027-02-21",
+   "url": "https://www.mcmenamins.com/events/281055-james-bruner",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-22T22:59:22+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:63368534",
    "venue": "Alberta Rose Theatre",
    "title": "Onóir",
@@ -9932,21 +9947,6 @@
    "baseline": false
   },
   {
-   "id": "etix:67958557",
-   "venue": "Mississippi Studios",
-   "title": "Holy Fawn",
-   "support": "Outlander, Ghostlike",
-   "date": "2027-03-10",
-   "url": "https://www.etix.com/ticket/p/67958557/holy-fawn-portland-mississippi-studios",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-02T02:11:08+00:00",
-   "baseline": false
-  },
-  {
    "id": "etix:68450613",
    "venue": "Revolution Hall",
    "title": "Rayland Baxter: The True Violet Tour",
@@ -10328,6 +10328,21 @@
    "source_name": "Hawthorne Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "holocene:66369350",
+   "venue": "Holocene",
+   "title": "YOI TOKI: Future Funk & Vaporwave Dance Party",
+   "support": "",
+   "date": "2027-03-13",
+   "url": "https://www.etix.com/ticket/p/66369350/yoi-toki-future-funk-vaporwave-dance-party-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-22T11:00:00-08:00",
+   "onsale": "2026-12-22T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-22T22:59:22+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15122433",
@@ -10828,6 +10843,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15110303",
+   "venue": "Jack London Revue",
+   "title": "KYLE SMITH",
+   "support": "Soul'd Out Presents",
+   "date": "2027-03-19",
+   "url": "https://www.jacklondonrevue.com/tm-event/kyle-smith/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-22T22:59:22+00:00",
+   "baseline": false
   },
   {
    "id": "etix:54584960",
@@ -15522,6 +15552,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15121223",
+   "venue": "Star Theater",
+   "title": "UNTO OTHERS with Pallbearer, & Wayfarer",
+   "support": "",
+   "date": "2027-05-16",
+   "url": "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-17T17:53:48+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43561804",
