@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-23T13:38:28+00:00",
+ "updated": "2026-12-23T20:38:32+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 43,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "count": 45,
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Pioneer Courthouse Square": {
-   "ok": true,
-   "count": 3,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.thesquarepdx.org', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 51,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 27,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 12,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-23T13:38:28+00:00"
+   "checked": "2026-12-23T20:38:32+00:00"
   }
  },
  "events": [
@@ -2399,6 +2399,21 @@
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-12-18T19:44:00+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15138923",
+   "venue": "Star Theater",
+   "title": "ULTRA HIVE",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-01-09",
+   "url": "https://www.startheaterportland.com/tm-event/ultra-hive/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-23T20:38:32+00:00",
    "baseline": false
   },
   {
@@ -5527,6 +5542,21 @@
    "baseline": true
   },
   {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/santi-tu-e-219960",
+   "venue": "The Get Down",
+   "title": "Santi & Tuğçe",
+   "support": "",
+   "date": "2027-02-04",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/santi-tu-e-219960",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
+   "first_seen": "2026-12-23T20:38:32+00:00",
+   "baseline": false
+  },
+  {
    "id": "mcmenamins:279182",
    "venue": "White Eagle Saloon",
    "title": "Coey Redd",
@@ -5767,6 +5797,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15138033",
+   "venue": "Dante's",
+   "title": "TOODY COLE & HER BAND with Special Guests",
+   "support": "",
+   "date": "2027-02-06",
+   "url": "https://www.danteslive.com/tm-event/toody-cole-her-band-with-special-guests/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-23T20:38:32+00:00",
+   "baseline": false
   },
   {
    "id": "etix:90377317",
@@ -7132,21 +7177,6 @@
    "baseline": true
   },
   {
-   "id": "ticketweb:15137883",
-   "venue": "Dante's",
-   "title": "DRIFT AWAY with Tested, Spirits, & True Fear",
-   "support": "",
-   "date": "2027-02-19",
-   "url": "https://www.danteslive.com/tm-event/drift-away-with-tested-spirits-true-fear/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-22T06:38:44+00:00",
-   "baseline": false
-  },
-  {
    "id": "etix:59524320",
    "venue": "Hawthorne Theatre",
    "title": "Bella Poarch Presents Picnic at the Cemetery Tour",
@@ -8161,6 +8191,21 @@
    "source_name": "Roseland Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15139263",
+   "venue": "Star Theater",
+   "title": "LAST EXIT FOR THE LOST – A Tribute to Fields of the Nephilim",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-02-25",
+   "url": "https://www.startheaterportland.com/tm-event/last-exit-for-the-lost-a-tribute-to-fields-of-the-nephilim/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-23T20:38:32+00:00",
+   "baseline": false
   },
   {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/you-should-be-dancing-bee-gees-tribute-219303",
@@ -14041,21 +14086,6 @@
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/boombox-2-nights-4-23-4-24--210658",
-   "venue": "The Get Down",
-   "title": "BoomBox (Night 1)",
-   "support": "",
-   "date": "2027-04-23",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/boombox-2-nights-4-23-4-24--210658",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
   },
