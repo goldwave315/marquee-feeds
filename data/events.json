@@ -1,221 +1,131 @@
 {
- "updated": "2026-12-23T05:53:32+00:00",
+ "updated": "2026-12-23T13:38:28+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 43,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 110,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Pioneer Courthouse Square": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.thesquarepdx.org', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-23T05:53:32+00:00"
+   "ok": true,
+   "count": 3,
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 18,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 51,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "count": 50,
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 29,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "count": 27,
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 12,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-23T05:53:32+00:00"
+   "checked": "2026-12-23T13:38:28+00:00"
   }
  },
  "events": [
-  {
-   "id": "asp:6b19aaf6427fa12b3af30980",
-   "venue": "Alberta Street Pub",
-   "title": "Bridgetown Trivia on the Heated Patio!",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6afd6f346187e311dda7a565",
-   "venue": "Alberta Street Pub",
-   "title": "Cully Crossroads",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://www.albertastreetpub.com/music/2026/12/22/fwiw",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/jackstraw-44/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Jackstraw",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://laurelthirst.com/events/jackstraw-44/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-20T12:03:13+00:00",
-   "baseline": false
-  },
-  {
-   "id": "square:23041",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Holidays on Downtown’s Transit Mall – The Dickens Carolers",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://www.thesquarepdx.org/event/holidays-on-downtowns-transit-mall-the-dickens-carolers-6/",
-   "status": "",
-   "announced": "2026-11-19 15:29:41",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "square:22950",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Joe’s Orchestra – Holiday Performances at the Square",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://www.thesquarepdx.org/event/joes-orchestra-holiday-performances-at-the-square/",
-   "status": "",
-   "announced": "2026-11-03 15:38:59",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14425904",
-   "venue": "The Showdown",
-   "title": "Two-Step Tuesday with Best Intentions and Dance Lessons with Peggy",
-   "support": "Pickathon Presents",
-   "date": "2026-12-22",
-   "url": "https://www.showdownpdx.com/tm-event/two-step-tuesday-with-best-intentions-and-dance-lessons-with-peggy-2/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "etix:31927477",
    "venue": "Alberta Rose Theatre",
@@ -559,6 +469,21 @@
    "source": "laurelthirst",
    "source_name": "Laurelthirst Public House",
    "first_seen": "2026-12-22T16:41:49+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-15/",
+   "venue": "Laurelthirst Public House",
+   "title": "The Electric Stomp",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-23T13:38:28+00:00",
    "baseline": false
   },
   {

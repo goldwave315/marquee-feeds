@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-23T05:53:32+00:00",
+ "updated": "2026-12-23T13:38:28+00:00",
  "window_days": 14,
- "count": 247,
+ "count": 242,
  "events": [
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-15/",
+   "venue": "Laurelthirst Public House",
+   "title": "The Electric Stomp",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-23T13:38:28+00:00",
+   "baseline": false
+  },
   {
    "id": "mcmenamins:281055",
    "venue": "White Eagle Saloon",
@@ -286,21 +301,6 @@
    "source": "opendate",
    "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-12-21T05:27:37+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/jackstraw-44/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Jackstraw",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://laurelthirst.com/events/jackstraw-44/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-20T12:03:13+00:00",
    "baseline": false
   },
   {
@@ -3216,21 +3216,6 @@
    ]
   },
   {
-   "id": "asp:6b19aaf6427fa12b3af30980",
-   "venue": "Alberta Street Pub",
-   "title": "Bridgetown Trivia on the Heated Patio!",
-   "support": "",
-   "date": "2026-12-22",
-   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-xhnmh-6nrbx",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
    "id": "opendate:816362",
    "venue": "Turn! Turn! Turn!",
    "title": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
@@ -3782,66 +3767,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:90991076",
-   "venue": "Alberta Rose Theatre",
-   "title": "STREAMING ONLINE: White Album Xmas 2026 – Christmas Day Broadcast",
-   "support": "",
-   "date": "2026-12-25",
-   "url": "https://www.etix.com/ticket/p/90991076/streaming-onlinewhite-album-xmas-2026-christmas-day-broadcast-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-09T11:11:35+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15101953",
-   "venue": "The Showdown",
-   "title": "Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30",
-   "support": "Pickathon Presents",
-   "date": "2026-12-28",
-   "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-12-09T11:11:35+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15101983",
-   "venue": "The Showdown",
-   "title": "Line Dancing Lessons with Kat",
-   "support": "Pickathon Presents",
-   "date": "2027-01-07",
-   "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-17/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-12-09T11:11:35+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15101993",
-   "venue": "The Showdown",
-   "title": "Line Dancing Lessons with Kat",
-   "support": "Pickathon Presents",
-   "date": "2027-01-21",
-   "url": "https://www.showdownpdx.com/tm-event/line-dancing-lessons-with-kat-18/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-12-09T11:11:35+00:00",
    "baseline": false
   }
  ]
