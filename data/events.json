@@ -1,146 +1,131 @@
 {
- "updated": "2026-12-24T10:12:14+00:00",
+ "updated": "2026-12-24T18:41:42+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 109,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 50,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "count": 49,
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 56,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "count": 57,
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 12,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
-   "count": 98,
-   "checked": "2026-12-24T10:12:14+00:00"
+   "count": 99,
+   "checked": "2026-12-24T18:41:42+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-24T10:12:14+00:00"
+   "checked": "2026-12-24T18:41:42+00:00"
   }
  },
  "events": [
-  {
-   "id": "ticketweb:14442394",
-   "venue": "The Showdown",
-   "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and The James Sasser Quintet with TK's Four Dollars Short",
-   "support": "Landmark Saloon and Pickathon Present",
-   "date": "2026-12-23",
-   "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-the-james-sasser-quintet/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/a-laurelthirst-xmas-eve-musical-celebration/",
    "venue": "Laurelthirst Public House",
@@ -6875,6 +6860,23 @@
    "baseline": false
   },
   {
+   "id": "songkick:43592085",
+   "venue": "Doug Fir Lounge",
+   "title": "Forty Feet Tall",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.songkick.com/concerts/43592085-forty-feet-tall-at-doug-fir-lounge",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-24T18:41:42+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:84228574",
    "venue": "Hawthorne Theatre",
    "title": "2000’s Rave",
@@ -11335,6 +11337,21 @@
      "sold-out"
     ]
    ]
+  },
+  {
+   "id": "asp:6b2cf9f297a5f82f19206299",
+   "venue": "Alberta Street Pub",
+   "title": "CHARMING DISASTER // STRANGE AND THE FAMILIARS",
+   "support": "",
+   "date": "2027-03-20",
+   "url": "https://www.albertastreetpub.com/music/2027/3/20/charming-disaster-strange-and-the-familiars",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T18:41:42+00:00",
+   "baseline": false
   },
   {
    "id": "etix:50457902",

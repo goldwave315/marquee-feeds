@@ -1,8 +1,40 @@
 {
- "updated": "2026-12-24T10:12:14+00:00",
+ "updated": "2026-12-24T18:41:42+00:00",
  "window_days": 14,
- "count": 246,
+ "count": 243,
  "events": [
+  {
+   "id": "songkick:43592085",
+   "venue": "Doug Fir Lounge",
+   "title": "Forty Feet Tall",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.songkick.com/concerts/43592085-forty-feet-tall-at-doug-fir-lounge",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-24T18:41:42+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2cf9f297a5f82f19206299",
+   "venue": "Alberta Street Pub",
+   "title": "CHARMING DISASTER // STRANGE AND THE FAMILIARS",
+   "support": "",
+   "date": "2027-03-20",
+   "url": "https://www.albertastreetpub.com/music/2027/3/20/charming-disaster-strange-and-the-familiars",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T18:41:42+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/jerrys-pickle-2/",
    "venue": "Laurelthirst Public House",
@@ -3699,91 +3731,6 @@
    "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-12-11T09:11:17+00:00",
    "baseline": false
-  },
-  {
-   "id": "asp:6b1a254ba945b217b648f0e0",
-   "venue": "Alberta Street Pub",
-   "title": "SUITS, SIPS & SLOW JAMS",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6b1a2b4ba945b217b64953fe",
-   "venue": "Alberta Street Pub",
-   "title": "Malcom Noble // Cool Breeze // Brittani Jenè! // Dj LUVONE",
-   "support": "",
-   "date": "2027-01-09",
-   "url": "https://www.albertastreetpub.com/music/2027/1/9/malcom-noble-cool-breeze-brittani-jen-dj-luvone",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6b1a221386c3501285705677",
-   "venue": "Alberta Street Pub",
-   "title": "The Lonesomes",
-   "support": "",
-   "date": "2027-01-09",
-   "url": "https://www.albertastreetpub.com/music/2027/1/9/the-lonesomes",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:32282959",
-   "venue": "Holocene",
-   "title": "Martin Luke Brown",
-   "support": "EARLY SHOW!",
-   "date": "2027-04-03",
-   "url": "https://www.etix.com/ticket/p/32282959/martin-luke-brown-early-show-21-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-10T07:00:00-08:00",
-   "onsale": "2026-12-10T07:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:50139080",
-   "venue": "Hawthorne Theatre",
-   "title": "The Barbarians of California",
-   "support": "",
-   "date": "2027-05-06",
-   "url": "https://www.etix.com/ticket/p/50139080/the-barbarians-of-california-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-10T18:00:15+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-12T02:25:18+00:00",
-     "on-sale"
-    ]
-   ]
   }
  ]
 }
