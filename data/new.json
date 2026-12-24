@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-23T20:38:32+00:00",
+ "updated": "2026-12-24T01:24:29+00:00",
  "window_days": 14,
- "count": 245,
+ "count": 247,
  "events": [
+  {
+   "id": "mcmenamins:281106",
+   "venue": "Mission Theater",
+   "title": "Purple Rain",
+   "support": "",
+   "date": "2027-01-08",
+   "url": "https://www.mcmenamins.com/events/281106-purple-rain",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-24T01:24:29+00:00",
+   "baseline": false
+  },
+  {
+   "id": "mcmenamins:281104",
+   "venue": "Mission Theater",
+   "title": "Stop Making Sense",
+   "support": "",
+   "date": "2027-01-16",
+   "url": "https://www.mcmenamins.com/events/281104-stop-making-sense",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "Mission Theater",
+   "first_seen": "2026-12-24T01:24:29+00:00",
+   "baseline": false
+  },
   {
    "id": "ticketweb:15138923",
    "venue": "Star Theater",
