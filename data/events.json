@@ -1,236 +1,131 @@
 {
- "updated": "2026-12-24T01:24:29+00:00",
+ "updated": "2026-12-24T10:12:14+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 110,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "count": 109,
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
-   "count": 3,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "count": 1,
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 18,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "count": 17,
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 27,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "count": 56,
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 12,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-24T01:24:29+00:00"
+   "checked": "2026-12-24T10:12:14+00:00"
   }
  },
  "events": [
-  {
-   "id": "etix:31927477",
-   "venue": "Alberta Rose Theatre",
-   "title": "Ben Rice’s Christmas Guitar Summit",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://www.etix.com/ticket/p/31927477/ben-rices-christmas-guitar-summit-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "asp:6b07ef99727af7278e590b6d",
-   "venue": "Alberta Street Pub",
-   "title": "PDX SMOKE Wednesday Night Cigar Social",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-t7sxx",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:14357184",
-   "venue": "Jack London Revue",
-   "title": "The Three Ds – Nog Harder",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-23",
-   "url": "https://www.jacklondonrevue.com/tm-event/the-three-ds/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/hailey-holden-guests/",
-   "venue": "Laurelthirst Public House",
-   "title": "Hailey Holden / Fronjentress",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://laurelthirst.com/events/hailey-holden-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-21T15:00:20+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-best-intentions-5/",
-   "venue": "Laurelthirst Public House",
-   "title": "The Best Intentions",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://laurelthirst.com/events/the-best-intentions-5/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-20T12:03:13+00:00",
-   "baseline": false
-  },
-  {
-   "id": "square:23049",
-   "venue": "Pioneer Courthouse Square",
-   "title": "Holidays on Downtown’s Transit Mall – MC Shoehorn at Pioneer Place",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://www.thesquarepdx.org/event/holidays-on-downtowns-transit-mall-mc-shoehorn-at-pioneer-place-2/",
-   "status": "",
-   "announced": "2026-11-19 15:48:08",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "square:22924",
-   "venue": "Pioneer Courthouse Square",
-   "title": "The Beat Goes On Marching Band – Holiday Performances at The Square",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://www.thesquarepdx.org/event/the-beat-goes-on-marching-band-holiday-performances-at-the-square-7/",
-   "status": "",
-   "announced": "2026-11-03 15:07:42",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
   {
    "id": "ticketweb:14442394",
    "venue": "The Showdown",
@@ -245,21 +140,6 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
-  },
-  {
-   "id": "opendate:816362",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Xmas Dance Night w/ DJ's Nosewitheyes + Miz Kitty + Space Cadet + Black Shelton",
-   "support": "",
-   "date": "2026-12-23",
-   "url": "https://app.opendate.io/e/xmas-dance-night-w-dj-s-nosewitheyes-miz-kitty-space-cadet-black-shelton-december-23-2026-816362",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
   },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/a-laurelthirst-xmas-eve-musical-celebration/",
@@ -472,6 +352,21 @@
    "baseline": false
   },
   {
+   "id": "laurelthirst:https://laurelthirst.com/events/jerrys-pickle-2/",
+   "venue": "Laurelthirst Public House",
+   "title": "Jerry's Pickle",
+   "support": "",
+   "date": "2026-12-26",
+   "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-15/",
    "venue": "Laurelthirst Public House",
    "title": "The Electric Stomp",
@@ -594,7 +489,7 @@
   {
    "id": "asp:6b07f348c705dd24f4655f4c",
    "venue": "Alberta Street Pub",
-   "title": "SUNDAY SESSIONS PRESENTS DJ RENZ",
+   "title": "SUNDAY SESSIONS PRESENTS-DJ RENZ ALL VINYL",
    "support": "",
    "date": "2026-12-27",
    "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
@@ -635,6 +530,21 @@
    "source_name": "Dante's",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Sleepy Lagoon",
+   "support": "",
+   "date": "2026-12-27",
+   "url": "https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14972273",
@@ -1499,6 +1409,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2c7e8701d3ba228628192a",
+   "venue": "Alberta Street Pub",
+   "title": "Sadboy Union // Elle Archer // Reptile Lovechild // Cassie Candles",
+   "support": "",
+   "date": "2027-01-02",
+   "url": "https://www.albertastreetpub.com/music/2027/1/2/sadboy-union-elle-archer-reptile-lovechild-cassie-candles",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:13122",
    "venue": "Crystal Ballroom",
    "title": "2nd Annual Dry January Fest",
@@ -1696,6 +1621,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2c819daeb3f2578d487fee",
+   "venue": "Alberta Street Pub",
+   "title": "PATIO - DESERT FANTASY",
+   "support": "",
+   "date": "2027-01-03",
+   "url": "https://www.albertastreetpub.com/music/2027/1/3/patio-desert-fantasy",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "asp:6b19adf4988ba458732206a5",
    "venue": "Alberta Street Pub",
    "title": "SUNDAY SESSIONS FEATURING CHARLIE BROWN III",
@@ -1816,6 +1756,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2c839f5d56735dafa02634",
+   "venue": "Alberta Street Pub",
+   "title": "JACOB WESLEY // MIDNIGHT THEORY",
+   "support": "",
+   "date": "2027-01-05",
+   "url": "https://www.albertastreetpub.com/music/2027/1/5/jacob-wesley-midnight-theory",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:13251",
    "venue": "Crystal Ballroom",
    "title": "Ninajirachi",
@@ -1848,7 +1803,7 @@
   {
    "id": "asp:6b19afb23b32ac46bce8ad81",
    "venue": "Alberta Street Pub",
-   "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring DJ Luv One",
+   "title": "PDX SMOKE Wednesday Night Cigar Social",
    "support": "",
    "date": "2027-01-06",
    "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc",
@@ -2208,21 +2163,6 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
-  },
-  {
-   "id": "asp:6b19b32e006e54532c7b3426",
-   "venue": "Alberta Street Pub",
-   "title": "Lunch & Soul Featuring Mel Brown",
-   "support": "",
-   "date": "2027-01-09",
-   "url": "https://www.albertastreetpub.com/music/2025/12/6/lunch-amp-soul-with-the-mel-brown-organ-trio-j3l4b",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T02:56:33+00:00",
-   "baseline": false
   },
   {
    "id": "asp:6b1a2b4ba945b217b64953fe",
@@ -2601,7 +2541,7 @@
   {
    "id": "asp:6b22b77754a3dc6ab74d7b3f",
    "venue": "Alberta Street Pub",
-   "title": "Sunday Sessions Featuring - Rose Tinted",
+   "title": "Sunday Sessions",
    "support": "",
    "date": "2027-01-10",
    "url": "https://www.albertastreetpub.com/music/2026/11/15/sundays-featuring-rose-tinted-t9mtl",
@@ -2642,6 +2582,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-12-17T01:46:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c86965da80168b6921555",
+   "venue": "Alberta Street Pub",
+   "title": "THE WEIRD SHOW",
+   "support": "",
+   "date": "2027-01-11",
+   "url": "https://www.albertastreetpub.com/music/2027/1/11/the-weird-show",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280044",
@@ -2702,6 +2657,36 @@
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c876d43080b2e7a021a8d",
+   "venue": "Alberta Street Pub",
+   "title": "ALBERTA BETTS",
+   "support": "",
+   "date": "2027-01-12",
+   "url": "https://www.albertastreetpub.com/music/2027/1/12/alberta-betts",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c873b610b91266f8865d4",
+   "venue": "Alberta Street Pub",
+   "title": "Bridgetown Trivia on the Heated Patio!",
+   "support": "",
+   "date": "2027-01-12",
+   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "mcmenamins:280310",
@@ -2779,6 +2764,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c88025095792a9c38f9e2",
+   "venue": "Alberta Street Pub",
+   "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+   "support": "",
+   "date": "2027-01-13",
+   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-382h7",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14418994",
@@ -2886,6 +2886,21 @@
    "baseline": true
   },
   {
+   "id": "asp:6b2c883b7ea32f4206fc52e4",
+   "venue": "Alberta Street Pub",
+   "title": "KILLMER // NEILSON FAMILY // MISTER HEAVY",
+   "support": "",
+   "date": "2027-01-14",
+   "url": "https://www.albertastreetpub.com/music/2027/1/14/killmer-neilson-family-mister-heavy",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:53208442",
    "venue": "Holocene",
    "title": "CLUB SLAYYY: SLAYYYTER + HYPERPOP NIGHT 🐰",
@@ -2989,6 +3004,36 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c8a328dd2896aa4b17444",
+   "venue": "Alberta Street Pub",
+   "title": "LOUDER THAN MOZ // THE MOURNING SERVICE",
+   "support": "",
+   "date": "2027-01-15",
+   "url": "https://www.albertastreetpub.com/music/2027/1/15/louder-than-moz-the-mourning-service",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c89a7653676760eac5b5c",
+   "venue": "Alberta Street Pub",
+   "title": "ROCKAWAY",
+   "support": "",
+   "date": "2027-01-15",
+   "url": "https://www.albertastreetpub.com/music/2027/1/15/rockaway",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "crystal:13239",
@@ -3186,6 +3231,36 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c8ac41afc3a79b1c90b25",
+   "venue": "Alberta Street Pub",
+   "title": "ARTHUR BUEZO // IT&I",
+   "support": "",
+   "date": "2027-01-16",
+   "url": "https://www.albertastreetpub.com/music/2027/1/16/arthur-buezo-itampi",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c8c851e9a822adb41ccb0",
+   "venue": "Alberta Street Pub",
+   "title": "GRUPO MASATO",
+   "support": "",
+   "date": "2027-01-16",
+   "url": "https://www.albertastreetpub.com/music/2027/1/16/grupo-masato",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "crystal:13618",
@@ -3413,6 +3488,21 @@
    "baseline": true
   },
   {
+   "id": "asp:6afd63ab447016064415c281",
+   "venue": "Alberta Street Pub",
+   "title": "Sunday Session Presents Ms. Vee & A Badass Band",
+   "support": "",
+   "date": "2027-01-17",
+   "url": "https://www.albertastreetpub.com/music/2026/11/22/sunday-session-presents-ms-vee-amp-a-badass-band-featuring-yella-p-65gne",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:59919056",
    "venue": "Holocene",
    "title": "Closed for a private event",
@@ -3503,6 +3593,21 @@
    "baseline": true
   },
   {
+   "id": "asp:6b2c8edb5d56735dafa0f42a",
+   "venue": "Alberta Street Pub",
+   "title": "Ben Rice & The PDX Hustle",
+   "support": "",
+   "date": "2027-01-18",
+   "url": "https://www.albertastreetpub.com/music/2026/1/19/ben-rice-amp-the-pdx-hustle-2bbf3",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15070313",
    "venue": "The Showdown",
    "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance",
@@ -3531,6 +3636,21 @@
    "source_name": "White Eagle Saloon",
    "first_seen": "2026-12-08T10:52:42+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2c9c4597a5f82f191ae13d",
+   "venue": "Alberta Street Pub",
+   "title": "Bridgetown Trivia on the Heated Patio!",
+   "support": "",
+   "date": "2027-01-19",
+   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14405834",
@@ -3608,6 +3728,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2c9cbd8729d44e7a268072",
+   "venue": "Alberta Street Pub",
+   "title": "PDX SMOKE Wednesday Night Cigar Social",
+   "support": "",
+   "date": "2027-01-20",
+   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-3hjgc-fzn5h",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:44556174",
    "venue": "Hawthorne Theatre",
    "title": "Black Flag",
@@ -3665,6 +3800,21 @@
    "source": "opendate",
    "source_name": "Turn! Turn! Turn!",
    "first_seen": "2026-12-12T18:00:33+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c9e23cf36c86c01c19931",
+   "venue": "Alberta Street Pub",
+   "title": "CHARLES & RITCHIE // BULL THISTLE // THE DOUBT",
+   "support": "",
+   "date": "2027-01-21",
+   "url": "https://www.albertastreetpub.com/music/2027/1/21/charles-amp-ritchie-bull-thistle-the-doubt",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -3785,6 +3935,36 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-06T07:24:27+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c9f415da80168b6938ff9",
+   "venue": "Alberta Street Pub",
+   "title": "THE SOMETHINGS AIN'T RIGHTS // DESERT SHAME // STEVE WILKINSON AND LUNAR SAMPLES",
+   "support": "",
+   "date": "2027-01-22",
+   "url": "https://www.albertastreetpub.com/music/2027/1/22/the-somethings-aint-rights-desert-shame-steve-wilkinson-and-lunar-samples",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2c9ef6aeb3f2578d4a5521",
+   "venue": "Alberta Street Pub",
+   "title": "TITS UP",
+   "support": "",
+   "date": "2027-01-22",
+   "url": "https://www.albertastreetpub.com/music/2024/2/9/tits-up-3y8x8-z9wpc-wa6yf-6sspp-serrr-xgchh-yckjg-xal9h-ch8p7-ks3km-lskyt-djfem-khgzc",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -4000,6 +4180,51 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2ca0e8130c942058f9491d",
+   "venue": "Alberta Street Pub",
+   "title": "Drag Brunch Hosted by Nicoleonoscopi!",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.albertastreetpub.com/music/2026/5/2/drag-brunch-hosted-by-nicoleonoscopi-t2lnw-lg249",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2ca0185d56735dafa1e7b0",
+   "venue": "Alberta Street Pub",
+   "title": "METTS RYAN COLLINS // ANDREW PAUL WOODWORTH",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.albertastreetpub.com/music/2027/1/23/metts-ryan-collins-andrew-paul-woodworth",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2ca1852219f86d6db7df1d",
+   "venue": "Alberta Street Pub",
+   "title": "TELLTALE PRESENTS",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.albertastreetpub.com/music/2026/12/19/telltale-presents-rn5d3",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "crystal:13269",
@@ -4257,6 +4482,36 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2ca34b1e9a822adb431cc0",
+   "venue": "Alberta Street Pub",
+   "title": "CURIOPHONO SCHOOL OF MUSIC",
+   "support": "",
+   "date": "2027-01-24",
+   "url": "https://www.albertastreetpub.com/music/2027/1/24/curiophono-school-of-music",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2cd501f683042f491c47b8",
+   "venue": "Alberta Street Pub",
+   "title": "Sunday Session Presents DJ Renz",
+   "support": "",
+   "date": "2027-01-24",
+   "url": "https://www.albertastreetpub.com/music/2026/11/22/sunday-session-presents-ms-vee-amp-a-badass-band-featuring-yella-p-65gne-xy4t9",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15130903",
    "venue": "Star Theater",
    "title": "Lydia Lunch",
@@ -4302,6 +4557,21 @@
    "baseline": true
   },
   {
+   "id": "asp:6b2cd61ab11a4b44d443e18e",
+   "venue": "Alberta Street Pub",
+   "title": "COLLEEN JOHNSON // MOONROW // NAOMI MARCH",
+   "support": "",
+   "date": "2027-01-25",
+   "url": "https://www.albertastreetpub.com/music/2027/1/25/colleen-johnson-moonrow-naomi-march",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15124413",
    "venue": "The Showdown",
    "title": "Square Dancing with Caller Amy Hofer and Old Time Highway",
@@ -4330,6 +4600,21 @@
    "source_name": "White Eagle Saloon",
    "first_seen": "2026-12-08T10:52:42+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2cd78cac3e496091186891",
+   "venue": "Alberta Street Pub",
+   "title": "Bridgetown Trivia on the Heated Patio!",
+   "support": "",
+   "date": "2027-01-26",
+   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn-gcees-8c3nw-tkp3g-9akz6",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14422484",
@@ -4390,6 +4675,21 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2cd7a59f9f122f4db51805",
+   "venue": "Alberta Street Pub",
+   "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+   "support": "",
+   "date": "2027-01-27",
+   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d-382h7-r54w2",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:39628518",
@@ -4464,6 +4764,21 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T09:41:21+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2cd7bf8729d44e7a297e3d",
+   "venue": "Alberta Street Pub",
+   "title": "DJ ASPEN",
+   "support": "",
+   "date": "2027-01-28",
+   "url": "https://www.albertastreetpub.com/music/2027/1/28/dj-aspen",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -4631,6 +4946,36 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-07T07:58:39+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2cd8ecbe864b62a2f88f16",
+   "venue": "Alberta Street Pub",
+   "title": "GOTH VIDEO DANCE NIGHT",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.albertastreetpub.com/music/2027/1/29/goth-video-dance-night",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "asp:6b2cd85bbe864b62a2f87ea3",
+   "venue": "Alberta Street Pub",
+   "title": "PDX MEMOREX",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.albertastreetpub.com/music/2027/1/29/pdx-memorex",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -4888,6 +5233,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b2cda808dd2896aa4b655af",
+   "venue": "Alberta Street Pub",
+   "title": "TEZETA",
+   "support": "",
+   "date": "2027-01-30",
+   "url": "https://www.albertastreetpub.com/music/2027/1/30/tezeta",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:12639",
    "venue": "Crystal Ballroom",
    "title": "Portland’s Folk Festival",
@@ -5138,6 +5498,21 @@
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "asp:6b2cdb84cad4673c41115b54",
+   "venue": "Alberta Street Pub",
+   "title": "CHAMBERLAIN GONZALEZ // TIM KARPLUS",
+   "support": "",
+   "date": "2027-01-31",
+   "url": "https://www.albertastreetpub.com/music/2027/1/31/chamberlain-gonzalez-tim-karplus",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-12-24T10:12:14+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:39337872",
@@ -7162,21 +7537,6 @@
    "baseline": false
   },
   {
-   "id": "asp:6b05d860793bda635d267952",
-   "venue": "Alberta Street Pub",
-   "title": "STEVE MIC AND THE HOLD TIGHTS",
-   "support": "",
-   "date": "2027-02-19",
-   "url": "https://www.albertastreetpub.com/music/2027/2/19/steve-mic-and-the-hold-tights",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-25T02:22:31+00:00",
-   "baseline": false
-  },
-  {
    "id": "etix:33865479",
    "venue": "Crystal Ballroom",
    "title": "Trampled by Turtles",
@@ -8098,6 +8458,21 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-02T02:11:08+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:61102828",
+   "venue": "Alberta Rose Theatre",
+   "title": "Sugar and Whiskey presents “LORE” Legends, myths, and monsters",
+   "support": "",
+   "date": "2027-02-25",
+   "url": "https://www.etix.com/ticket/p/61102828/sugar-and-whiskey-presents-lorelegendsmythsand-monsters-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {

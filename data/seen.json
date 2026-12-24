@@ -10820,5 +10820,151 @@
  "mcmenamins:281104": {
   "first_seen": "2026-12-24T01:24:29+00:00",
   "baseline": false
+ },
+ "etix:61102828": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-24T10:12:14+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "laurelthirst:https://laurelthirst.com/events/jerrys-pickle-2/": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c7e8701d3ba228628192a": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c819daeb3f2578d487fee": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c839f5d56735dafa02634": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c86965da80168b6921555": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c873b610b91266f8865d4": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c876d43080b2e7a021a8d": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c88025095792a9c38f9e2": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c883b7ea32f4206fc52e4": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c89a7653676760eac5b5c": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c8a328dd2896aa4b17444": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c8ac41afc3a79b1c90b25": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c8c851e9a822adb41ccb0": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6afd63ab447016064415c281": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c8edb5d56735dafa0f42a": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c9c4597a5f82f191ae13d": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c9cbd8729d44e7a268072": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c9e23cf36c86c01c19931": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c9ef6aeb3f2578d4a5521": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2c9f415da80168b6938ff9": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2ca0e8130c942058f9491d": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2ca1852219f86d6db7df1d": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2ca0185d56735dafa1e7b0": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2ca34b1e9a822adb431cc0": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd501f683042f491c47b8": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd61ab11a4b44d443e18e": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd78cac3e496091186891": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd7a59f9f122f4db51805": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd7bf8729d44e7a297e3d": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd85bbe864b62a2f87ea3": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cd8ecbe864b62a2f88f16": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cda808dd2896aa4b655af": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
+ },
+ "asp:6b2cdb84cad4673c41115b54": {
+  "first_seen": "2026-12-24T10:12:14+00:00",
+  "baseline": false
  }
 }
