@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-25T10:21:30+00:00",
+ "updated": "2026-12-25T18:40:54+00:00",
  "window_days": 14,
- "count": 235,
+ "count": 237,
  "events": [
+  {
+   "id": "ticketweb:15140693",
+   "venue": "Star Theater",
+   "title": "Honeydrome, Dopamean, Earkiller, Redfishbluefish",
+   "support": "",
+   "date": "2027-02-05",
+   "url": "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-25T18:40:54+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15140673",
+   "venue": "Star Theater",
+   "title": "Flirt Season starring Cuuhraig",
+   "support": "Lagoon Presents",
+   "date": "2027-02-12",
+   "url": "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-25T18:40:54+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-3.l-L1",
    "venue": "Laurelthirst Public House",

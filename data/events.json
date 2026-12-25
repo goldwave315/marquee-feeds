@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-25T10:21:30+00:00",
+ "updated": "2026-12-25T18:40:54+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "count": 47,
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 109,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 11,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-25T10:21:30+00:00"
+   "checked": "2026-12-25T18:40:54+00:00"
   }
  },
  "events": [
@@ -6037,6 +6037,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15140693",
+   "venue": "Star Theater",
+   "title": "Honeydrome, Dopamean, Earkiller, Redfishbluefish",
+   "support": "",
+   "date": "2027-02-05",
+   "url": "https://www.startheaterportland.com/tm-event/honeydrome-dopamean-earkiller-redfishbluefish/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-25T18:40:54+00:00",
+   "baseline": false
+  },
+  {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/north-mississippi-allstars-213635",
    "venue": "The Get Down",
    "title": "North Mississippi Allstars",
@@ -6935,6 +6950,21 @@
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15140673",
+   "venue": "Star Theater",
+   "title": "Flirt Season starring Cuuhraig",
+   "support": "Lagoon Presents",
+   "date": "2027-02-12",
+   "url": "https://www.startheaterportland.com/tm-event/flirt-season-starring-cuuhraig/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-25T18:40:54+00:00",
+   "baseline": false
   },
   {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/sideboob-night-2-21--217975",
