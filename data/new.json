@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-25T18:40:54+00:00",
+ "updated": "2026-12-26T01:06:59+00:00",
  "window_days": 14,
- "count": 237,
+ "count": 239,
  "events": [
+  {
+   "id": "ticketweb:15141423",
+   "venue": "Dante's",
+   "title": "ARTHUR BUEZO followed by Sinferno Cabaret",
+   "support": "",
+   "date": "2027-01-03",
+   "url": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-26T01:06:59+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15121723",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-10",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-26T01:06:59+00:00",
+   "baseline": false
+  },
   {
    "id": "ticketweb:15140693",
    "venue": "Star Theater",
@@ -3337,7 +3367,7 @@
   {
    "id": "ticketweb:15111223",
    "venue": "Dante's",
-   "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+   "title": "DALARAN with Stunt Drummer, & The Misery Science",
    "support": "",
    "date": "2027-01-07",
    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",

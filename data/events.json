@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-25T18:40:54+00:00",
+ "updated": "2026-12-26T01:06:59+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 109,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "count": 110,
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 37,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "count": 38,
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 17,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 11,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-25T18:40:54+00:00"
+   "checked": "2026-12-26T01:06:59+00:00"
   }
  },
  "events": [
@@ -1621,6 +1621,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15141423",
+   "venue": "Dante's",
+   "title": "ARTHUR BUEZO followed by Sinferno Cabaret",
+   "support": "",
+   "date": "2027-01-03",
+   "url": "https://www.danteslive.com/tm-event/arthur-buezo-followed-by-sinferno-cabaret/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-26T01:06:59+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:57344181",
    "venue": "Holocene",
    "title": "The Hugs // Brites // Tradie",
@@ -1848,7 +1863,7 @@
   {
    "id": "ticketweb:15111223",
    "venue": "Dante's",
-   "title": "DALARAN with Stunt Drummer, The Misery Science, & The Grenades&",
+   "title": "DALARAN with Stunt Drummer, & The Misery Science",
    "support": "",
    "date": "2027-01-07",
    "url": "https://www.danteslive.com/tm-event/dalaran-with-stunt-drummer-the-misery-science-the-grenades/",
@@ -2521,6 +2536,21 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-16T19:25:52+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15121723",
+   "venue": "Jack London Revue",
+   "title": "BURLY-Q REVUE",
+   "support": "Soul'd Out Presents",
+   "date": "2027-01-10",
+   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-26T01:06:59+00:00",
    "baseline": false
   },
   {
