@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T17:38:37+00:00",
+ "updated": "2026-12-26T21:43:38+00:00",
  "window_days": 14,
- "count": 226,
+ "count": 222,
  "events": [
   {
    "id": "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-3.l-L1",
@@ -3407,70 +3407,6 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-13T07:31:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "opendate:815605",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Swinging + Floating Room + j0wls",
-   "support": "",
-   "date": "2027-01-20",
-   "url": "https://app.opendate.io/e/swinging-floating-room-j0wls-january-20-2027-815605",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-12T18:00:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15110103",
-   "venue": "Dante's",
-   "title": "ALL OUT – ALBUM RELEASE with Not Here (Album Release),",
-   "support": "",
-   "date": "2027-01-22",
-   "url": "https://www.danteslive.com/tm-event/all-out-album-release-with-not-heer-any-more-album-release/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-12T18:00:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "songkick:43572863",
-   "venue": "Revolution Hall",
-   "title": "Yo La Tengo",
-   "support": "",
-   "date": "2027-06-12",
-   "url": "https://www.songkick.com/concerts/43572863-yo-la-tengo-at-revolution-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-12T18:00:33+00:00",
-   "baseline": false
-  },
-  {
-   "id": "songkick:43572864",
-   "venue": "Revolution Hall",
-   "title": "Yo La Tengo",
-   "support": "",
-   "date": "2027-06-13",
-   "url": "https://www.songkick.com/concerts/43572864-yo-la-tengo-at-revolution-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-12-12T18:00:33+00:00",
    "baseline": false
   }
  ]
