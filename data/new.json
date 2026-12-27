@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-27T13:04:56+00:00",
+ "updated": "2026-12-27T19:41:36+00:00",
  "window_days": 14,
- "count": 220,
+ "count": 221,
  "events": [
+  {
+   "id": "songkick:43593481",
+   "venue": "The Off Beat",
+   "title": "Boldy James",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.songkick.com/concerts/43593481-boldy-james-at-off-beat",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-27T19:41:36+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
    "venue": "Laurelthirst Public House",
