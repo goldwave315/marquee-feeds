@@ -11012,5 +11012,17 @@
  "opendate:822805": {
   "first_seen": "2026-12-27T05:36:40+00:00",
   "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1": {
+  "first_seen": "2026-12-27T13:04:56+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/": {
+  "first_seen": "2026-12-27T13:04:56+00:00",
+  "baseline": false
+ },
+ "laurelthirst:https://laurelthirst.com/events/the-walkaways-extended/": {
+  "first_seen": "2026-12-27T13:04:56+00:00",
+  "baseline": false
  }
 }

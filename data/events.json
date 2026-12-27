@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-27T05:36:40+00:00",
+ "updated": "2026-12-27T13:04:56+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 124,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 123,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 109,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 107,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 58,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 57,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 37,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 35,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 18,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 17,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "White Eagle Saloon": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-27T05:36:40+00:00"
+   "ok": true,
+   "count": 45,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Mission Theater": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-27T05:36:40+00:00"
+   "ok": true,
+   "count": 46,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 49,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 48,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 11,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "count": 9,
+   "checked": "2026-12-27T13:04:56+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-27T05:36:40+00:00"
+   "checked": "2026-12-27T13:04:56+00:00"
   }
  },
  "events": [
@@ -155,216 +155,6 @@
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-11-26T18:58:29+00:00",
    "baseline": false
-  },
-  {
-   "id": "ticketweb:15111203",
-   "venue": "Dante's",
-   "title": "CYPRESS JONES with The Westicana Collective",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-14T00:49:36+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:14053144",
-   "venue": "Dante's",
-   "title": "SMASH disco~glam~metal~punk-hiphop",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-11-29T11:50:05+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:74579624",
-   "venue": "Holocene",
-   "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.holocene.org/calendar",
-   "status": "",
-   "announced": "2026-12-03T11:00:00-08:00",
-   "onsale": "2026-12-03T11:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-04T04:09:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:14021754",
-   "venue": "Jack London Revue",
-   "title": "BURLY-Q REVUE",
-   "support": "Soul'd Out Presents",
-   "date": "2026-12-26",
-   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-7/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-23T21:17:13+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15087893",
-   "venue": "Jack London Revue",
-   "title": "HOLIDAY HANGOVER",
-   "support": "Strip City Presents",
-   "date": "2026-12-26",
-   "url": "https://www.jacklondonrevue.com/tm-event/holiday-hangover/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-12-04T04:09:38+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/frank-buzz-holland-goodman-joe-chiusano-the-sixties-4/",
-   "venue": "Laurelthirst Public House",
-   "title": "Frank \"Buzz Holland\" Goodman & Joe Chiusano: The Sixties",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/frank-buzz-holland-goodman-joe-chiusano-the-sixties-4/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-22T16:41:49+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/jerrys-pickle-2/",
-   "venue": "Laurelthirst Public House",
-   "title": "Jerry's Pickle",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-24T10:12:14+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-15/",
-   "venue": "Laurelthirst Public House",
-   "title": "The Electric Stomp",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-23T13:38:28+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:70741866",
-   "venue": "Mississippi Studios",
-   "title": "Holiday Rehab Comedy Show",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.etix.com/ticket/p/70741866/holiday-rehab-comedy-show-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6b25ef4bee90191e2d569862",
-   "venue": "Swan Dive",
-   "title": "A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.swandivepdx.com/events-2-1/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-12-19T09:05:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "swandive:6ad93d649193a4011fc621b0",
-   "venue": "Swan Dive",
-   "title": "Sleaze Pleaze Saturdayz Music Video Dance Party",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.swandivepdx.com/events-2-1/sleaze-pleaze-saturdayz-music-video-dance-party-tesw5-cwz5d-39sdm-eaa32-xzm9s-j49se-mmlze-ses63-h8tar-ak7dc-ezlaw-dw4dp",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:15058493",
-   "venue": "The Showdown",
-   "title": "The Night After Christmas with Gabriel John and Two-Step Lessons with Peggy",
-   "support": "Pickathon Presents",
-   "date": "2026-12-26",
-   "url": "https://www.showdownpdx.com/tm-event/the-night-after-christmas-with-gabriel-john-and-two-step-lessons-with-peggy/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "opendate:806257",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Marcia Bassett & St Celfer + Nowhere Flower + The Tenses",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://app.opendate.io/e/marcia-bassett-st-celfer-nowhere-flower-the-tenses-december-26-2026-806257",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-11-30T02:41:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "mcmenamins:280211",
-   "venue": "White Eagle Saloon",
-   "title": "Pump Up the Jam",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.mcmenamins.com/events/280211-pump-up-the-jam",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "White Eagle Saloon",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "asp:6b07f20854bab20a5ad61a3a",
@@ -622,6 +412,36 @@
    "baseline": false
   },
   {
+   "id": "laurelthirst:https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+   "venue": "Laurelthirst Public House",
+   "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell / + friends",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Portland Country Underground",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15101953",
    "venue": "The Showdown",
    "title": "Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",
@@ -725,6 +545,21 @@
    "source_name": "Jack London Revue",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/the-walkaways-extended/",
+   "venue": "Laurelthirst Public House",
+   "title": "The Walkaways [extended]",
+   "support": "",
+   "date": "2026-12-29",
+   "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14425924",

@@ -1,8 +1,53 @@
 {
- "updated": "2026-12-27T05:36:40+00:00",
+ "updated": "2026-12-27T13:04:56+00:00",
  "window_days": 14,
- "count": 224,
+ "count": 220,
  "events": [
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+   "venue": "Laurelthirst Public House",
+   "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell / + friends",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Portland Country Underground",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/the-walkaways-extended/",
+   "venue": "Laurelthirst Public House",
+   "title": "The Walkaways [extended]",
+   "support": "",
+   "date": "2026-12-29",
+   "url": "https://laurelthirst.com/events/the-walkaways-extended/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-27T13:04:56+00:00",
+   "baseline": false
+  },
   {
    "id": "etix:65524143",
    "venue": "Alberta Rose Theatre",
@@ -153,21 +198,6 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-24T18:41:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/jerrys-pickle-2/",
-   "venue": "Laurelthirst Public House",
-   "title": "Jerry's Pickle",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/jerrys-pickle-2/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -771,21 +801,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-electric-stomp-15/",
-   "venue": "Laurelthirst Public House",
-   "title": "The Electric Stomp",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/the-electric-stomp-15/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-23T13:38:28+00:00",
-   "baseline": false
-  },
-  {
    "id": "mcmenamins:281055",
    "venue": "White Eagle Saloon",
    "title": "James Bruner",
@@ -828,21 +843,6 @@
    "source": "ticketweb",
    "source_name": "Jack London Revue",
    "first_seen": "2026-12-22T22:59:22+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/frank-buzz-holland-goodman-joe-chiusano-the-sixties-4/",
-   "venue": "Laurelthirst Public House",
-   "title": "Frank \"Buzz Holland\" Goodman & Joe Chiusano: The Sixties",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://laurelthirst.com/events/frank-buzz-holland-goodman-joe-chiusano-the-sixties-4/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-22T16:41:49+00:00",
    "baseline": false
   },
   {
@@ -1833,21 +1833,6 @@
    "source": "ticketweb",
    "source_name": "Jack London Revue",
    "first_seen": "2026-12-19T19:05:41+00:00",
-   "baseline": false
-  },
-  {
-   "id": "swandive:6b25ef4bee90191e2d569862",
-   "venue": "Swan Dive",
-   "title": "A Night In Vice City w/ Jaden Maria Selena and Euphoria Presents",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.swandivepdx.com/events-2-1/a-night-in-vice-city-w-jaden-maria-selena-and-euphoria-presents",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-12-19T09:05:29+00:00",
    "baseline": false
   },
   {
@@ -3380,21 +3365,6 @@
    ]
   },
   {
-   "id": "ticketweb:15111203",
-   "venue": "Dante's",
-   "title": "CYPRESS JONES with The Westicana Collective",
-   "support": "",
-   "date": "2026-12-26",
-   "url": "https://www.danteslive.com/tm-event/cypress-jones-with-the-westicana-collective/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-14T00:49:36+00:00",
-   "baseline": false
-  },
-  {
    "id": "ticketweb:15111223",
    "venue": "Dante's",
    "title": "DALARAN with Stunt Drummer, & The Misery Science",
@@ -3407,36 +3377,6 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-14T00:49:36+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:59919056",
-   "venue": "Holocene",
-   "title": "Closed for a private event",
-   "support": "",
-   "date": "2027-01-17",
-   "url": "https://www.holocene.org/calendar",
-   "status": "",
-   "announced": "2026-12-21T12:00:00-08:00",
-   "onsale": null,
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-13T07:31:38+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15110813",
-   "venue": "Dante's",
-   "title": "MOUTHFEEL with Lexi Nevermind and Male Biter",
-   "support": "",
-   "date": "2027-01-21",
-   "url": "https://www.danteslive.com/tm-event/mouthfeel-with-lexi-nevermind-and-male-biter/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-13T07:31:38+00:00",
    "baseline": false
   }
  ]
