@@ -10998,5 +10998,19 @@
  "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-3.l-L1": {
   "first_seen": "2026-12-26T09:49:19+00:00",
   "baseline": false
+ },
+ "etix:65524143": {
+  "first_seen": "2026-12-27T05:36:40+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-27T05:36:40+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "opendate:822805": {
+  "first_seen": "2026-12-27T05:36:40+00:00",
+  "baseline": false
  }
 }

@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-26T21:43:38+00:00",
+ "updated": "2026-12-27T05:36:40+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 124,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 109,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 58,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "count": 59,
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 37,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
-   "count": 17,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "count": 18,
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "White Eagle Saloon": {
    "ok": false,
    "error": "ReadTimeout: HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Mission Theater": {
    "ok": false,
    "error": "ReadTimeout: HTTPSConnectionPool(host='www.mcmenamins.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 49,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 11,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-26T21:43:38+00:00"
+   "checked": "2026-12-27T05:36:40+00:00"
   }
  },
  "events": [
@@ -192,7 +192,7 @@
    "title": "SNAP! '90s Dance Party!: Ugly Sweater Party",
    "support": "",
    "date": "2026-12-26",
-   "url": "https://www.etix.com/ticket/p/74579624/snap-90s-dance-party-ugly-sweater-party-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-12-03T11:00:00-08:00",
    "onsale": "2026-12-03T11:00:00-08:00",
@@ -562,6 +562,21 @@
    "baseline": true
   },
   {
+   "id": "etix:65524143",
+   "venue": "Alberta Rose Theatre",
+   "title": "Queer Eye for the Magi – A Holigay Cabaret – LIVE STREAM",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://www.etix.com/ticket/p/65524143/queer-eye-for-the-magi-a-holigay-cabaret-live-stream-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-27T05:36:40+00:00",
+   "baseline": false
+  },
+  {
    "id": "asp:6b07f3f9b2834d1b43497004",
    "venue": "Alberta Street Pub",
    "title": "Monday Night Football Hosted by Hazel Dell Hottie",
@@ -609,7 +624,7 @@
   {
    "id": "ticketweb:15101953",
    "venue": "The Showdown",
-   "title": "Square Dancing with Caller Jane Palmieri and Alexander Muñoz with Forty Drop Few/Karaoke @ 9:30",
+   "title": "Square Dancing with Caller Jane Palmieri and the Multnomah Log Rollers",
    "support": "Pickathon Presents",
    "date": "2026-12-28",
    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-jane-palmieri-and-alexander-munoz-with-forty-drop-few-karaoke-930/",
@@ -1184,10 +1199,10 @@
   {
    "id": "opendate:817030",
    "venue": "Turn! Turn! Turn!",
-   "title": "Dirt Twins + The Fur Coats + Sad Horse + RLLRBLL",
+   "title": "Dirt Twins + Sad Horse + The Fur Coats + RLLRBLL",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://app.opendate.io/e/dirt-twins-the-fur-coats-sad-horse-rllrbll-december-31-2026-817030",
+   "url": "https://app.opendate.io/e/dirt-twins-sad-horse-the-fur-coats-rllrbll-december-31-2026-817030",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -5574,6 +5589,21 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-12-16T08:29:57+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:822805",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Saltwater + Ogre + Joel Noct Brinson",
+   "support": "",
+   "date": "2027-02-01",
+   "url": "https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-27T05:36:40+00:00",
    "baseline": false
   },
   {

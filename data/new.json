@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-26T21:43:38+00:00",
+ "updated": "2026-12-27T05:36:40+00:00",
  "window_days": 14,
- "count": 222,
+ "count": 224,
  "events": [
+  {
+   "id": "etix:65524143",
+   "venue": "Alberta Rose Theatre",
+   "title": "Queer Eye for the Magi – A Holigay Cabaret – LIVE STREAM",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://www.etix.com/ticket/p/65524143/queer-eye-for-the-magi-a-holigay-cabaret-live-stream-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-27T05:36:40+00:00",
+   "baseline": false
+  },
+  {
+   "id": "opendate:822805",
+   "venue": "Turn! Turn! Turn!",
+   "title": "Saltwater + Ogre + Joel Noct Brinson",
+   "support": "",
+   "date": "2027-02-01",
+   "url": "https://app.opendate.io/e/saltwater-ogre-joel-noct-brinson-february-01-2027-822805",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "opendate",
+   "source_name": "Turn! Turn! Turn!",
+   "first_seen": "2026-12-27T05:36:40+00:00",
+   "baseline": false
+  },
   {
    "id": "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-3.l-L1",
    "venue": "Laurelthirst Public House",
