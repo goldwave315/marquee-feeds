@@ -11036,5 +11036,157 @@
  "laurelthirst:https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/": {
   "first_seen": "2026-12-28T11:16:26+00:00",
   "baseline": false
+ },
+ "etix:95676374": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:66400691": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:57790809": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:64173311": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:74193877": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:46585670": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:87482612": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:38297772": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:63022620": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:49382480": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:42399812": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:86997137": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "not-on-sale"
+   ]
+  ]
+ },
+ "etix:57147742": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "holocene:81389258": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false
+ },
+ "holocene:76095542": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false
+ },
+ "etix:52126048": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-28T22:22:24+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "mcmenamins:279617": {
+  "first_seen": "2026-12-28T22:22:24+00:00",
+  "baseline": false
  }
 }

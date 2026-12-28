@@ -1,161 +1,131 @@
 {
- "updated": "2026-12-28T11:16:26+00:00",
+ "updated": "2026-12-28T22:22:24+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 101,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 113,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
-   "count": 78,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 79,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Star Theater": {
-   "ok": true,
-   "count": 46,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.startheaterportland.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Jack London Revue": {
-   "ok": true,
-   "count": 107,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.jacklondonrevue.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 59,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 59,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 60,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Dante's": {
-   "ok": true,
-   "count": 33,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.danteslive.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
-   "count": 44,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 45,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "The Showdown": {
-   "ok": true,
-   "count": 48,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.showdownpdx.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "count": 53,
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 8,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-28T11:16:26+00:00"
+   "checked": "2026-12-28T22:22:24+00:00"
   }
  },
  "events": [
-  {
-   "id": "asp:6b07f20854bab20a5ad61a3a",
-   "venue": "Alberta Street Pub",
-   "title": "CONCRETE LEAF // EACH BOTH",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://www.albertastreetpub.com/music/2026/12/27/concrete-leaf-each-both",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6b07f348c705dd24f4655f4c",
-   "venue": "Alberta Street Pub",
-   "title": "SUNDAY SESSIONS PRESENTS-DJ RENZ ALL VINYL",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://www.albertastreetpub.com/music/2026/12/13/sundays-featuring-madison-rose-amp-party-after-9bgwp-cpysf",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
   {
    "id": "ticketweb:14314854",
    "venue": "The Showdown",
@@ -1501,6 +1471,21 @@
    "baseline": true
   },
   {
+   "id": "etix:95676374",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-01-06",
+   "url": "https://www.etix.com/ticket/p/95676374/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14390884",
    "venue": "The Showdown",
    "title": "Madam Cooper's Country Cabaret",
@@ -1803,6 +1788,21 @@
    "source_name": "The Showdown",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "mcmenamins:279617",
+   "venue": "White Eagle Saloon",
+   "title": "Jerry's Pickle",
+   "support": "Dead at the Eagle",
+   "date": "2027-01-08",
+   "url": "https://www.mcmenamins.com/events/279617-jerrys-pickle",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "mcmenamins",
+   "source_name": "White Eagle Saloon",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
   },
   {
    "id": "etix:60085572",
@@ -4727,7 +4727,7 @@
    "id": "etix:59021946",
    "venue": "Mississippi Studios",
    "title": "Port Velvet",
-   "support": "",
+   "support": "Lost Lander, Night Brunch",
    "date": "2027-01-29",
    "url": "https://www.etix.com/ticket/p/59021946/port-velvet-portland-mississippi-studios",
    "status": "on-sale",
@@ -5452,6 +5452,21 @@
    ]
   },
   {
+   "id": "etix:66400691",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-02-03",
+   "url": "https://www.etix.com/ticket/p/66400691/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/honeybear-216223",
    "venue": "The Get Down",
    "title": "Honeybear",
@@ -6131,6 +6146,21 @@
    "baseline": false
   },
   {
+   "id": "holocene:81389258",
+   "venue": "Holocene",
+   "title": "Essie and the Hum (single release show) // Chipped Nail Polish // Pillow Spiders",
+   "support": "",
+   "date": "2027-02-07",
+   "url": "https://www.etix.com/ticket/p/81389258/essie-and-the-hum-single-release-show-chipped-nail-polish-pillow-spiders-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-28T11:00:00-08:00",
+   "onsale": "2026-12-28T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14397904",
    "venue": "Jack London Revue",
    "title": "Kahil El'Zabar – Ethnic Heritage Ensemble – Black History Month Tour – EARLY SHOW",
@@ -6293,6 +6323,21 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T01:46:17+00:00",
+   "baseline": false
+  },
+  {
+   "id": "holocene:76095542",
+   "venue": "Holocene",
+   "title": "Myriads (single release show) // mealworm (EP release show) // Frecks",
+   "support": "",
+   "date": "2027-02-10",
+   "url": "https://www.etix.com/ticket/p/76095542/myriads-single-release-show-mealworm-ep-release-show-frecks-21-portland-holocene?partner_id=100",
+   "status": "",
+   "announced": "2026-12-28T11:00:00-08:00",
+   "onsale": "2026-12-28T11:00:00-08:00",
+   "source": "holocene",
+   "source_name": "Holocene",
+   "first_seen": "2026-12-28T22:22:24+00:00",
    "baseline": false
   },
   {
@@ -9145,6 +9190,21 @@
    "baseline": true
   },
   {
+   "id": "etix:57790809",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-03-03",
+   "url": "https://www.etix.com/ticket/p/57790809/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:38367820",
    "venue": "Alberta Rose Theatre",
    "title": "Biamp Portland Jazz Festival Presented by PDX Jazz Jazzmeia Horn",
@@ -9674,6 +9734,21 @@
    "source": "wonder",
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-11-22T06:31:14+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:52126048",
+   "venue": "Alberta Rose Theatre",
+   "title": "Antonio Rey – Flamenco Guitar Master",
+   "support": "",
+   "date": "2027-03-07",
+   "url": "https://www.etix.com/ticket/p/52126048/antonio-rey-flamenco-guitar-master-portland-alberta-rose-theatre",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-28T22:22:24+00:00",
    "baseline": false
   },
   {
@@ -13238,6 +13313,21 @@
    "baseline": true
   },
   {
+   "id": "etix:64173311",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-04-07",
+   "url": "https://www.etix.com/ticket/p/64173311/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14419534",
    "venue": "Star Theater",
    "title": "Horse Lords, Mariam Rezaei",
@@ -15031,6 +15121,21 @@
    "baseline": true
   },
   {
+   "id": "etix:74193877",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-05-05",
+   "url": "https://www.etix.com/ticket/p/74193877/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:62207956",
    "venue": "Arlene Schnitzer Concert Hall",
    "title": "The Wailin’ Jennys",
@@ -16182,6 +16287,21 @@
    "baseline": true
   },
   {
+   "id": "etix:46585670",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-06-02",
+   "url": "https://www.etix.com/ticket/p/46585670/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "crystal:13417",
    "venue": "Crystal Ballroom",
    "title": "An evening with They Might Be Giants",
@@ -16701,6 +16821,21 @@
    "baseline": true
   },
   {
+   "id": "etix:87482612",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-07-07",
+   "url": "https://www.etix.com/ticket/p/87482612/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15122593",
    "venue": "Jack London Revue",
    "title": "BURLY-Q REVUE",
@@ -16898,6 +17033,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:38297772",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-08-04",
+   "url": "https://www.etix.com/ticket/p/38297772/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15122523",
@@ -17108,6 +17258,21 @@
    "source": "ticketweb",
    "source_name": "Jack London Revue",
    "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:63022620",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-09-01",
+   "url": "https://www.etix.com/ticket/p/63022620/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
    "baseline": false
   },
   {
@@ -17363,6 +17528,21 @@
    "baseline": true
   },
   {
+   "id": "etix:49382480",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-10-06",
+   "url": "https://www.etix.com/ticket/p/49382480/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15122693",
    "venue": "Jack London Revue",
    "title": "BURLY-Q REVUE",
@@ -17468,6 +17648,21 @@
    "baseline": true
   },
   {
+   "id": "etix:42399812",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-11-03",
+   "url": "https://www.etix.com/ticket/p/42399812/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15122553",
    "venue": "Jack London Revue",
    "title": "BURLY-Q REVUE",
@@ -17543,6 +17738,21 @@
    "baseline": false
   },
   {
+   "id": "etix:86997137",
+   "venue": "Show Bar",
+   "title": "The People's Jam (FREE)",
+   "support": "",
+   "date": "2027-12-01",
+   "url": "https://www.etix.com/ticket/p/86997137/the-peoples-jam-free-portland-show-bar-at-revolution-hall",
+   "status": "not-on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-28T22:22:24+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15122643",
    "venue": "Jack London Revue",
    "title": "BURLY-Q REVUE",
@@ -17585,6 +17795,21 @@
    "source": "ticketweb",
    "source_name": "Jack London Revue",
    "first_seen": "2026-12-19T19:05:41+00:00",
+   "baseline": false
+  },
+  {
+   "id": "etix:57147742",
+   "venue": "Aladdin Theater",
+   "title": "TATAS for TOYS",
+   "support": "",
+   "date": "2027-12-17",
+   "url": "https://www.etix.com/ticket/p/57147742/tatas-for-toys-portland-aladdin-theater",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Aladdin Theater",
+   "first_seen": "2026-12-28T22:22:24+00:00",
    "baseline": false
   },
   {
