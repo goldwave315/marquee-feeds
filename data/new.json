@@ -1,8 +1,38 @@
 {
- "updated": "2026-12-28T01:00:03+00:00",
+ "updated": "2026-12-28T11:16:26+00:00",
  "window_days": 14,
- "count": 220,
+ "count": 218,
  "events": [
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1",
+   "venue": "Laurelthirst Public House",
+   "title": "Rhapsody in Red",
+   "support": "",
+   "date": "2026-12-30",
+   "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-28T11:16:26+00:00",
+   "baseline": false
+  },
+  {
+   "id": "laurelthirst:https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
+   "venue": "Laurelthirst Public House",
+   "title": "STRAGGLERS' JAM New Year's Eve Party",
+   "support": "",
+   "date": "2026-12-31",
+   "url": "https://laurelthirst.com/events/stragglers-jam-new-years-eve-party-5/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "laurelthirst",
+   "source_name": "Laurelthirst Public House",
+   "first_seen": "2026-12-28T11:16:26+00:00",
+   "baseline": false
+  },
   {
    "id": "songkick:43593481",
    "venue": "The Off Beat",
@@ -96,21 +126,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "OPEN MIC hosted by JOHNNY FRANCO",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://laurelthirst.com/events/open-mic-hosted-by-johnny-franco-69/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-26T09:49:19+00:00",
-   "baseline": false
-  },
-  {
    "id": "ticketweb:15141423",
    "venue": "Dante's",
    "title": "ARTHUR BUEZO followed by Sinferno Cabaret",
@@ -171,21 +186,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-3.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Freak Mountain Ramblers",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://laurelthirst.com/events/freak-mountain-ramblers-54/var/ri-3.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-25T10:21:30+00:00",
-   "baseline": false
-  },
-  {
    "id": "songkick:43592085",
    "venue": "Doug Fir Lounge",
    "title": "Forty Feet Tall",
@@ -215,21 +215,6 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-24T18:41:42+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Sleepy Lagoon",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://laurelthirst.com/events/sleepy-lagoon-11/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
   },
   {
@@ -2512,21 +2497,6 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T09:41:21+00:00",
-   "baseline": false
-  },
-  {
-   "id": "opendate:820278",
-   "venue": "Turn! Turn! Turn!",
-   "title": "The Grand Style Orchestra",
-   "support": "",
-   "date": "2026-12-27",
-   "url": "https://app.opendate.io/e/the-grand-style-orchestra-december-27-2026-820278",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-17T01:46:17+00:00",
    "baseline": false
   },
   {
