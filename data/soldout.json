@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-29T17:11:34+00:00",
+ "updated": "2026-12-29T23:30:10+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 19,
+ "count": 20,
  "events": [
+  {
+   "id": "etix:65714859",
+   "venue": "Revolution Hall",
+   "title": "SOLD OUT: THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+   "support": "plus The Aggrolites & Dead Bars",
+   "date": "2027-02-19",
+   "url": "https://www.etix.com/ticket/p/65714859/sold-outthe-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-29T23:30:10+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-29T23:30:10+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:69296420",
    "venue": "Mississippi Studios",

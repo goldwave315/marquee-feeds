@@ -1950,8 +1950,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2026-12-29T23:30:10+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2026-12-29T23:30:10+00:00",
+  "sold_out_baseline": false
  },
  "etix:83277371": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -11206,5 +11212,27 @@
  "ticketweb:15145933": {
   "first_seen": "2026-12-29T06:59:05+00:00",
   "baseline": true
+ },
+ "etix:84046129": {
+  "first_seen": "2026-12-29T23:30:10+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-29T23:30:10+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "ticketweb:15144393": {
+  "first_seen": "2026-12-29T23:30:10+00:00",
+  "baseline": false
+ },
+ "ticketweb:15149153": {
+  "first_seen": "2026-12-29T23:30:10+00:00",
+  "baseline": false
+ },
+ "ticketweb:15149773": {
+  "first_seen": "2026-12-29T23:30:10+00:00",
+  "baseline": false
  }
 }

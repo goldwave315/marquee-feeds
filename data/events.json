@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-29T17:11:34+00:00",
+ "updated": "2026-12-29T23:30:10+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 113,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "count": 114,
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Star Theater": {
    "ok": true,
-   "count": 47,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "count": 48,
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 106,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 33,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "count": 35,
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 8,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-29T17:11:34+00:00"
+   "checked": "2026-12-29T23:30:10+00:00"
   }
  },
  "events": [
@@ -414,7 +414,7 @@
   {
    "id": "ticketweb:15050813",
    "venue": "Dante's",
-   "title": "JERRY JOSEPH & THE JACKMORMONS",
+   "title": "JERRY JOSEPH & THE JACKMORMONS with Brooklyn Dell And The Revelators",
    "support": "",
    "date": "2026-12-31",
    "url": "https://www.danteslive.com/tm-event/jerry-joseph/",
@@ -1141,6 +1141,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15149153",
+   "venue": "Dante's",
+   "title": "SINFERNO CABARET",
+   "support": "",
+   "date": "2027-01-03",
+   "url": "https://www.danteslive.com/tm-event/sinferno-cabaret/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-29T23:30:10+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:57344181",
    "venue": "Holocene",
    "title": "The Hugs // Brites // Tradie",
@@ -1198,6 +1213,21 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-10T02:56:33+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15149773",
+   "venue": "Dante's",
+   "title": "KARAOKE FROM HELL",
+   "support": "",
+   "date": "2027-01-04",
+   "url": "https://www.danteslive.com/tm-event/karaoke-from-hell/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-29T23:30:10+00:00",
    "baseline": false
   },
   {
@@ -5232,6 +5262,21 @@
    "baseline": true
   },
   {
+   "id": "etix:84046129",
+   "venue": "Show Bar",
+   "title": "The Low Bar Chorale",
+   "support": "",
+   "date": "2027-02-02",
+   "url": "https://www.etix.com/ticket/p/84046129/the-low-bar-chorale-portland-show-bar-at-revolution-hall",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-12-29T23:30:10+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:84384147",
    "venue": "Aladdin Theater",
    "title": "Falco & Book Play Jerry Garcia",
@@ -5510,6 +5555,21 @@
    "source_name": "Roseland Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15144393",
+   "venue": "Star Theater",
+   "title": "Jordan T, Samory I",
+   "support": "Soul'd Out Presents",
+   "date": "2027-02-04",
+   "url": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-29T23:30:10+00:00",
+   "baseline": false
   },
   {
    "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/santi-tu-e-219960",
@@ -7303,17 +7363,29 @@
   {
    "id": "etix:65714859",
    "venue": "Revolution Hall",
-   "title": "THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
+   "title": "SOLD OUT: THE BOUNCING SOULS 'Born To Be Tour' with The Suicide Machines",
    "support": "plus The Aggrolites & Dead Bars",
    "date": "2027-02-19",
-   "url": "https://www.etix.com/ticket/p/65714859/the-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
-   "status": "on-sale",
+   "url": "https://www.etix.com/ticket/p/65714859/sold-outthe-bouncing-souls-born-to-be-tourwith-the-suicide-machines-portland-revolution-hall",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-29T23:30:10+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-29T23:30:10+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14364634",
