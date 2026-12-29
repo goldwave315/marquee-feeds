@@ -1,23 +1,8 @@
 {
- "updated": "2026-12-29T06:59:05+00:00",
+ "updated": "2026-12-29T17:11:34+00:00",
  "window_days": 14,
- "count": 228,
+ "count": 218,
  "events": [
-  {
-   "id": "rhp:https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
-   "venue": "Alberta Rose Theatre",
-   "title": "Queer Eye for the Magi – A Holigay Cabaret",
-   "support": "",
-   "date": "2026-12-28",
-   "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
-   "status": "off-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "rhp",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-29T06:59:05+00:00",
-   "baseline": false
-  },
   {
    "id": "etix:95676374",
    "venue": "Show Bar",
@@ -321,36 +306,6 @@
    "baseline": false
   },
   {
-   "id": "laurelthirst:https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
-   "venue": "Laurelthirst Public House",
-   "title": "Jeremy James Meyer / Adria Sharkey / Matt Mitchell / + friends",
-   "support": "",
-   "date": "2026-12-28",
-   "url": "https://laurelthirst.com/events/jeremy-james-meyer-adria-sharkey-friends/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-27T13:04:56+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Portland Country Underground",
-   "support": "",
-   "date": "2026-12-28",
-   "url": "https://laurelthirst.com/events/portland-country-underground-60/var/ri-1.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-27T13:04:56+00:00",
-   "baseline": false
-  },
-  {
    "id": "laurelthirst:https://laurelthirst.com/events/the-walkaways-extended/",
    "venue": "Laurelthirst Public House",
    "title": "The Walkaways [extended]",
@@ -363,21 +318,6 @@
    "source": "laurelthirst",
    "source_name": "Laurelthirst Public House",
    "first_seen": "2026-12-27T13:04:56+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:65524143",
-   "venue": "Alberta Rose Theatre",
-   "title": "Queer Eye for the Magi – A Holigay Cabaret – LIVE STREAM",
-   "support": "",
-   "date": "2026-12-28",
-   "url": "https://www.etix.com/ticket/p/65524143/queer-eye-for-the-magi-a-holigay-cabaret-live-stream-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-27T05:36:40+00:00",
    "baseline": false
   },
   {
@@ -407,21 +347,6 @@
    "onsale": null,
    "source": "ticketweb",
    "source_name": "Dante's",
-   "first_seen": "2026-12-26T01:06:59+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15121723",
-   "venue": "Jack London Revue",
-   "title": "BURLY-Q REVUE",
-   "support": "Soul'd Out Presents",
-   "date": "2027-01-10",
-   "url": "https://www.jacklondonrevue.com/tm-event/burly-q-revue-11/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
    "first_seen": "2026-12-26T01:06:59+00:00",
    "baseline": false
   },
@@ -2770,21 +2695,6 @@
    "baseline": false
   },
   {
-   "id": "opendate:820195",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Kaleb's Karaoke",
-   "support": "",
-   "date": "2026-12-28",
-   "url": "https://app.opendate.io/e/kaleb-s-karaoke-december-28-2026-820195",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-17T01:46:17+00:00",
-   "baseline": false
-  },
-  {
    "id": "opendate:820190",
    "venue": "Turn! Turn! Turn!",
    "title": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
@@ -3413,76 +3323,6 @@
    "status_history": [
     [
      "2026-12-16T08:29:57+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-18T19:44:00+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "ticketweb:15110013",
-   "venue": "Jack London Revue",
-   "title": "MATT MAYHALL / AARON ARNTZ",
-   "support": "Soul'd Out Presents",
-   "date": "2027-01-22",
-   "url": "https://www.jacklondonrevue.com/tm-event/matt-mayhall-aaron-arntz/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15103433",
-   "venue": "Star Theater",
-   "title": "SHABAKA",
-   "support": "Soul'd Out Presents:",
-   "date": "2027-04-13",
-   "url": "https://www.startheaterportland.com/tm-event/shabaka/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15103303",
-   "venue": "Jack London Revue",
-   "title": "GNOSS",
-   "support": "Soul'd Out Presents",
-   "date": "2027-04-17",
-   "url": "https://www.jacklondonrevue.com/tm-event/gnoss/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:49419145",
-   "venue": "Hawthorne Theatre",
-   "title": "TX2",
-   "support": "PINKNOISE, Chri$tian Gate$",
-   "date": "2027-06-05",
-   "url": "https://www.etix.com/ticket/p/49419145/tx2-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-15T15:23:37+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-15T15:23:37+00:00",
      "coming-soon"
     ],
     [
