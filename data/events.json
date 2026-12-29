@@ -1,160 +1,145 @@
 {
- "updated": "2026-12-28T22:22:24+00:00",
+ "updated": "2026-12-29T06:59:05+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 113,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Star Theater": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.startheaterportland.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-28T22:22:24+00:00"
+   "ok": true,
+   "count": 47,
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Jack London Revue": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.jacklondonrevue.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-28T22:22:24+00:00"
+   "ok": true,
+   "count": 107,
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 60,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Dante's": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.danteslive.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-28T22:22:24+00:00"
+   "ok": true,
+   "count": 34,
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 16,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "The Showdown": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.showdownpdx.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-28T22:22:24+00:00"
+   "ok": true,
+   "count": 47,
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 5,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 53,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "count": 54,
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 8,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-28T22:22:24+00:00"
+   "checked": "2026-12-29T06:59:05+00:00"
   }
  },
  "events": [
   {
-   "id": "ticketweb:14314854",
-   "venue": "The Showdown",
-   "title": "Casual Eddie",
-   "support": "TK & Landmark Saloon & Pickathon Present",
-   "date": "2026-12-27",
-   "url": "https://www.showdownpdx.com/tm-event/casual-eddie-10/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:75222391",
+   "id": "rhp:https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
    "venue": "Alberta Rose Theatre",
    "title": "Queer Eye for the Magi – A Holigay Cabaret",
    "support": "",
    "date": "2026-12-28",
-   "url": "https://www.etix.com/ticket/p/75222391/queer-eye-for-the-magi-a-holigay-cabaret-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-29T06:59:05+00:00",
+   "baseline": false
   },
   {
    "id": "etix:65524143",
@@ -474,7 +459,7 @@
   {
    "id": "ticketweb:14442404",
    "venue": "The Showdown",
-   "title": "Whiskey Wednesday with Intermediate Two-Step Lessons and Brooklyn Del and the Revelators and Special Guests",
+   "title": "Whiskey Wednesday with Beginner’s Waltz Lessons and Brooklyn Del and the Revelators and Special Guests",
    "support": "Landmark Saloon & Pickathon Presents",
    "date": "2026-12-30",
    "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
@@ -1293,7 +1278,7 @@
   {
    "id": "ticketweb:14972103",
    "venue": "Star Theater",
-   "title": "CHURCH OF HIVE",
+   "title": "CHURCH OF HIVE : DARK DANCE PARTY",
    "support": "HUNTER : PRESENTS",
    "date": "2027-01-03",
    "url": "https://www.startheaterportland.com/tm-event/church-of-hive-2/",
@@ -2286,7 +2271,7 @@
   {
    "id": "ticketweb:15124393",
    "venue": "The Showdown",
-   "title": "Square Dancing with Caller Andy Grummon and Probably Polly String Band",
+   "title": "Square Dancing with Caller Andy Grummon and Probably Polly String Band / Karaoke @ 9:30",
    "support": "Pickathon Presents",
    "date": "2027-01-11",
    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-andy-grummon-and-probably-polly-string-band-2/",
@@ -3280,7 +3265,7 @@
   {
    "id": "ticketweb:15070313",
    "venue": "The Showdown",
-   "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance",
+   "title": "Square Dancing with Caller Steph Noll and Big Chimney Barn Dance / KARAOKE @ 9:30",
    "support": "Pickathon Presents",
    "date": "2027-01-18",
    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-steph-noll-and-big-chimney-barn-dance/",
@@ -4182,6 +4167,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:14971843",
+   "venue": "Star Theater",
+   "title": "CHURCH OF HIVE",
+   "support": "HUNTER : PRESENTS",
+   "date": "2027-01-24",
+   "url": "https://www.startheaterportland.com/tm-event/church-of-hive/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Star Theater",
+   "first_seen": "2026-12-29T06:59:05+00:00",
+   "baseline": true
+  },
+  {
    "id": "ticketweb:15130903",
    "venue": "Star Theater",
    "title": "Lydia Lunch",
@@ -4244,7 +4244,7 @@
   {
    "id": "ticketweb:15124413",
    "venue": "The Showdown",
-   "title": "Square Dancing with Caller Amy Hofer and Old Time Highway",
+   "title": "Square Dancing with Caller Amy Hofer and Old Time Highway / KARAOKE @ 9:30",
    "support": "Pickathon Presents",
    "date": "2027-01-25",
    "url": "https://www.showdownpdx.com/tm-event/square-dancing-with-caller-amy-hofer-and-old-time-highway/",
@@ -7331,6 +7331,21 @@
    "baseline": false
   },
   {
+   "id": "asp:6b05d860793bda635d267952",
+   "venue": "Alberta Street Pub",
+   "title": "STEVE MIC AND THE HOLD TIGHTS",
+   "support": "",
+   "date": "2027-02-19",
+   "url": "https://www.albertastreetpub.com/music/2027/2/19/steve-mic-and-the-hold-tights",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-11-25T02:22:31+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:33865479",
    "venue": "Crystal Ballroom",
    "title": "Trampled by Turtles",
@@ -9488,6 +9503,21 @@
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-20T04:52:44+00:00",
    "baseline": false
+  },
+  {
+   "id": "ticketweb:15145933",
+   "venue": "Dante's",
+   "title": "TWERK DU SOLEIL 8",
+   "support": "",
+   "date": "2027-03-06",
+   "url": "https://www.danteslive.com/tm-event/twerk-du-soleil-8/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-29T06:59:05+00:00",
+   "baseline": true
   },
   {
    "id": "holocene:55502710",

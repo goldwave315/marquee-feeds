@@ -11188,5 +11188,23 @@
  "mcmenamins:279617": {
   "first_seen": "2026-12-28T22:22:24+00:00",
   "baseline": false
+ },
+ "ticketweb:14971843": {
+  "first_seen": "2026-12-29T06:59:05+00:00",
+  "baseline": true
+ },
+ "rhp:https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/": {
+  "first_seen": "2026-12-29T06:59:05+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-29T06:59:05+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "ticketweb:15145933": {
+  "first_seen": "2026-12-29T06:59:05+00:00",
+  "baseline": true
  }
 }

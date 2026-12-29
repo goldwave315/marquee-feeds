@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-28T22:22:24+00:00",
+ "updated": "2026-12-29T06:59:05+00:00",
  "window_days": 14,
- "count": 227,
+ "count": 228,
  "events": [
+  {
+   "id": "rhp:https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+   "venue": "Alberta Rose Theatre",
+   "title": "Queer Eye for the Magi – A Holigay Cabaret",
+   "support": "",
+   "date": "2026-12-28",
+   "url": "https://albertarosetheatre.com/event/queer-eye-for-the-magi-a-holigay-cabaret-3/alberta-rose-theatre/portland-oregon/",
+   "status": "off-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "rhp",
+   "source_name": "Alberta Rose Theatre",
+   "first_seen": "2026-12-29T06:59:05+00:00",
+   "baseline": false
+  },
   {
    "id": "etix:95676374",
    "venue": "Show Bar",
