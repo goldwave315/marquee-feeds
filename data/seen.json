@@ -11234,5 +11234,95 @@
  "ticketweb:15149773": {
   "first_seen": "2026-12-29T23:30:10+00:00",
   "baseline": false
+ },
+ "ticketweb:15151023": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "rhp:https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-30T06:10:01+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "ticketweb:15149853": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15149873": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150493": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151033": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150593": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151073": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150523": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151043": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150533": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151053": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150763": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151123": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150563": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151103": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150753": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15151093": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "ticketweb:15150513": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "swandive:6b345cf94ec0784eab927340": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
+ },
+ "songkick:43595556": {
+  "first_seen": "2026-12-30T06:10:01+00:00",
+  "baseline": false
  }
 }

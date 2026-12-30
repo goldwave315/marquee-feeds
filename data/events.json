@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-29T23:30:10+00:00",
+ "updated": "2026-12-30T06:10:01+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 114,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 48,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 106,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "count": 107,
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 51,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 58,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 35,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "count": 52,
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 15,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 8,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "count": 9,
+   "checked": "2026-12-30T06:10:01+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
-   "count": 100,
-   "checked": "2026-12-29T23:30:10+00:00"
+   "count": 101,
+   "checked": "2026-12-30T06:10:01+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-29T23:30:10+00:00"
+   "checked": "2026-12-30T06:10:01+00:00"
   }
  },
  "events": [
@@ -157,19 +157,19 @@
    "baseline": false
   },
   {
-   "id": "etix:45113716",
+   "id": "rhp:https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
    "venue": "Alberta Rose Theatre",
    "title": "Kat Edmonson",
    "support": "",
    "date": "2026-12-29",
-   "url": "https://www.etix.com/ticket/p/45113716/kat-edmonson-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6b07f4e24526292f759b5b0f",
@@ -777,6 +777,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15149853",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-01-01",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:77185808",
    "venue": "Holocene",
    "title": "Emo Nite at Holocene presented by Emo Nite LA",
@@ -926,6 +941,21 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-10T02:56:33+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15149873",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-01-02",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -1228,6 +1258,21 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-29T23:30:10+00:00",
+   "baseline": false
+  },
+  {
+   "id": "swandive:6b345cf94ec0784eab927340",
+   "venue": "Swan Dive",
+   "title": "Tony Horses + Brand New Companion + Big Top",
+   "support": "",
+   "date": "2027-01-04",
+   "url": "https://www.swandivepdx.com/events-2-1/tony-horses-brand-new-companion-big-top",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -1561,6 +1606,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15150493",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-01-08",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:15067903",
    "venue": "Dante's",
    "title": "WINTERFEST 2027 – DAY 1",
@@ -1742,6 +1802,21 @@
    "source": "asp",
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-10T18:00:15+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15151033",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-01-09",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-2/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -2601,6 +2676,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15150593",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-01-15",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-4/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14384404",
    "venue": "Dante's",
    "title": "MUSTARD PLUG with The Planet Smashers & The Venomous Pinks",
@@ -2826,6 +2916,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-12-17T01:46:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15151073",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-01-16",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-3/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15101693",
@@ -3370,7 +3475,7 @@
   {
    "id": "ticketweb:15110813",
    "venue": "Dante's",
-   "title": "MOUTHFEEL with Lexi Nevermind and Male Biter",
+   "title": "MOUTHFEEL with Lexi Nevermind, Tragic lovers, and Male Biter",
    "support": "",
    "date": "2027-01-21",
    "url": "https://www.danteslive.com/tm-event/mouthfeel-with-lexi-nevermind-and-male-biter/",
@@ -3530,6 +3635,21 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-12T18:00:33+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15150523",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-01-22",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-5/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -3790,6 +3910,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15151043",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-01-23",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-4/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:14422124",
@@ -4559,6 +4694,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15150533",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-01-29",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-6/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "ticketweb:14439204",
    "venue": "Dante's",
    "title": "TRHÄ with Saidan & Barbelith",
@@ -4840,6 +4990,21 @@
    "source": "ticketweb",
    "source_name": "Dante's",
    "first_seen": "2026-12-01T05:45:58+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15151053",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-01-30",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-5/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -5559,7 +5724,7 @@
   {
    "id": "ticketweb:15144393",
    "venue": "Star Theater",
-   "title": "Jordan T, Samory I",
+   "title": "Jordan T, Samory I, Trinity Soundz",
    "support": "Soul'd Out Presents",
    "date": "2027-02-04",
    "url": "https://www.startheaterportland.com/tm-event/jordan-t-samory-i/",
@@ -5629,6 +5794,21 @@
    "source": "etix",
    "source_name": "Alberta Rose Theatre",
    "first_seen": "2026-12-17T21:59:34+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15150763",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-02-05",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-7/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -5842,6 +6022,21 @@
    "source_name": "Crystal Ballroom",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15151123",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-02-06",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-6/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "ticketweb:15138033",
@@ -6545,6 +6740,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15150563",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-8/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "songkick:43592085",
    "venue": "Doug Fir Lounge",
    "title": "Forty Feet Tall",
@@ -6774,6 +6984,21 @@
    "baseline": false
   },
   {
+   "id": "ticketweb:15151103",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-02-13",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-7/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:45782678",
    "venue": "Holocene",
    "title": "Spend The Night Presents: Jacques Greene",
@@ -6906,6 +7131,21 @@
    "source": "holocene",
    "source_name": "Holocene",
    "first_seen": "2026-11-23T21:17:13+00:00",
+   "baseline": false
+  },
+  {
+   "id": "ticketweb:15151023",
+   "venue": "Jack London Revue",
+   "title": "IF U WERE MINE Valentines Party",
+   "support": "The UKREW Presents",
+   "date": "2027-02-14",
+   "url": "https://www.jacklondonrevue.com/tm-event/if-u-were-mine-valentines-party/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Jack London Revue",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
@@ -7301,6 +7541,21 @@
    "baseline": true
   },
   {
+   "id": "ticketweb:15150753",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-02-19",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-9/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:59524320",
    "venue": "Hawthorne Theatre",
    "title": "Bella Poarch Presents Picnic at the Cemetery Tour",
@@ -7506,6 +7761,21 @@
    "source_name": "Dante's",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15151093",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
+   "support": "",
+   "date": "2027-02-20",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-8/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "songkick:43549347",
@@ -8432,6 +8702,21 @@
    "source_name": "Dante's",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "ticketweb:15150513",
+   "venue": "Dante's",
+   "title": "HOTWAX disco~glam~metal~punk~hiphop",
+   "support": "",
+   "date": "2027-02-26",
+   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop-10/",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T06:10:01+00:00",
+   "baseline": false
   },
   {
    "id": "etix:97011831",
@@ -17161,6 +17446,23 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-10T02:56:33+00:00",
+   "baseline": false
+  },
+  {
+   "id": "songkick:43595556",
+   "venue": "Stumptown Music Hall - Or",
+   "title": "King Gizzard & The Lizard Wizard",
+   "support": "",
+   "date": "2027-08-19",
+   "url": "https://www.songkick.com/concerts/43595556-king-gizzard-and-the-lizard-wizard-at-stumptown-music-hall-or",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "songkick",
+   "tracked_artist": true,
+   "city": "Portland",
+   "source_name": "Songkick tracked artists",
+   "first_seen": "2026-12-30T06:10:01+00:00",
    "baseline": false
   },
   {
