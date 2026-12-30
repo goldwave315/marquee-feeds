@@ -11328,5 +11328,25 @@
  "ticketweb:15151063": {
   "first_seen": "2026-12-30T14:11:32+00:00",
   "baseline": false
+ },
+ "etix:68828085": {
+  "first_seen": "2026-12-30T21:17:30+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-30T21:17:30+00:00",
+    "on-sale"
+   ]
+  ]
+ },
+ "etix:31176809": {
+  "first_seen": "2026-12-30T21:17:30+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2026-12-30T21:17:30+00:00",
+    "on-sale"
+   ]
+  ]
  }
 }

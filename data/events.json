@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-30T14:11:32+00:00",
+ "updated": "2026-12-30T21:17:30+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 123,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "count": 125,
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 114,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Star Theater": {
-   "ok": true,
-   "count": 48,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "ok": false,
+   "error": "ReadTimeout: HTTPSConnectionPool(host='www.startheaterportland.com', port=443): Read timed out. (read timeout=30)",
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 106,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
-   "count": 51,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "count": 50,
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 57,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-30T14:11:32+00:00"
+   "checked": "2026-12-30T21:17:30+00:00"
   }
  },
  "events": [
@@ -811,12 +811,12 @@
   {
    "id": "crystal:13122",
    "venue": "Crystal Ballroom",
-   "title": "2nd Annual Dry January Fest",
+   "title": "NA Beverage Fest",
    "support": "",
    "date": "2027-01-02",
-   "url": "https://www.crystalballroompdx.com/events/273672-2nd-annual-dry-january-fest/",
+   "url": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
    "status": "",
-   "announced": "2026-12-22 16:00:26",
+   "announced": "2026-12-30 12:00:16",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -1229,21 +1229,6 @@
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-24T10:12:14+00:00",
    "baseline": false
-  },
-  {
-   "id": "crystal:13251",
-   "venue": "Crystal Ballroom",
-   "title": "Ninajirachi",
-   "support": "",
-   "date": "2027-01-05",
-   "url": "https://www.crystalballroompdx.com/events/279011-ninajirachi/",
-   "status": "",
-   "announced": "2026-10-31 01:37:05",
-   "onsale": null,
-   "source": "crystal",
-   "source_name": "Crystal Ballroom",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "ticketweb:14425984",
@@ -6712,6 +6697,21 @@
    "baseline": false
   },
   {
+   "id": "etix:68828085",
+   "venue": "Mississippi Studios",
+   "title": "Your Song: A Valentine’s Singalong Tribute to Elton John",
+   "support": "",
+   "date": "2027-02-12",
+   "url": "https://www.etix.com/ticket/p/68828085/your-songa-valentines-singalong-tribute-to-elton-john-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-30T21:17:30+00:00",
+   "baseline": false
+  },
+  {
    "id": "etix:59294158",
    "venue": "Polaris Hall",
    "title": "Ages and Ages",
@@ -6952,6 +6952,21 @@
    "source_name": "Mission Theater",
    "first_seen": "2026-11-24T16:14:17+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:31176809",
+   "venue": "Mississippi Studios",
+   "title": "Your Song: A Valentine’s Singalong Tribute to Elton John",
+   "support": "",
+   "date": "2027-02-13",
+   "url": "https://www.etix.com/ticket/p/31176809/your-songa-valentines-singalong-tribute-to-elton-john-portland-mississippi-studios",
+   "status": "on-sale",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-12-30T21:17:30+00:00",
+   "baseline": false
   },
   {
    "id": "etix:41286494",
