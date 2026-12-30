@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-30T06:10:01+00:00",
+ "updated": "2026-12-30T14:11:32+00:00",
  "window_days": 14,
- "count": 243,
+ "count": 225,
  "events": [
   {
-   "id": "rhp:https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
-   "venue": "Alberta Rose Theatre",
-   "title": "Kat Edmonson",
+   "id": "ticketweb:15151063",
+   "venue": "Dante's",
+   "title": "SMASH disco~glam~metal~punk-hiphop",
    "support": "",
-   "date": "2026-12-29",
-   "url": "https://albertarosetheatre.com/event/kat-edmonson/alberta-rose-theatre/portland-oregon/",
-   "status": "off-sale",
+   "date": "2027-02-27",
+   "url": "https://www.danteslive.com/tm-event/smash-discoglammetalpunk-hiphop-9/",
+   "status": "",
    "announced": null,
    "onsale": null,
-   "source": "rhp",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-30T06:10:01+00:00",
+   "source": "ticketweb",
+   "source_name": "Dante's",
+   "first_seen": "2026-12-30T14:11:32+00:00",
    "baseline": false
   },
   {
@@ -680,21 +680,6 @@
    "city": "Portland",
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-12-27T19:41:36+00:00",
-   "baseline": false
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/the-walkaways-extended/",
-   "venue": "Laurelthirst Public House",
-   "title": "The Walkaways [extended]",
-   "support": "",
-   "date": "2026-12-29",
-   "url": "https://laurelthirst.com/events/the-walkaways-extended/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-27T13:04:56+00:00",
    "baseline": false
   },
   {
@@ -3072,21 +3057,6 @@
    "baseline": false
   },
   {
-   "id": "opendate:820190",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Xmas Recital Featuring Jerry Xmas + Black Santa + Holly Jolly + The Little Drummer Boy + Sibster Winter",
-   "support": "",
-   "date": "2026-12-29",
-   "url": "https://app.opendate.io/e/xmas-recital-featuring-jerry-xmas-black-santa-holly-jolly-the-little-drummer-boy-sibster-winter-december-29-2026-820190",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-17T01:46:17+00:00",
-   "baseline": false
-  },
-  {
    "id": "opendate:820184",
    "venue": "Turn! Turn! Turn!",
    "title": "Grrrizzly (Oly) + Whisper Hiss + Piggy Bank + Splanx",
@@ -3437,276 +3407,6 @@
    "source_name": "Wonder Ballroom",
    "first_seen": "2026-12-16T19:25:52+00:00",
    "baseline": false
-  },
-  {
-   "id": "etix:79262213",
-   "venue": "Hawthorne Theatre",
-   "title": "Gimme Gimme Disco",
-   "support": "",
-   "date": "2027-01-29",
-   "url": "https://www.etix.com/ticket/p/79262213/gimme-gimme-disco-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:72999835",
-   "venue": "Holocene",
-   "title": "The Moth StorySLAM: LOVE HURTS",
-   "support": "",
-   "date": "2027-02-01",
-   "url": "https://www.etix.com/ticket/p/72999835/the-moth-storyslam-love-hurts-21-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-15T10:00:00-08:00",
-   "onsale": null,
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15118623",
-   "venue": "Dante's",
-   "title": "THE BRIEFS & THE DARTS with The Upkeeps",
-   "support": "",
-   "date": "2027-02-04",
-   "url": "https://www.danteslive.com/tm-event/the-briefs-with-the-darts-the-upkeeps/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15118763",
-   "venue": "Star Theater",
-   "title": "HAUNT ME with Midi Memory & Stare Away",
-   "support": "",
-   "date": "2027-02-07",
-   "url": "https://www.startheaterportland.com/tm-event/haunt-me-with-midi-memory-stare-away/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "mcmenamins:280987",
-   "venue": "White Eagle Saloon",
-   "title": "Chloe Gendrow, Cool Girl & the Cry Baby Tour",
-   "support": "",
-   "date": "2027-02-11",
-   "url": "https://www.mcmenamins.com/events/280987-chloe-gendrow-cool-girl-the-cry-baby-tour",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "White Eagle Saloon",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:90165747",
-   "venue": "Hawthorne Theatre",
-   "title": "Lady Radiator",
-   "support": "Lorraine, Brayton",
-   "date": "2027-02-24",
-   "url": "https://www.etix.com/ticket/p/90165747/lady-radiator-portland-hawthorne-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-16T08:29:57+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-17T21:59:34+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "etix:68579493",
-   "venue": "Mississippi Studios",
-   "title": "Bungalow Collect Presents Disco Rap: Disco Never Died Tour",
-   "support": "",
-   "date": "2027-03-13",
-   "url": "https://www.etix.com/ticket/p/68579493/bungalow-collect-presents-disco-rapdisco-never-died-tour-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:35075352",
-   "venue": "Mississippi Studios",
-   "title": "S. Carey",
-   "support": "Hrishikesh Hirway",
-   "date": "2027-03-18",
-   "url": "https://www.etix.com/ticket/p/35075352/scarey-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:46494886",
-   "venue": "Holocene",
-   "title": "Orca: Shed Tour",
-   "support": "lace",
-   "date": "2027-04-02",
-   "url": "https://www.etix.com/ticket/p/46494886/orca-shed-tour-w-lace-early-show-all-ages-portland-holocene?partner_id=100",
-   "status": "",
-   "announced": "2026-12-15T10:00:00-08:00",
-   "onsale": "2026-12-16T10:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/the-floozies-2-nights-4-8-4-9--217508",
-   "venue": "The Get Down",
-   "title": "The Floozies (Night 1)",
-   "support": "",
-   "date": "2027-04-08",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/the-floozies-2-nights-4-8-4-9--217508",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "mcmenamins:280996",
-   "venue": "Mission Theater",
-   "title": "Under The Rug",
-   "support": "",
-   "date": "2027-04-16",
-   "url": "https://www.mcmenamins.com/events/280996-under-the-rug",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "mcmenamins",
-   "source_name": "Mission Theater",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:78426380",
-   "venue": "Aladdin Theater",
-   "title": "Dara Ó Briain: Re:Creation",
-   "support": "",
-   "date": "2027-04-25",
-   "url": "https://www.etix.com/ticket/p/78426380/dara-%C3%B3-briainrecreation-portland-aladdin-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Aladdin Theater",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:91699194",
-   "venue": "Roseland Theater",
-   "title": "Mayday Parade",
-   "support": "Arm's Length, Taylor Acorn",
-   "date": "2027-04-29",
-   "url": "https://www.etix.com/ticket/p/91699194/mayday-parade-portland-roseland-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-16T08:29:57+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-16T19:25:52+00:00",
-     "on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "ticketweb:15113403",
-   "venue": "Dante's",
-   "title": "KORPIKLAANI with Trollfest & Nine Treasures",
-   "support": "",
-   "date": "2027-04-30",
-   "url": "https://www.danteslive.com/tm-event/korpiklaani-with-trollfest-nine-treasures/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:64332782",
-   "venue": "Alberta Rose Theatre",
-   "title": "Science on Tap – The Nature Record: a U.S. Assessment of Nature’s Benefits",
-   "support": "",
-   "date": "2027-05-26",
-   "url": "https://www.etix.com/ticket/p/64332782/science-on-tap-the-nature-recorda-usassessment-of-natures-benefits-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:58193328",
-   "venue": "Roseland Theater",
-   "title": "A Heartwell Ending",
-   "support": "",
-   "date": "2027-06-22",
-   "url": "https://www.etix.com/ticket/p/58193328/a-heartwell-ending-portland-roseland-theater",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-16T08:29:57+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-12-16T08:29:57+00:00",
-     "coming-soon"
-    ],
-    [
-     "2026-12-18T19:44:00+00:00",
-     "on-sale"
-    ]
-   ]
   }
  ]
 }
