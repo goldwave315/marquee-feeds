@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:17:30+00:00",
+ "updated": "2026-12-31T06:08:58+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
  "count": 20,
  "events": [
@@ -253,11 +253,11 @@
   {
    "id": "etix:95972752",
    "venue": "Revolution Hall",
-   "title": "SOLD OUT: The Disco Biscuits NYE",
+   "title": "The Disco Biscuits NYE",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
-   "status": "sold-out",
+   "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",

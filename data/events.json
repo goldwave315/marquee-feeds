@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-30T21:17:30+00:00",
+ "updated": "2026-12-31T06:08:58+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 125,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 114,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Star Theater": {
-   "ok": false,
-   "error": "ReadTimeout: HTTPSConnectionPool(host='www.startheaterportland.com', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-30T21:17:30+00:00"
+   "ok": true,
+   "count": 48,
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 106,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 36,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
-   "count": 57,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "count": 56,
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 45,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 2,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 54,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-30T21:17:30+00:00"
+   "checked": "2026-12-31T06:08:58+00:00"
   }
  },
  "events": [
@@ -202,19 +202,19 @@
    "baseline": false
   },
   {
-   "id": "etix:66141352",
+   "id": "rhp:https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
    "venue": "Roseland Theater",
    "title": "High On Fire",
    "support": "ZEKE",
    "date": "2026-12-30",
-   "url": "https://www.etix.com/ticket/p/66141352/high-on-fire-portland-roseland-theater",
-   "status": "on-sale",
+   "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2026-12-31T06:08:58+00:00",
+   "baseline": false
   },
   {
    "id": "etix:54491098",
@@ -223,13 +223,23 @@
    "support": "hosted by Mack Lee and Ally J Ward",
    "date": "2026-12-30",
    "url": "https://www.etix.com/ticket/p/54491098/hear-you-loud-queer-holiday-comedy-show-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-23T21:17:13+00:00",
-   "baseline": false
+   "baseline": false,
+   "status_history": [
+    [
+     "2026-11-23T21:17:13+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-31T06:08:58+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
    "id": "ticketweb:14442404",
@@ -474,33 +484,6 @@
    "baseline": true
   },
   {
-   "id": "etix:95972752",
-   "venue": "Revolution Hall",
-   "title": "SOLD OUT: The Disco Biscuits NYE",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
-   "status": "sold-out",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true,
-   "sold_out_seen": "2026-12-07T22:48:28+00:00",
-   "sold_out_baseline": false,
-   "status_history": [
-    [
-     "2026-11-22T06:48:51+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-07T22:48:28+00:00",
-     "sold-out"
-    ]
-   ]
-  },
-  {
    "id": "songkick:43404470",
    "venue": "Revolution Hall",
    "title": "The Disco Biscuits",
@@ -533,6 +516,33 @@
    "source_name": "Songkick tracked artists",
    "first_seen": "2026-11-22T08:27:12+00:00",
    "baseline": true
+  },
+  {
+   "id": "etix:95972752",
+   "venue": "Revolution Hall",
+   "title": "The Disco Biscuits NYE",
+   "support": "",
+   "date": "2026-12-31",
+   "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Revolution Hall + Show Bar",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-07T22:48:28+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-07T22:48:28+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "songkick:43412781",
@@ -629,10 +639,10 @@
   {
    "id": "opendate:817030",
    "venue": "Turn! Turn! Turn!",
-   "title": "Dirt Twins + Sad Horse + The Fur Coats + RLLRBLL",
+   "title": "Dirt Twins + The Gutters + The Fur Coats + RLLRBLL",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://app.opendate.io/e/dirt-twins-sad-horse-the-fur-coats-rllrbll-december-31-2026-817030",
+   "url": "https://app.opendate.io/e/dirt-twins-the-gutters-the-fur-coats-rllrbll-december-31-2026-817030",
    "status": "",
    "announced": null,
    "onsale": null,
@@ -816,7 +826,7 @@
    "date": "2027-01-02",
    "url": "https://www.crystalballroompdx.com/events/273672-na-beverage-fest/",
    "status": "",
-   "announced": "2026-12-30 12:00:16",
+   "announced": "2026-12-30 15:30:14",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
@@ -1999,33 +2009,18 @@
    "baseline": true
   },
   {
-   "id": "etix:33805811",
+   "id": "rhp:\n \n\t\t\t\t\t\t\tBallet of Lights: Sleeping Beauty in a Sparkling Show 1/10\t\t\t\t\t\t \n|2027-01-10",
    "venue": "Alberta Rose Theatre",
    "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
    "support": "",
    "date": "2027-01-10",
-   "url": "https://www.etix.com/ticket/p/33805811/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
+   "url": "https://albertarosetheatre.com/calendar/",
    "status": "on-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-17T09:41:21+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:82469454",
-   "venue": "Alberta Rose Theatre",
-   "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show 1/10",
-   "support": "",
-   "date": "2027-01-10",
-   "url": "https://www.etix.com/ticket/p/82469454/ballet-of-lightssleeping-beauty-in-a-sparkling-show-portland-alberta-rose-theatre",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-12-17T09:41:21+00:00",
+   "first_seen": "2026-12-31T06:08:58+00:00",
    "baseline": false
   },
   {
