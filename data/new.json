@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T14:24:16+00:00",
+ "updated": "2026-12-31T21:21:31+00:00",
  "window_days": 14,
- "count": 194,
+ "count": 192,
  "events": [
   {
    "id": "rhp:\n \n\t\t\t\t\t\t\tBallet of Lights: Sleeping Beauty in a Sparkling Show 1/10\t\t\t\t\t\t \n|2027-01-10",
@@ -2889,36 +2889,6 @@
    "source": "getdown",
    "source_name": "The Get Down",
    "first_seen": "2026-12-17T21:59:34+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15114903",
-   "venue": "Dante's",
-   "title": "ANGELMAKER with Mental Cruelty, Netherwalker, & Thus Spoke Zarathustra",
-   "support": "",
-   "date": "2027-03-05",
-   "url": "https://www.danteslive.com/tm-event/angelmaker-with-mental-cruelty-netherwalker-thus-spoke-zarathustra/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-17T17:53:48+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15121223",
-   "venue": "Star Theater",
-   "title": "UNTO OTHERS with Pallbearer, & Wayfarer",
-   "support": "",
-   "date": "2027-05-16",
-   "url": "https://www.startheaterportland.com/tm-event/unto-others-with-pallbearer-wayfarer-saidan/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Star Theater",
-   "first_seen": "2026-12-17T17:53:48+00:00",
    "baseline": false
   }
  ]
