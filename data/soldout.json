@@ -1,8 +1,35 @@
 {
- "updated": "2026-12-31T06:08:58+00:00",
+ "updated": "2026-12-31T14:24:16+00:00",
  "note": "sold_out_seen is the first scraper run (every 3 hours) that saw the show sold out. sold_out_baseline true means it was already sold out when first seen, so the real date is earlier.",
- "count": 20,
+ "count": 21,
  "events": [
+  {
+   "id": "etix:49920507",
+   "venue": "Polaris Hall",
+   "title": "New Year's Eve with DJ Anjali and The Incredible Kid",
+   "support": "",
+   "date": "2026-12-31",
+   "url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
+   "status": "sold-out",
+   "announced": null,
+   "onsale": null,
+   "source": "etix",
+   "source_name": "Mississippi Studios + Polaris Hall",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true,
+   "sold_out_seen": "2026-12-31T14:24:16+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-31T14:24:16+00:00",
+     "sold-out"
+    ]
+   ]
+  },
   {
    "id": "etix:65714859",
    "venue": "Revolution Hall",
@@ -257,7 +284,7 @@
    "support": "",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
-   "status": "",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",

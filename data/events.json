@@ -1,161 +1,131 @@
 {
- "updated": "2026-12-31T06:08:58+00:00",
+ "updated": "2026-12-31T14:24:16+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 125,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 114,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 113,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 48,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Jack London Revue": {
    "ok": true,
-   "count": 106,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 105,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Roseland Theater": {
    "ok": true,
-   "count": 36,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 35,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 56,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 45,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 44,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
-   "count": 2,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 1,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 54,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "count": 50,
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-31T06:08:58+00:00"
+   "checked": "2026-12-31T14:24:16+00:00"
   }
  },
  "events": [
-  {
-   "id": "asp:6b07f4e24526292f759b5b0f",
-   "venue": "Alberta Street Pub",
-   "title": "Bridgetown Trivia on the Heated Patio!",
-   "support": "",
-   "date": "2026-12-29",
-   "url": "https://www.albertastreetpub.com/music/2023/3/13/bridgetown-trivia-on-the-heated-patio-6cwzx-dg47h-78jwb-2lt32-azz6n-gd4lz-rd6wg-6ghnc-653hl-dnb5c-42dcy-r6ztl-37cda-7ljxc-fwzrf-73ywh-cx3r9-ntcsl-e9nfn",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "asp:6b07f4ff15471c5218570b71",
-   "venue": "Alberta Street Pub",
-   "title": "JASON TATE & THE SURLY UNCLES",
-   "support": "",
-   "date": "2026-12-29",
-   "url": "https://www.albertastreetpub.com/music/2026/12/29/jason-tate-amp-the-surly-uncles",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-11-26T18:58:29+00:00",
-   "baseline": false
-  },
   {
    "id": "asp:6b07f5e2c9d7ab41d824a177",
    "venue": "Alberta Street Pub",
@@ -170,91 +140,6 @@
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-11-26T18:58:29+00:00",
    "baseline": false
-  },
-  {
-   "id": "ticketweb:14394134",
-   "venue": "Jack London Revue",
-   "title": "JERRY JOSEPH & THE JACKMORMONS",
-   "support": "Jack London Revue and Soul'd Out Present",
-   "date": "2026-12-30",
-   "url": "https://www.jacklondonrevue.com/tm-event/jerry-joseph/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Jack London Revue",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "laurelthirst:https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1",
-   "venue": "Laurelthirst Public House",
-   "title": "Rhapsody in Red",
-   "support": "",
-   "date": "2026-12-30",
-   "url": "https://laurelthirst.com/events/rhapsody-in-red-26/var/ri-2.l-L1",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "laurelthirst",
-   "source_name": "Laurelthirst Public House",
-   "first_seen": "2026-12-28T11:16:26+00:00",
-   "baseline": false
-  },
-  {
-   "id": "rhp:https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
-   "venue": "Roseland Theater",
-   "title": "High On Fire",
-   "support": "ZEKE",
-   "date": "2026-12-30",
-   "url": "https://roselandpdx.com/event/high-on-fire/roseland-theater/portland-oregon/",
-   "status": "off-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "rhp",
-   "source_name": "Roseland Theater",
-   "first_seen": "2026-12-31T06:08:58+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:54491098",
-   "venue": "Show Bar",
-   "title": "Hear You Loud & Queer Holiday Comedy Show",
-   "support": "hosted by Mack Lee and Ally J Ward",
-   "date": "2026-12-30",
-   "url": "https://www.etix.com/ticket/p/54491098/hear-you-loud-queer-holiday-comedy-show-portland-show-bar-at-revolution-hall",
-   "status": "not-on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-23T21:17:13+00:00",
-   "baseline": false,
-   "status_history": [
-    [
-     "2026-11-23T21:17:13+00:00",
-     "on-sale"
-    ],
-    [
-     "2026-12-31T06:08:58+00:00",
-     "not-on-sale"
-    ]
-   ]
-  },
-  {
-   "id": "ticketweb:14442404",
-   "venue": "The Showdown",
-   "title": "Whiskey Wednesday with Beginner’s Waltz Lessons and Brooklyn Del and the Revelators and Special Guests",
-   "support": "Landmark Saloon & Pickathon Presents",
-   "date": "2026-12-30",
-   "url": "https://www.showdownpdx.com/tm-event/whiskey-wednesday-with-intermediate-two-step-lessons-and-brooklyn-del-and-the-revelators-and-special-guests/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "etix:40559385",
@@ -475,13 +360,25 @@
    "support": "",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/49920507/new-years-eve-with-dj-anjali-and-the-incredible-kid-portland-polaris-hall",
-   "status": "on-sale",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Mississippi Studios + Polaris Hall",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2026-12-31T14:24:16+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2026-12-31T14:24:16+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "songkick:43404470",
@@ -524,7 +421,7 @@
    "support": "",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/95972752/the-disco-biscuits-nye-portland-revolution-hall",
-   "status": "",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
