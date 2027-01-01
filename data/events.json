@@ -1,129 +1,129 @@
 {
- "updated": "2027-01-01T17:19:45+00:00",
+ "updated": "2027-01-01T23:31:51+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 123,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 111,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 103,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 58,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 0,
-   "checked": "2027-01-01T17:19:45+00:00",
+   "checked": "2027-01-01T23:31:51+00:00",
    "note": "returned no shows; kept the previous list"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 50,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 34,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 55,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 52,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 13,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 43,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 43,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 6,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 54,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "count": 49,
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Swan Dive": {
    "ok": true,
-   "count": 9,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "count": 8,
+   "checked": "2027-01-01T23:31:51+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 97,
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2027-01-01T17:19:45+00:00"
+   "checked": "2027-01-01T23:31:51+00:00"
   }
  },
  "events": [
@@ -156,21 +156,6 @@
    "source_name": "Pioneer Courthouse Square",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
-  },
-  {
-   "id": "swandive:6b25f00dca834d026765cd46",
-   "venue": "Swan Dive",
-   "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-12-19T09:05:29+00:00",
-   "baseline": false
   },
   {
    "id": "asp:6b19ab99cd1170721e3de5d5",
@@ -6611,7 +6596,7 @@
    "support": "with Megan Falley, the Goosebump Orchestra, and extremely special guests",
    "date": "2027-02-15",
    "url": "https://www.etix.com/ticket/p/41119896/andrea-gibsons-love-letter-from-the-afterlife-portland-revolution-hall",
-   "status": "",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
