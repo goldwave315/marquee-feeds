@@ -1734,6 +1734,10 @@
    [
     "2026-12-07T22:48:28+00:00",
     "sold-out"
+   ],
+   [
+    "2027-01-01T06:43:52+00:00",
+    "on-sale"
    ]
   ],
   "sold_out_seen": "2026-12-07T22:48:28+00:00",
@@ -1746,8 +1750,14 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2027-01-01T06:43:52+00:00",
+    "sold-out"
    ]
-  ]
+  ],
+  "sold_out_seen": "2027-01-01T06:43:52+00:00",
+  "sold_out_baseline": false
  },
  "etix:55578509": {
   "first_seen": "2026-11-22T06:28:27+00:00",
@@ -2696,6 +2706,10 @@
    [
     "2026-11-22T06:48:51+00:00",
     "on-sale"
+   ],
+   [
+    "2027-01-01T06:43:52+00:00",
+    "not-on-sale"
    ]
   ]
  },
@@ -11376,6 +11390,40 @@
    [
     "2026-12-31T06:08:58+00:00",
     "on-sale"
+   ]
+  ]
+ },
+ "crystal:13697": {
+  "first_seen": "2027-01-01T06:43:52+00:00",
+  "baseline": false
+ },
+ "rhp:https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/": {
+  "first_seen": "2027-01-01T06:43:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2027-01-01T06:43:52+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/": {
+  "first_seen": "2027-01-01T06:43:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2027-01-01T06:43:52+00:00",
+    "off-sale"
+   ]
+  ]
+ },
+ "rhp:https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/": {
+  "first_seen": "2027-01-01T06:43:52+00:00",
+  "baseline": false,
+  "status_history": [
+   [
+    "2027-01-01T06:43:52+00:00",
+    "off-sale"
    ]
   ]
  }

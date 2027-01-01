@@ -1,131 +1,146 @@
 {
- "updated": "2026-12-31T21:21:31+00:00",
+ "updated": "2027-01-01T06:43:52+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
    "count": 125,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
    "count": 113,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 79,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 48,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 105,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Holocene": {
    "ok": true,
    "count": 59,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Edgefield": {
    "ok": true,
    "count": 3,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Crystal Ballroom": {
    "ok": true,
-   "count": 50,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "count": 51,
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 35,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 41,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 56,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Dante's": {
    "ok": true,
    "count": 53,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 14,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 46,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "The Showdown": {
    "ok": true,
    "count": 44,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Laurelthirst Public House": {
    "ok": true,
    "count": 1,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
-   "count": 49,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "count": 54,
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
    "count": 101,
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2026-12-31T21:21:31+00:00"
+   "checked": "2027-01-01T06:43:52+00:00"
   }
  },
  "events": [
+  {
+   "id": "asp:6b07f5e2c9d7ab41d824a177",
+   "venue": "Alberta Street Pub",
+   "title": "PDX SMOKE Wednesday Night Cigar Social - Featuring Tahirah Memory",
+   "support": "",
+   "date": "2026-12-30",
+   "url": "https://www.albertastreetpub.com/music/2023/10/18/wednesday-night-social-fkf88-mke97-4227c-l64xx-gss68-cjzan-8lsw3-nbgjn-yr6pm-6kblr-ff6b5-lsmb9-hkw2h-f5mft-hfbdc-nddag-sg2pm-ylbtn-7mp5t-b64gk-lwx2r-6dg2k-c9mfs-wkm42-fl72d",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "asp",
+   "source_name": "Alberta Street Pub",
+   "first_seen": "2026-11-26T18:58:29+00:00",
+   "baseline": false
+  },
   {
    "id": "etix:40559385",
    "venue": "Aladdin Theater",
@@ -133,28 +148,38 @@
    "support": "Toody Cole and Her Band, Johnny Franco and his real Brother Dom",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/40559385/jenny-dont-and-the-spurs-cowboy-prom-nye-2026-portland-aladdin-theater",
-   "status": "on-sale",
+   "status": "not-on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2027-01-01T06:43:52+00:00",
+     "not-on-sale"
+    ]
+   ]
   },
   {
-   "id": "etix:70875736",
+   "id": "rhp:https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
    "venue": "Alberta Rose Theatre",
    "title": "Glitterfox with special guests Camp Crush – New Year’s Eve",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/70875736/glitterfox-with-special-guests-camp-crush-new-years-eve-portland-alberta-rose-theatre",
-   "status": "on-sale",
+   "url": "https://albertarosetheatre.com/event/glitterfox-with-special-guests-camp-crush-new-years-eve/alberta-rose-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Alberta Rose Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2027-01-01T06:43:52+00:00",
+   "baseline": false
   },
   {
    "id": "asp:6b1a254ba945b217b648f0e0",
@@ -202,19 +227,19 @@
    "baseline": true
   },
   {
-   "id": "etix:78504675",
+   "id": "rhp:https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
    "venue": "Hawthorne Theatre",
    "title": "Blade Rave",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/78504675/blade-rave-portland-hawthorne-theatre",
-   "status": "on-sale",
+   "url": "https://hawthornetheatre.com/event/blade-rave-4/hawthorne-theatre/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Hawthorne Theatre",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2027-01-01T06:43:52+00:00",
+   "baseline": false
   },
   {
    "id": "holocene:67735162",
@@ -222,7 +247,7 @@
    "title": "NEW YEAR, NEW DIVA: NYE DISCO SPA",
    "support": "",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/67735162/new-year-new-diva-nye-disco-spa-21-portland-holocene?partner_id=100",
+   "url": "https://www.holocene.org/calendar",
    "status": "",
    "announced": "2026-11-23T10:00:00-08:00",
    "onsale": "2026-11-23T10:00:00-08:00",
@@ -298,7 +323,7 @@
    "support": "OGRE, The Apricots",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/80232497/the-macks-portland-mississippi-studios",
-   "status": "on-sale",
+   "status": "",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -372,7 +397,7 @@
    "support": "",
    "date": "2026-12-31",
    "url": "https://www.etix.com/ticket/p/95972752/sold-outthe-disco-biscuits-nye-portland-revolution-hall",
-   "status": "sold-out",
+   "status": "on-sale",
    "announced": null,
    "onsale": null,
    "source": "etix",
@@ -389,6 +414,10 @@
     [
      "2026-12-07T22:48:28+00:00",
      "sold-out"
+    ],
+    [
+     "2027-01-01T06:43:52+00:00",
+     "on-sale"
     ]
    ]
   },
@@ -444,34 +473,46 @@
    "baseline": true
   },
   {
-   "id": "etix:50811774",
+   "id": "rhp:https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
    "venue": "Roseland Theater",
    "title": "The Bridge City Sinners",
    "support": "Riley Downing, Roselit Bone",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/50811774/the-bridge-city-sinners-portland-roseland-theater",
-   "status": "on-sale",
+   "url": "https://roselandpdx.com/event/the-bridge-city-sinners/roseland-theater/portland-oregon/",
+   "status": "off-sale",
    "announced": null,
    "onsale": null,
-   "source": "etix",
+   "source": "rhp",
    "source_name": "Roseland Theater",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
+   "first_seen": "2027-01-01T06:43:52+00:00",
+   "baseline": false
   },
   {
    "id": "etix:38743141",
    "venue": "Show Bar",
-   "title": "NONBINARY GIRLFRIEND",
+   "title": "SOLD OUT: NONBINARY GIRLFRIEND",
    "support": "One Hundred Billionths Of A Second, girlgoyle",
    "date": "2026-12-31",
-   "url": "https://www.etix.com/ticket/p/38743141/nonbinary-girlfriend-portland-show-bar-at-revolution-hall",
-   "status": "on-sale",
+   "url": "https://www.etix.com/ticket/p/38743141/sold-outnonbinary-girlfriend-portland-show-bar-at-revolution-hall",
+   "status": "sold-out",
    "announced": null,
    "onsale": null,
    "source": "etix",
    "source_name": "Revolution Hall + Show Bar",
    "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
+   "baseline": true,
+   "sold_out_seen": "2027-01-01T06:43:52+00:00",
+   "sold_out_baseline": false,
+   "status_history": [
+    [
+     "2026-11-22T06:48:51+00:00",
+     "on-sale"
+    ],
+    [
+     "2027-01-01T06:43:52+00:00",
+     "sold-out"
+    ]
+   ]
   },
   {
    "id": "ticketweb:15085803",
@@ -5154,6 +5195,21 @@
    "baseline": true
   },
   {
+   "id": "crystal:13697",
+   "venue": "Crystal Ballroom",
+   "title": "100% Green Crab x Fisher Poets",
+   "support": "",
+   "date": "2027-02-02",
+   "url": "https://www.crystalballroompdx.com/events/281142-100-green-crab-x-fisher-poets/",
+   "status": "",
+   "announced": "2026-12-31 16:30:16",
+   "onsale": null,
+   "source": "crystal",
+   "source_name": "Crystal Ballroom",
+   "first_seen": "2027-01-01T06:43:52+00:00",
+   "baseline": false
+  },
+  {
    "id": "holocene:47171298",
    "venue": "Holocene",
    "title": "Tony Jupiter",
@@ -6015,7 +6071,7 @@
    "date": "2027-02-07",
    "url": "https://www.crystalballroompdx.com/events/281017-crystal-blocks-113th-birthday-bash/",
    "status": "",
-   "announced": "2026-12-18 16:22:50",
+   "announced": "2026-12-31 13:30:14",
    "onsale": null,
    "source": "crystal",
    "source_name": "Crystal Ballroom",
