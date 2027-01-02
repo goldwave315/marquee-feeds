@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T23:31:51+00:00",
+ "updated": "2027-01-02T05:59:09+00:00",
  "window_days": 14,
- "count": 177,
+ "count": 176,
  "events": [
   {
    "id": "laurelthirst:https://laurelthirst.com/events/ashley-seaton-tk-swing-all-stars-8/var/ri-1.l-L1",
@@ -2515,6 +2515,21 @@
    "baseline": false
   },
   {
+   "id": "swandive:6b25f00dca834d026765cd46",
+   "venue": "Swan Dive",
+   "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
+   "support": "",
+   "date": "2026-12-31",
+   "url": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "swandive",
+   "source_name": "Swan Dive",
+   "first_seen": "2026-12-19T09:05:29+00:00",
+   "baseline": false
+  },
+  {
    "id": "swandive:6b25f1810720aa07a2d2e8cf",
    "venue": "Swan Dive",
    "title": "Aurochs + Orange Vanilla + Summon Mystik Dan",
@@ -2634,36 +2649,6 @@
    "source": "swandive",
    "source_name": "Swan Dive",
    "first_seen": "2026-12-19T09:05:29+00:00",
-   "baseline": false
-  },
-  {
-   "id": "opendate:821608",
-   "venue": "Turn! Turn! Turn!",
-   "title": "Soft Cheese + Frog Lake + Harrison Rapp",
-   "support": "",
-   "date": "2027-01-14",
-   "url": "https://app.opendate.io/e/soft-cheese-frog-lake-harrison-rapp-january-14-2027-821608",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "opendate",
-   "source_name": "Turn! Turn! Turn!",
-   "first_seen": "2026-12-19T00:26:30+00:00",
-   "baseline": false
-  },
-  {
-   "id": "ticketweb:15118673",
-   "venue": "Dante's",
-   "title": "JASON JOSHUA with special guest",
-   "support": "",
-   "date": "2027-03-12",
-   "url": "https://www.danteslive.com/tm-event/jason-joshua-with-special-guest/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-19T00:26:30+00:00",
    "baseline": false
   }
  ]
