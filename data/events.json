@@ -1,177 +1,132 @@
 {
- "updated": "2027-01-02T05:59:09+00:00",
+ "updated": "2027-01-02T13:34:23+00:00",
  "note": "first_seen is when this scraper first saw the show. Shows marked baseline were already listed when the scraper first read that venue, so they are not news.",
  "sources": {
   "Mississippi Studios + Polaris Hall": {
    "ok": true,
-   "count": 123,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 122,
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Revolution Hall + Show Bar": {
    "ok": true,
-   "count": 111,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 110,
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Aladdin Theater": {
    "ok": true,
    "count": 78,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Star Theater": {
    "ok": true,
    "count": 47,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Jack London Revue": {
    "ok": true,
    "count": 103,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "The Get Down": {
    "ok": true,
    "count": 25,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Wonder Ballroom": {
    "ok": true,
    "count": 29,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Holocene": {
    "ok": true,
-   "count": 58,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 57,
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Pioneer Courthouse Square": {
    "ok": true,
    "count": 0,
-   "checked": "2027-01-02T05:59:09+00:00",
+   "checked": "2027-01-02T13:34:23+00:00",
    "note": "returned no shows; kept the previous list"
   },
   "Edgefield": {
-   "ok": true,
-   "count": 3,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Crystal Ballroom": {
-   "ok": true,
-   "count": 50,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "ok": false,
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Roseland Theater": {
    "ok": true,
    "count": 34,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Hawthorne Theatre": {
    "ok": true,
    "count": 40,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Alberta Rose Theatre": {
    "ok": true,
    "count": 55,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Dante's": {
    "ok": true,
-   "count": 52,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 51,
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Turn! Turn! Turn!": {
    "ok": true,
    "count": 13,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "White Eagle Saloon": {
    "ok": true,
    "count": 43,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Mission Theater": {
    "ok": true,
    "count": 45,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "The Showdown": {
    "ok": true,
-   "count": 43,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 42,
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Laurelthirst Public House": {
-   "ok": true,
-   "count": 6,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "ok": false,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='laurelthirst.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='laurelthirst.com', port=443) at 0x7ff145e76d50>, 'Connection to laurelthirst.com timed out. (connect timeout=30)'))",
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Alberta Street Pub": {
    "ok": true,
    "count": 54,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Swan Dive": {
    "ok": true,
    "count": 9,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   },
   "Songkick tracked artists": {
    "ok": true,
-   "count": 97,
-   "checked": "2027-01-02T05:59:09+00:00"
+   "count": 96,
+   "checked": "2027-01-02T13:34:23+00:00"
   }
  },
  "watch": {
   "Doug Fir Lounge website": {
    "up": true,
    "url": "https://www.dougfirlounge.com/",
-   "checked": "2027-01-02T05:59:09+00:00"
+   "checked": "2027-01-02T13:34:23+00:00"
   }
  },
  "events": [
-  {
-   "id": "asp:6b1a254ba945b217b648f0e0",
-   "venue": "Alberta Street Pub",
-   "title": "SUITS, SIPS & SLOW JAMS",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.albertastreetpub.com/music/2026/12/9/suits-sips-amp-slow-jams-with-dj-og-one",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "asp",
-   "source_name": "Alberta Street Pub",
-   "first_seen": "2026-12-10T18:00:15+00:00",
-   "baseline": false
-  },
-  {
-   "id": "square:22987",
-   "venue": "Pioneer Courthouse Square",
-   "title": "NEW YEAR’S EVE DOWNTOWN PRESENTED BY BOEING",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.thesquarepdx.org/event/new-years-eve-downtown-presented-by-boeing-live-drones-dancing-and-fun-in-the-square/",
-   "status": "",
-   "announced": "2026-11-13 15:52:36",
-   "onsale": null,
-   "source": "square",
-   "source_name": "Pioneer Courthouse Square",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "swandive:6b25f00dca834d026765cd46",
-   "venue": "Swan Dive",
-   "title": "New Years Sleaze w/ The Stronks + Pacific Monkeys + LSD Sound System",
-   "support": "",
-   "date": "2026-12-31",
-   "url": "https://www.swandivepdx.com/events-2-1/new-years-sleaze-w-the-stronks-pacific-monkeys-lsd-sound-system",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "swandive",
-   "source_name": "Swan Dive",
-   "first_seen": "2026-12-19T09:05:29+00:00",
-   "baseline": false
-  },
   {
    "id": "asp:6b19ab99cd1170721e3de5d5",
    "venue": "Alberta Street Pub",
@@ -186,113 +141,6 @@
    "source_name": "Alberta Street Pub",
    "first_seen": "2026-12-10T02:56:33+00:00",
    "baseline": false
-  },
-  {
-   "id": "ticketweb:15149853",
-   "venue": "Dante's",
-   "title": "HOTWAX disco~glam~metal~punk~hiphop",
-   "support": "",
-   "date": "2027-01-01",
-   "url": "https://www.danteslive.com/tm-event/hotwax-discoglammetalpunkhiphop/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "Dante's",
-   "first_seen": "2026-12-30T06:10:01+00:00",
-   "baseline": false
-  },
-  {
-   "id": "holocene:77185808",
-   "venue": "Holocene",
-   "title": "Emo Nite at Holocene presented by Emo Nite LA",
-   "support": "",
-   "date": "2027-01-01",
-   "url": "https://www.holocene.org/calendar",
-   "status": "",
-   "announced": "2026-12-08T10:00:00-08:00",
-   "onsale": "2026-12-08T11:00:00-08:00",
-   "source": "holocene",
-   "source_name": "Holocene",
-   "first_seen": "2026-12-08T23:30:16+00:00",
-   "baseline": false
-  },
-  {
-   "id": "etix:50265931",
-   "venue": "Mississippi Studios",
-   "title": "Tezeta Band",
-   "support": "The Get Tight!",
-   "date": "2027-01-01",
-   "url": "https://www.etix.com/ticket/p/50265931/tezeta-band-portland-mississippi-studios",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Mississippi Studios + Polaris Hall",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "etix:55578509",
-   "venue": "Revolution Hall",
-   "title": "The Disco Biscuits",
-   "support": "",
-   "date": "2027-01-01",
-   "url": "https://www.etix.com/ticket/p/55578509/the-disco-biscuits-portland-revolution-hall",
-   "status": "on-sale",
-   "announced": null,
-   "onsale": null,
-   "source": "etix",
-   "source_name": "Revolution Hall + Show Bar",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "songkick:43404471",
-   "venue": "Revolution Hall",
-   "title": "The Disco Biscuits",
-   "support": "",
-   "date": "2027-01-01",
-   "url": "https://www.songkick.com/concerts/43404471-disco-biscuits-at-revolution-hall",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "songkick",
-   "tracked_artist": true,
-   "city": "Portland",
-   "source_name": "Songkick tracked artists",
-   "first_seen": "2026-11-22T08:27:12+00:00",
-   "baseline": true
-  },
-  {
-   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/dj-brownie-of-the-disco-biscuits--215105",
-   "venue": "The Get Down",
-   "title": "DJ Brownie (of The Disco Biscuits)",
-   "support": "",
-   "date": "2027-01-01",
-   "url": "https://www.tixr.com/groups/thegetdownpdx/events/dj-brownie-of-the-disco-biscuits--215105",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "getdown",
-   "source_name": "The Get Down",
-   "first_seen": "2026-11-22T06:28:27+00:00",
-   "baseline": true
-  },
-  {
-   "id": "ticketweb:14383144",
-   "venue": "The Showdown",
-   "title": "JERRY JOSEPH & THE JACKMORMONS with Ezra Meredith",
-   "support": "Pickathon Presents",
-   "date": "2027-01-01",
-   "url": "https://www.showdownpdx.com/tm-event/jerry-joseph-and-the-jackmormons-with-ezra-meredith-the-deer-lodge-all-stars/",
-   "status": "",
-   "announced": null,
-   "onsale": null,
-   "source": "ticketweb",
-   "source_name": "The Showdown",
-   "first_seen": "2026-11-24T16:14:17+00:00",
-   "baseline": true
   },
   {
    "id": "asp:6b19acb14be2ca44d09e21d3",
@@ -14038,6 +13886,21 @@
    "onsale": null,
    "source": "etix",
    "source_name": "Aladdin Theater",
+   "first_seen": "2026-11-22T06:28:27+00:00",
+   "baseline": true
+  },
+  {
+   "id": "getdown:https://www.tixr.com/groups/thegetdownpdx/events/boombox-2-nights-4-23-4-24--210658",
+   "venue": "The Get Down",
+   "title": "BoomBox (Night 1)",
+   "support": "",
+   "date": "2027-04-23",
+   "url": "https://www.tixr.com/groups/thegetdownpdx/events/boombox-2-nights-4-23-4-24--210658",
+   "status": "",
+   "announced": null,
+   "onsale": null,
+   "source": "getdown",
+   "source_name": "The Get Down",
    "first_seen": "2026-11-22T06:28:27+00:00",
    "baseline": true
   },
